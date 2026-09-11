@@ -25,6 +25,7 @@ conn = sqlite3.connect(DB_PATH)
 query = """
 SELECT
     TaggedPitchType,
+    AutoPitchType,
     PlateLocSide,
     PlateLocHeight
 FROM pitches
@@ -41,6 +42,26 @@ df = pd.read_sql_query(
 )
 
 conn.close()
+
+# TrackMan tagging is inconsistent for four-seam fastballs, sometimes
+# labeled "Fastball" and sometimes "FourSeamFastBall". Merge them.
+# The 4 pitches tagged "Other" all have four-seam velocity/spin/break
+# profiles (and TrackMan's AutoPitchType agrees), so fold them in too.
+df["TaggedPitchType"] = df["TaggedPitchType"].replace(
+    {"FourSeamFastBall": "Fastball", "Other": "Fastball"}
+)
+
+# "Undefined" means the pitch was never manually tagged (largely one
+# untagged outing). Fall back to TrackMan's automatic classification for
+# just these pitches, normalizing "Four-Seam" to match "Fastball" above.
+# The lone "Splitter" reading has velo/spin/break entirely inside this
+# pitcher's ChangeUp range, so it's folded in as a ChangeUp instead of
+# standing alone as a category of one.
+undefined_mask = df["TaggedPitchType"] == "Undefined"
+df.loc[undefined_mask, "TaggedPitchType"] = (
+    df.loc[undefined_mask, "AutoPitchType"]
+      .replace({"Four-Seam": "Fastball", "Splitter": "ChangeUp"})
+)
 
 # Determine whether each pitch is in the strike zone.
 # The pitch center must be inside both boundaries.
