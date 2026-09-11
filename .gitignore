@@ -1,2 +1,4 @@
 Data/TM.sqlite
+Data/TM.sqlite-shm
+Data/TM.sqlite-wal
 .DS_Store
