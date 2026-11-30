@@ -1,0 +1,15 @@
+{
+  "weights": {
+    "Single": 0.5620339323077488,
+    "Double": 0.8753891503706548,
+    "Triple": 1.1733803992656338,
+    "HomeRun": 1.440852257913355,
+    "Walk": 0.4147242111087665,
+    "HBP": 0.4395677416214803,
+    "Strikeout": -0.4029595314542811,
+    "Sacrifice": -0.24059577061078208,
+    "Out": -0.3620393729410763
+  },
+  "sigma": 0.5091,
+  "note": "Rebuilt 2026-11-30 from linear_weights.csv (RE24). Out = n-weighted mean of all out types + FieldError (Error is classified as Out). Reproduces every existing board RAR to within 0.0005. sigma back-solved from existing SE values."
+}

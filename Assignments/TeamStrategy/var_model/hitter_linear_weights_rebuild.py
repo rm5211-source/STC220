@@ -169,7 +169,7 @@ for p in hit:
     w = PA / (PA + K_HIT)
     shrunk_rate = w * RunsPerPA + (1 - w) * MEAN_RATE
     rar_shrunk = (shrunk_rate - REPL_RATE) * PA
-    se_rar = w * SIGMA * np.sqrt(PA)
+    se_rar = np.sqrt(w) * SIGMA * np.sqrt(PA)
     p["rar"] = round(float(rar_shrunk), 3)
     p["se"] = round(float(se_rar), 3)
     p["sharpe"] = round(float(rar_shrunk / max(se_rar, 0.01)), 2)

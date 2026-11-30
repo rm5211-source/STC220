@@ -82,12 +82,13 @@ METH_SECTIONS = [
     ("5", "Confidence, Standardization &amp; Ranking", HITTER_ACCENT,
      "Sharpe is RAR per unit of uncertainty: a small, hot sample scores high on RAR but low on Sharpe. Both RAR and Sharpe are z-scored using only that domain's own pool mean/std (a catcher is never compared to a pitcher's distribution). Our live dashboard will have five separate boards (Pitching / Hitting / Infield D / Outfield D / Catching D).",
      [(r"z = \dfrac{x-\mu_{\text{domain}}}{\sigma_{\text{domain}}}", ""),
-      (r"\text{Score} = d\cdot z_{\text{RAR}} + (1-d)\,z_{\text{Sharpe}} + \text{needBoost}", "[d = dial, 0 to 1]")],
+      (r"\text{Score} = d\cdot z_{\text{talent}} + (1-d)\,z_{\text{Sharpe}} + \text{needBoost}", "[d = dial, 0 to 1]"),
+      (r"z_{\text{talent}} = 0.8\,z_{\text{RAR}} + 0.2\,z_{\text{Value}}", "[20% weight on value for the NIL price]")],
      None),
     ("6", "Value vs. NIL Cost", PITCHER_ACCENT,
-     "ValueResidual is the gap between what a player's price predicts and what they actually deliver, so positive always means \"outperforming cost.\" This residual, not raw rank, is what our targets are sorted by on the cost-adjusted board.",
-     [(r"\widehat{y} = m\ln(\text{NIL}+1) + b", ""),
-      (r"\text{ValueResidual} = \widehat{y} - y", "")],
+     "ValueResidual is the gap between what a player's price predicts and what they actually deliver, so positive always means \"outperforming cost.\"",
+     [(r"\widehat{\text{RAR}} = a + b\cdot\text{NIL}", "[fit per domain: about 6 RAR per $100k]"),
+      (r"\text{ValueResidual} = \text{RAR} - \widehat{\text{RAR}}", "[positive = outperforming cost]")],
      None),
 ]
 
@@ -187,7 +188,7 @@ h1 {{ font-size: 21px; color: {INK}; margin: 1px 0 8px 0; }}
   <h1>Our Top Targets, and Why</h1>
   <div class="targetscharts">
     <div class="targetchart"><img src="{img_data_uri('targets_dumbbell.png')}"></div>
-    <div class="caption">Figure 2. Each player's pure-RAR rank (hollow circle) and their rank on our own need-adjusted board (filled circle) on the same line. The gap shows how far we moved them to fill our own roster gaps, not just rank by talent.</div>
+    <div class="caption">Figure 2. Each player's pure-RAR rank (hollow circle) and their rank on our own board, adjusted for roster need and NIL price (filled circle), on the same line. The gap shows how far we moved them for roster gaps and cost, not just talent.</div>
   </div>
   <div class="footer"><div>Vanderbilt Team Strategy &middot; Draft Plan</div><div>1</div></div>
 </div>

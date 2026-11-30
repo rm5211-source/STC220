@@ -15,6 +15,7 @@ HIT_CURRENT = {"C": 1, "1B": 0, "2B": 1, "3B": 1, "SS": 1, "OF": 3, "DH": 1}
 PIT_TARGETS = {"Starter": 5, "Reliever": 10}
 PIT_CURRENT = {"Starter": 3, "Reliever": 7}
 NEED_SCALE = 2.2
+VALUE_WEIGHT = 0.2  # share of "talent" given to value for the NIL price (zValue); user-set Nov 30, NOT 50%
 N_SHOW = 7
 N_CIRCLE = 3
 
@@ -31,7 +32,7 @@ def top_targets(json_path, current_map, target_map):
     for p in pool:
         nf = need_frac(current_map.get(p["role"], 0), target_map.get(p["role"], 1))
         p["needFrac"] = nf
-        p["targetScore"] = p["zRar"] + nf * NEED_SCALE
+        p["targetScore"] = (1 - VALUE_WEIGHT) * p["zRar"] + VALUE_WEIGHT * p["zValue"] + nf * NEED_SCALE
     return sorted(pool, key=lambda p: -p["targetScore"])[:N_SHOW]
 
 

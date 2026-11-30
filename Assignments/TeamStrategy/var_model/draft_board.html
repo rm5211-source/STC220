@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Vanderbilt Draft Board</title>
 <style>
   :root {
@@ -189,6 +190,9 @@
         <button class="preset-btn active" data-v="50">Roster-building</button>
         <button class="preset-btn" data-v="90">Late upside swing</button>
       </div>
+      <div class="dial-labels" style="margin-top:16px;"><span class="l">Best talent</span><span class="r">Best value for money</span></div>
+      <input type="range" id="valueDial" min="0" max="100" value="20" step="1" aria-label="Talent vs value-for-money weighting" />
+      <div class="dial-note" id="valueDialNote">Default — 80% talent, 20% value for the NIL price</div>
     </div>
   </div>
 
@@ -263,7 +267,7 @@
       categories: ["Starter", "Reliever"],
       categoryShort: { Starter: "SP", Reliever: "RP" },
       defaultTargets: { Starter: 5, Reliever: 10 },
-      footNote: "Pool: 197 pitchers (57 current-roster + 60 original recruiting-pool + 80 real 2026 portal/cut departures, 50+ IP for the original pool / 10+ IP for the new 2026 departures, matched to FictionalSEC2026_updated.xlsx) — the IP floor is the point where risk-adjusted ranking stops rewarding tiny, unproven samples. TBIP is now park-neutral: every real batted ball is checked against our hand-traced fence outlines (actual park vs. a 184-park neutral curve at the same bearing), and a real park-driven HR/out flip is netted out in bases before TBIP is computed — SEC parks vary a lot (e.g. Tennessee's Lindsey Nelson Stadium plays notably hitter-friendly), so pitching for or against a launching-pad park no longer skews the number. Score also includes a redundancy/novelty tilt for the original 117: velocity, pitch mix (fastball/breaking/offspeed usage), and handedness compared to the closest-matching arm already on the roster (not yet computed for the 80 new 2026 departures, so those rows won't show a \"Most similar to\" line). A pitcher who also hits meaningfully (e.g. a two-way SP/1B) shows a second position after a slash and an \"also hits\" tag."
+      footNote: "Pool: 459 pitchers — every available player with any pitching innings (413 from Pool_2024_25, Pool_2026, Transferred2026 and Cut2026 in FictionalSEC2026_updated.xlsx, none left out) + 46 current 2026 roster arms from other teams. No IP floor: shrinkage already pulls tiny samples toward the league mean, so low-IP arms rank low instead of disappearing. Stats are from each player's listed season (TrackMan; NCAA box-score stats for the 1 player with no TrackMan data; 3 cut players with no stats at all show RAR 0). TBIP is now park-neutral: every real batted ball is checked against our hand-traced fence outlines (actual park vs. a 184-park neutral curve at the same bearing), and a real park-driven HR/out flip is netted out in bases before TBIP is computed — SEC parks vary a lot (e.g. Tennessee's Lindsey Nelson Stadium plays notably hitter-friendly), so pitching for or against a launching-pad park no longer skews the number. Score also includes a redundancy/novelty tilt where it has been computed: velocity, pitch mix (fastball/breaking/offspeed usage), and handedness compared to the closest-matching arm already on the roster (not yet computed for players added in the Nov 30 full-pool rebuild, so those rows won't show a \"Most similar to\" line). A pitcher who also hits meaningfully (e.g. a two-way SP/1B) shows a second position after a slash and an \"also hits\" tag."
     },
     hitting: {
       label: "Hitting", idPrefix: "hit_",
@@ -272,7 +276,7 @@
       categories: ["C", "1B", "2B", "3B", "SS", "OF", "DH"],
       categoryShort: { C: "C", "1B": "1B", "2B": "2B", "3B": "3B", SS: "SS", OF: "OF", DH: "DH" },
       defaultTargets: { C: 3, "1B": 2, "2B": 2, "3B": 2, SS: 2, OF: 6, DH: 2 },
-      footNote: "Pool: 339 hitters (141 current-roster + 137 original recruiting-pool + 61 real 2026 portal/cut departures, 150+ PA for the original pool / 30+ PA for the new 2026 departures, matched to FictionalSEC2026_updated.xlsx) — the PA floor is the point where risk-adjusted ranking stops rewarding tiny, unproven samples. RAR is now built from real per-event linear weights (HR/3B/2B/1B/BB/HBP/Out/K, each weighted by its actual run value from our own RE24 run-expectancy matrix), not an OBP/SLG blend — SLG credited a HR as worth exactly 4x a single, but our own data says it's really ~2.56x, which was quietly overrating extreme-slugging, lower-contact hitters. Also park-neutral the same way: a real park-driven HR/out flip (actual fence vs. a 184-park neutral curve, from our hand-traced outlines) nets out as a run swing before RAR is computed — matters a lot given how different SEC parks actually are. Score also includes a redundancy/novelty tilt for the original 278: real batted-ball profile (exit velocity, launch angle, whiff rate, hard-hit rate, isolated power, handedness) is compared to the closest-matching player already on the roster (not yet computed for the 61 new 2026 departures, so those rows won't show a \"Most similar to\" line). A hitter who also pitches meaningfully (e.g. a two-way 1B/SP) shows a second position after a slash and an \"also pitches\" tag."
+      footNote: "Pool: 489 hitters — every available player with any plate appearances (392 from Pool_2024_25, Pool_2026, Transferred2026 and Cut2026 in FictionalSEC2026_updated.xlsx, none left out) + 97 current 2026 roster players from other teams. No PA floor: shrinkage already pulls tiny samples toward the league mean, so low-PA hitters rank low instead of disappearing. Stats are from each player's listed season (TrackMan; NCAA box-score stats for the 11 players with no TrackMan data; 3 cut players with no stats at all show RAR 0). RAR is now built from real per-event linear weights (HR/3B/2B/1B/BB/HBP/Out/K, each weighted by its actual run value from our own RE24 run-expectancy matrix), not an OBP/SLG blend — SLG credited a HR as worth exactly 4x a single, but our own data says it's really ~2.56x, which was quietly overrating extreme-slugging, lower-contact hitters. Also park-neutral the same way: a real park-driven HR/out flip (actual fence vs. a 184-park neutral curve, from our hand-traced outlines) nets out as a run swing before RAR is computed — matters a lot given how different SEC parks actually are. Score also includes a redundancy/novelty tilt where it has been computed: real batted-ball profile (exit velocity, launch angle, whiff rate, hard-hit rate, isolated power, handedness) is compared to the closest-matching player already on the roster (not yet computed for players added in the Nov 30 full-pool rebuild, so those rows won't show a \"Most similar to\" line). A hitter who also pitches meaningfully (e.g. a two-way 1B/SP) shows a second position after a slash and an \"also pitches\" tag."
     },
     infield: {
       label: "Infield D", idPrefix: "if_",
@@ -323,7 +327,7 @@
   var settings = { targets: {}, cuts: DEFAULT_CUTS.slice() };
   DOMAIN_ORDER.forEach(function (k) { settings.targets[k] = Object.assign({}, DOMAINS[k].defaultTargets); });
 
-  var state = { domain: "overall", dial: 50, search: "", roleFilter: "all" };
+  var state = { domain: "overall", dial: 50, valueDial: 20, search: "", roleFilter: "all" };
   var db = null, canWrite = true;
 
   function normName(n) {
@@ -387,11 +391,19 @@
     var NEED_SCALE = 2.2;
 
     var MARGINAL_WEIGHT = 0.3; // redundancy/novelty are on a runs-ish scale (0-12), damped so they add a real but not dominant tilt
+    // NIL: only Pitching and Hitting picks spend cap (defense tabs are a lens on the same hitters).
+    var spendsCap = domainKey === "pitching" || domainKey === "hitting";
+    var c = spendsCap ? state.valueDial / 100 : 0;
+    var remaining = spendsCap ? capRemaining() : Infinity;
     var rows = d.pool
       .filter(function (p) { return !picks[dom.idPrefix + p.id]; })
       .map(function (p) {
         var nb = (needByCategory[p.role] || 0) * NEED_SCALE;
-        var valueConf = w * p.zRar + (1 - w) * p.zSharpe;
+        // talent = z-scored RAR, blended toward z-scored ValueResidual (RAR above what the
+        // player's NIL price predicts) by the value-for-money dial
+        var zTalent = (p.zValue !== undefined) ? (1 - c) * p.zRar + c * p.zValue : p.zRar;
+        var valueConf = w * zTalent + (1 - w) * p.zSharpe;
+        var overBudget = spendsCap && (p.nil || 0) > remaining;
         var marginalAdj = ((p.novelty || 0) - (p.redundancy || 0)) * MARGINAL_WEIGHT;
         var extra = {};
         if (domainKey === "hitting") {
@@ -402,9 +414,9 @@
           var hitMatch = nameIndex.hitting && nameIndex.hitting[normName(p.name)];
           if (hitMatch) extra.crossHit = { role: hitMatch.role, rar: hitMatch.rar };
         }
-        return Object.assign({}, p, extra, { score: valueConf + nb + marginalAdj, needBoost: nb });
+        return Object.assign({}, p, extra, { score: valueConf + nb + marginalAdj, needBoost: nb, overBudget: overBudget });
       });
-    rows.sort(function (a, b) { return b.score - a.score; });
+    rows.sort(function (a, b) { return (a.overBudget - b.overBudget) || (b.score - a.score); });
     return rows;
   }
 
@@ -425,7 +437,7 @@
     DOMAIN_ORDER.forEach(function (k) {
       computeRows(k).forEach(function (r) { all.push(Object.assign({}, r, { domainKey: k })); });
     });
-    all.sort(function (a, b) { return b.score - a.score; });
+    all.sort(function (a, b) { return (a.overBudget - b.overBudget) || (b.score - a.score); });
     return all;
   }
 
@@ -703,6 +715,12 @@
     return "$" + Math.round(n / 1000) + "k";
   }
 
+  function capRemaining() {
+    // Same rule as the Cap tile: kept roster + Vanderbilt picks, two-way players counted once.
+    var allNilEntries = keptRosterEntries(["pitching", "hitting"]).concat(vandyPickEntries(["pitching", "hitting"]));
+    return VAN_BUDGET - sumUniqueByIdentity(allNilEntries, "nil");
+  }
+
   function renderCapTotal() {
     // Same scope rule as the roster-size tracker: only Pitching + Hitting picks spend cap.
     // Infield D / Outfield D / Catching D picks are a defensive lens on a player already
@@ -794,6 +812,10 @@
       var row = document.createElement("div");
       row.className = "row";
       var needTag = d.needBoost > 0.5 ? '<span class="needtag">fills a need</span>' : "";
+      var budgetTag = d.overBudget ? '<span class="needtag" style="background:var(--text-secondary)">over budget</span>' : "";
+      var vsPrice = (d.valueResidual !== undefined && (rowDomKey === "pitching" || rowDomKey === "hitting"))
+        ? " · " + (d.valueResidual >= 0 ? "+" : "") + d.valueResidual.toFixed(1) + " vs price" : "";
+      if (d.overBudget) row.style.opacity = "0.5";
       var noveltyTag = d.novelty > 4 ? '<span class="needtag" style="background:var(--safe)">fills a gap</span>' : "";
       var domainBadge = isOverall ? '<span class="roletag" style="background:var(--vandy)">' + rowDom.label + "</span>" : "";
       var similarLine = d.closestHeld ? '<div class="meta" style="margin-top:1px;">Most similar to <b>' + d.closestHeld + '</b> (already on roster) — matches on ' + d.why + '</div>' : "";
@@ -810,9 +832,9 @@
       row.innerHTML =
         '<div class="rank">' + rankIdx + "</div>" +
         '<div class="who"><div class="nm">' + d.name + domainBadge +
-          '<span class="roletag">' + roleText + "</span>" + crossDomainTag + needTag + noveltyTag + "</div>" +
+          '<span class="roletag">' + roleText + "</span>" + crossDomainTag + needTag + noveltyTag + budgetTag + "</div>" +
         '<div class="meta">' + d.team + " · " + d[rowDom.volumeField] + " " + rowDom.volumeLabel + " · RAR " + d.rar.toFixed(1) + " ± " + d.se.toFixed(2) + " · Sharpe " + d.sharpe.toFixed(1) +
-          (d.nil !== undefined ? " · " + fmtMoney(d.nil) + " NIL" : "") + crossLine + "</div>" + similarLine +
+          (d.nil !== undefined ? " · " + fmtMoney(d.nil) + " NIL" : "") + vsPrice + crossLine + "</div>" + similarLine +
         (canWrite ? '<div class="actions">' +
           '<button class="act-btn vandy" data-id="' + d.id + '" data-domain="' + rowDomKey + '" data-act="vandy">Draft → Vanderbilt</button>' +
           '<button class="act-btn" data-id="' + d.id + '" data-domain="' + rowDomKey + '" data-act="other">Draft → other team</button>' +
@@ -854,12 +876,19 @@
     document.querySelectorAll(".preset-btn").forEach(function (b) {
       b.classList.toggle("active", parseInt(b.dataset.v, 10) === state.dial);
     });
+    document.getElementById("valueDialNote").textContent =
+      state.valueDial === 0 ? "Talent only — NIL price ignored" :
+      state.valueDial === 20 ? "Default — 80% talent, 20% value for the NIL price" :
+      state.valueDial >= 80 ? "Value first — favors players who outperform their NIL price" :
+      (100 - state.valueDial) + "% talent, " + state.valueDial + "% value for the NIL price";
     document.querySelectorAll(".tab-btn").forEach(function (b) {
       b.classList.toggle("active", b.dataset.domain === state.domain);
     });
     document.getElementById("foot").textContent = isOverall
       ? "Score = (upside weight × z-scored RAR) + (safe weight × z-scored Sharpe) + need boost, compared ACROSS all five domains using each domain's own standardized (z-score) distribution — not literal RAR runs, since sample sizes and variance differ a lot by domain (a pitcher's season and a shortstop's season aren't on an identical scale). Treat this as \"best value relative to peers in their own domain,\" a useful proxy for best-player-available early in the draft, not a precise unified valuation. Switch to a specific tab for that domain's real RAR-based ranking. \"Most similar to\" comparisons are built for Pitching and Hitting (batted-ball profile vs. velo/pitch-mix, respectively) but not yet for Infield D/Outfield D/Catching D, so you'll only see that line on rows pulled from those two pools here. Picks and roster targets are shared live across everyone viewing this board; the dial is private to your own view."
-      : "Score = (upside weight × shrunk RAR) + (safe weight × RAR÷SE, Sharpe-style) + need boost (scaled to how far Vanderbilt is from its roster targets). " +
+      : (state.domain === "pitching" || state.domain === "hitting"
+          ? "NIL: the value-for-money dial (default 20%) blends each player's z-scored RAR toward his z-scored ValueResidual (RAR above what his NIL price predicts, from a straight-line price fit over this whole board, about 6 RAR per $100k; shown as \"+X vs price\"). Anyone whose NIL is more than the cap money left is greyed out, tagged \"over budget\" and moved below everyone we can still afford. "
+          : "") + "Score = (upside weight × shrunk RAR) + (safe weight × RAR÷SE, Sharpe-style, where SE is the posterior uncertainty of the shrunk estimate, so tiny samples can\'t score a high Sharpe) + need boost (scaled to how far Vanderbilt is from its roster targets). " +
         DOMAINS[state.domain].footNote + " When a row has a matching entry on another domain's board (a hitter's glove, or a fielder's bat), that RAR shows as a \"Def\"/\"Bat\" tag on the row — informational only, never added into this tab's own score or ranking. Picks and roster targets are shared live across everyone viewing this board; the value/confidence dial is private to your own view.";
   }
 
@@ -900,6 +929,10 @@
         document.getElementById("dial").value = state.dial;
         render();
       });
+    });
+    document.getElementById("valueDial").addEventListener("input", function (e) {
+      state.valueDial = parseInt(e.target.value, 10);
+      render();
     });
     document.getElementById("search").addEventListener("input", function (e) {
       state.search = e.target.value;
@@ -1243,3 +1276,5 @@
   boot();
 })();
 </script>
+
+</body></html>

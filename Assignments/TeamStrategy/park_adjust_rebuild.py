@@ -195,7 +195,7 @@ for p in hit:
     w = PA / (PA + K_HIT)
     shrunk_rate = w * RunsPerPA + (1 - w) * MEAN_RATE
     rar_shrunk = (shrunk_rate - REPL_RATE) * PA
-    se_rar = w * SIGMA * np.sqrt(PA)
+    se_rar = np.sqrt(w) * SIGMA * np.sqrt(PA)
     p["rar"] = round(float(rar_shrunk), 3)
     p["se"] = round(float(se_rar), 3)
     p["sharpe"] = round(float(rar_shrunk / max(se_rar, 0.01)), 2)
@@ -257,7 +257,7 @@ for p in pit:
     w_ip = IP / (IP + K_PIT)
     shrunk_tbip = w_ip * TBIP + (1 - w_ip) * MEAN_TBIP
     rar_shrunk = RPT * (REPL_TBIP - shrunk_tbip) * IP
-    se_rar = RPT * w_ip * np.sqrt(np.clip(TBIP, 0, 10) * IP)
+    se_rar = RPT * np.sqrt(w_ip) * np.sqrt(np.clip(TBIP, 0, 10) * IP)
     p["rar"] = round(float(rar_shrunk), 3)
     p["se"] = round(float(se_rar), 3)
     p["sharpe"] = round(float(rar_shrunk / max(se_rar, 0.01)), 2)

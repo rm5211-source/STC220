@@ -25,6 +25,7 @@ HIT_CURRENT = {"C": 1, "1B": 0, "2B": 1, "3B": 1, "SS": 1, "OF": 3, "DH": 1}
 PIT_TARGETS = {"Starter": 5, "Reliever": 10}
 PIT_CURRENT = {"Starter": 3, "Reliever": 7}
 NEED_SCALE = 1.0
+VALUE_WEIGHT = 0.2  # share of "talent" given to value for the NIL price (zValue); user-set Nov 30, NOT 50%
 TOP_N = 10
 N_SHOW_ORIG = 7
 N_CIRCLE_ORIG = 3
@@ -42,7 +43,7 @@ def load_pool(json_path, current_map, target_map, group):
     for p in pool:
         nf = need_frac(current_map.get(p["role"], 0), target_map.get(p["role"], 1))
         p["needFrac"] = nf
-        p["targetScore"] = p["zRar"] + nf * NEED_SCALE
+        p["targetScore"] = (1 - VALUE_WEIGHT) * p["zRar"] + VALUE_WEIGHT * p["zValue"] + nf * NEED_SCALE
         p["group"] = group
     return pool
 
@@ -52,10 +53,12 @@ pool = (load_pool("draft_board_hitters_data.json", HIT_CURRENT, HIT_TARGETS, "HI
 
 by_rar = sorted(pool, key=lambda p: -p["rar"])
 by_board = sorted(pool, key=lambda p: -p["targetScore"])
-top_consensus = {p["name"] for p in by_rar[:TOP_N]}
-top_board = {p["name"] for p in by_board[:TOP_N]}
-shown_names = top_consensus | top_board
-shown = [p for p in pool if p["name"] in shown_names]
+# key on (group, name): a two-way player has a hitter AND a pitcher entry with the same
+# name, and only the side that actually made the top-N should be drawn
+top_consensus = {(p["group"], p["name"]) for p in by_rar[:TOP_N]}
+top_board = {(p["group"], p["name"]) for p in by_board[:TOP_N]}
+shown_keys = top_consensus | top_board
+shown = [p for p in pool if (p["group"], p["name"]) in shown_keys]
 
 shown_by_rar = sorted(shown, key=lambda p: -p["rar"])
 shown_by_board = sorted(shown, key=lambda p: -p["targetScore"])
@@ -129,7 +132,7 @@ def top_targets_orig(json_path, current_map, target_map):
     for p in p2:
         nf = need_frac(current_map.get(p["role"], 0), target_map.get(p["role"], 1))
         p["needFrac"] = nf
-        p["targetScore"] = p["zRar"] + nf * NEED_SCALE
+        p["targetScore"] = (1 - VALUE_WEIGHT) * p["zRar"] + VALUE_WEIGHT * p["zValue"] + nf * NEED_SCALE
     top_show = sorted(p2, key=lambda p: -p["rar"])[:N_SHOW_ORIG]
     circled = sorted(p2, key=lambda p: -p["targetScore"])[:N_CIRCLE_ORIG]
     shown_n = {p["name"] for p in top_show}
