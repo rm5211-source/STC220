@@ -390,7 +390,7 @@
     dom.categories.forEach(function (c) { needByCategory[c] = needFrac(counts[c], targets[c]); });
     var NEED_SCALE = 2.2;
 
-    var MARGINAL_WEIGHT = 0.3; // redundancy/novelty are on a runs-ish scale (0-12), damped so they add a real but not dominant tilt
+    var MARGINAL_WEIGHT = 0.1; // redundancy/novelty (0-12 / 0-6 scale): a tiebreaker for roster fit. Was 0.3 until Nov 30 -- at 0.3 it knocked the #1 pitcher by RAR out of the top 10
     // NIL: only Pitching and Hitting picks spend cap (defense tabs are a lens on the same hitters).
     var spendsCap = domainKey === "pitching" || domainKey === "hitting";
     var c = spendsCap ? state.valueDial / 100 : 0;

@@ -226,75 +226,117 @@ pa["Bases"] = pa["Outcome"].map(TOTAL_BASES).fillna(0) + pa["Outcome"].isin(["Wa
     - pa["flip"] * 4.0
 print(f"{len(pa):,} D1 PAs 2024-2026, {(pa['flip'] != 0).sum():,} park-driven HR/out flips")
 
-bat_tm = pa.groupby(["BatterId", "Year"]).agg(PA=("Outcome", "size"), RV=("run_value", "sum"))
-pit_tm = pa.groupby(["PitcherId", "Year"]).agg(Outs=("Outs", "sum"), Bases=("Bases", "sum"))
+pa["park_runs"] = pa["flip"] * (W["HomeRun"] - W["Out"])
+pa["park_bases"] = pa["flip"] * 4.0
+bat_tm = pa.groupby(["BatterId", "Year"]).agg(PA=("Outcome", "size"), RV=("run_value", "sum"),
+                                              Park=("park_runs", "sum"))
+pit_tm = pa.groupby(["PitcherId", "Year"]).agg(Outs=("Outs", "sum"), Bases=("Bases", "sum"),
+                                               Park=("park_bases", "sum"))
 pit_tm["IP"] = pit_tm["Outs"] / 3
 
+# Official NCAA season lines (complete seasons -- TrackMan only has games at TrackMan parks;
+# e.g. it has 33 of Florida's 66 games in 2024, so Jac Caglianone showed 157 of his 316 PA).
+SEASONS = (2024, 2025, 2026)
 ncaa_hit = xl.parse("Hitting")
 ncaa_pit = xl.parse("Pitching")
-for d in (ncaa_hit, ncaa_pit):
-    d["key"] = d["NCAAName"].map(norm) + "|" + d["Team"].astype(str)
-ncaa_hit = ncaa_hit.set_index(["key", "Season"])
-ncaa_pit = ncaa_pit.set_index(["key", "Season"])
+box_hit, box_pit = {}, {}
+for d, store in ((ncaa_hit, box_hit), (ncaa_pit, box_pit)):
+    for _, row in d.iterrows():
+        store.setdefault((norm(row["NCAAName"]), int(row["Season"])), []).append(row)
+ambiguous = []
+
+
+def box_line(store, name, team, season):
+    """The player's official line for one season (matched by name; team breaks ties)."""
+    rows = store.get((norm(name), season), [])
+    if len(rows) > 1:
+        same = [r for r in rows if str(r["Team"]) == str(team)]
+        if len(same) == 1:
+            return same[0]
+        ambiguous.append((name, season))
+        return None
+    return rows[0] if rows else None
+
+
+def num(row, c):
+    v = row.get(c) if hasattr(row, "get") else row[c]
+    return float(v) if v is not None and pd.notna(v) else 0.0
 
 
 # ---------------------------------------------------------------------------
-# 3. Per-player RAR
+# 3. Per-player RAR, using ALL of 2024-2026
+#    rate   = every 2024-2026 season pooled (official box score per season, park-adjusted
+#             with TrackMan's park effect per PA / per IP where TrackMan saw his games;
+#             TrackMan alone for a season with no official line)
+#    volume = his most recent season's PA / IP, so multi-season players are not inflated
+#    SE     = posterior SD of the shrunk rate (sqrt(w), w from ALL pooled PA / IP) x volume
 # ---------------------------------------------------------------------------
-# SE = posterior SD of the shrunk estimate: sqrt(w) * sampling SD.  (Before Nov 30 this
-# was w * sampling SD, which goes to 0 faster than RAR for tiny samples and sent 1-PA /
-# 1-IP players' Sharpe to 20-70 once the PA/IP floors were removed.)
-def hitter_rar(pa_n, rv):
-    w = pa_n / (pa_n + K_HIT)
-    rar = (w * rv / pa_n + (1 - w) * MEAN_RATE - REPL_RATE) * pa_n
-    se = np.sqrt(w) * SIGMA * np.sqrt(pa_n)
-    return rar, se
+def hitting_stats(name, team, bid):
+    n_all = rv_all = last = 0.0
+    used, srcs = [], set()
+    for s in SEASONS:
+        box = box_line(box_hit, name, team, s)
+        tm = bat_tm.loc[(int(bid), str(s))] if bid and (int(bid), str(s)) in bat_tm.index else None
+        n = 0.0
+        if box is not None:
+            singles = num(box, "H") - num(box, "2B") - num(box, "3B") - num(box, "HR")
+            sac = num(box, "SF") + num(box, "SH")
+            outs = num(box, "AB") - num(box, "H") - num(box, "K")
+            n = num(box, "AB") + num(box, "BB") + num(box, "HBP") + sac
+        if n > 0:
+            rv = (singles * W["Single"] + num(box, "2B") * W["Double"] + num(box, "3B") * W["Triple"]
+                  + num(box, "HR") * W["HomeRun"] + num(box, "BB") * W["Walk"] + num(box, "HBP") * W["HBP"]
+                  + num(box, "K") * W["Strikeout"] + sac * W["Sacrifice"] + outs * W["Out"])
+            srcs.add("NCAA")
+            if tm is not None and tm["PA"] > 0:
+                rv -= tm["Park"] / tm["PA"] * n
+                srcs.add("TrackMan park")
+        elif tm is not None and tm["PA"] > 0:
+            n, rv = float(tm["PA"]), float(tm["RV"])
+            srcs.add("TrackMan")
+        else:
+            continue
+        n_all += n; rv_all += rv; last = n; used.append(s)
+    if n_all == 0:
+        return "none", 0, 0, [], 0.0, 0.0
+    w = n_all / (n_all + K_HIT)
+    shrunk = w * rv_all / n_all + (1 - w) * MEAN_RATE
+    rar = (shrunk - REPL_RATE) * last
+    se = last * np.sqrt(w) * SIGMA / np.sqrt(n_all)
+    return " + ".join(sorted(srcs)), int(round(last)), int(round(n_all)), used, rar, se
 
 
-def pitcher_rar(ip, tbip):
-    w = ip / (ip + K_PIT)
-    rar = RPT * (REPL_TBIP - (w * tbip + (1 - w) * MEAN_TBIP)) * ip
-    se = RPT * np.sqrt(w) * np.sqrt(np.clip(tbip, 0, 10) * ip)
-    return rar, se
-
-
-def hitting_stats(r):
-    bid, season = as_id(r["TrackmanBatterID"]), str(int(r["Season"]))
-    if bid and (int(bid), season) in bat_tm.index:
-        t = bat_tm.loc[(int(bid), season)]
-        return "TrackMan", int(t["PA"]), *hitter_rar(t["PA"], t["RV"])
-    if (r["key"], int(r["Season"])) in ncaa_hit.index:
-        n = ncaa_hit.loc[(r["key"], int(r["Season"]))]
-        n = n.iloc[0] if isinstance(n, pd.DataFrame) else n
-        g = lambda c: float(n[c]) if pd.notna(n[c]) else 0.0
-        singles = g("H") - g("2B") - g("3B") - g("HR")
-        sac = g("SF") + g("SH")
-        outs = g("AB") - g("H") - g("K")
-        pa_n = g("AB") + g("BB") + g("HBP") + sac
-        if pa_n > 0:
-            rv = (singles * W["Single"] + g("2B") * W["Double"] + g("3B") * W["Triple"] + g("HR") * W["HomeRun"]
-                  + g("BB") * W["Walk"] + g("HBP") * W["HBP"] + g("K") * W["Strikeout"]
-                  + sac * W["Sacrifice"] + outs * W["Out"])
-            return "NCAA", int(pa_n), *hitter_rar(pa_n, rv)
-    return "none", int(r["PA"]), 0.0, 0.0
-
-
-def pitching_stats(r):
-    pid, season = as_id(r["TrackmanPitcherID"]), str(int(r["Season"]))
-    if pid and (int(pid), season) in pit_tm.index:
-        t = pit_tm.loc[(int(pid), season)]
-        if t["IP"] > 0:
-            return "TrackMan", round(float(t["IP"]), 1), *pitcher_rar(t["IP"], t["Bases"] / t["IP"])
-    if (r["key"], int(r["Season"])) in ncaa_pit.index:
-        n = ncaa_pit.loc[(r["key"], int(r["Season"]))]
-        n = n.iloc[0] if isinstance(n, pd.DataFrame) else n
-        g = lambda c: float(n[c]) if pd.notna(n[c]) else 0.0
-        ip = ip_from_box(g("IP"))
-        if ip > 0:
-            singles = g("H") - g("2B-A") - g("3B-A") - g("HR-A")
-            bases = singles + 2 * g("2B-A") + 3 * g("3B-A") + 4 * g("HR-A") + g("BB") + g("HB")
-            return "NCAA", round(ip, 1), *pitcher_rar(ip, bases / ip)
-    return "none", round(float(r["IP"]), 1), 0.0, 0.0
+def pitching_stats(name, team, pid):
+    n_all = b_all = last = 0.0
+    used, srcs = [], set()
+    for s in SEASONS:
+        box = box_line(box_pit, name, team, s)
+        tm = pit_tm.loc[(int(pid), str(s))] if pid and (int(pid), str(s)) in pit_tm.index else None
+        n = ip_from_box(num(box, "IP")) if box is not None else 0.0
+        if n > 0:
+            singles = num(box, "H") - num(box, "2B-A") - num(box, "3B-A") - num(box, "HR-A")
+            bases = (singles + 2 * num(box, "2B-A") + 3 * num(box, "3B-A") + 4 * num(box, "HR-A")
+                     + num(box, "BB") + num(box, "HB"))
+            srcs.add("NCAA")
+            if tm is not None and tm["IP"] > 0:
+                bases -= tm["Park"] / tm["IP"] * n
+                srcs.add("TrackMan park")
+        elif tm is not None and tm["IP"] > 0:
+            n, bases = float(tm["IP"]), float(tm["Bases"])
+            srcs.add("TrackMan")
+        else:
+            continue
+        n_all += n; b_all += bases; last = n; used.append(s)
+    if n_all == 0:
+        return "none", 0.0, 0.0, [], 0.0, 0.0
+    tbip = b_all / n_all
+    w = n_all / (n_all + K_PIT)
+    shrunk_tbip = w * tbip + (1 - w) * MEAN_TBIP
+    rar = RPT * (REPL_TBIP - shrunk_tbip) * last
+    # sampling variance uses the SHRUNK TBIP: a 1.7-IP pitcher who allowed nothing has an
+    # observed TBIP of 0, which made SE = 0 and Sharpe ~365 million (wrecking every z-score)
+    se = RPT * last * np.sqrt(w) * np.sqrt(np.clip(shrunk_tbip, 0.1, 10) / n_all)
+    return " + ".join(sorted(srcs)), round(last, 1), round(n_all, 1), used, rar, se
 
 
 # ---------------------------------------------------------------------------
@@ -311,28 +353,32 @@ new_hit, new_pit, audit = [], [], []
 for _, r in pool.iterrows():
     bid, pid = as_id(r["TrackmanBatterID"]), as_id(r["TrackmanPitcherID"])
     is_pitcher_only = r["RosterPosition"] == "P"
-    on_hit = r["PA"] > 0 or (r["IP"] == 0 and not is_pitcher_only)
-    on_pit = r["IP"] > 0 or (r["PA"] == 0 and is_pitcher_only)
+    H = hitting_stats(r["NCAAName"], r["Team"], bid)
+    P = pitching_stats(r["NCAAName"], r["Team"], pid)
+    on_hit = H[2] > 0 or r["PA"] > 0 or (r["IP"] == 0 and P[2] == 0 and not is_pitcher_only)
+    on_pit = P[2] > 0 or r["IP"] > 0 or (r["PA"] == 0 and H[2] == 0 and is_pitcher_only)
     base = {"name": r["NCAAName"], "team": team_short(r["Team"]), "nil": int(r["NIL"]),
             "source": "pool", "entry": r["sheets"], "season": int(r["Season"])}
     hsrc = psrc = ""
     if on_hit:
-        hsrc, n_pa, rar, se = hitting_stats(r)
+        hsrc, n_pa, n_sample, seasons, rar, se = H
         role, second, also = hitting_role_info(r["PositionsPlayed"])
         e = {"id": bid or no_id(r), **base, "role": role, "secondPos": second,
-             "alsoPitches": bool(also), "pa": n_pa, "rar": round(float(rar), 3),
+             "alsoPitches": bool(also), "pa": n_pa, "paSample": n_sample, "seasonsUsed": seasons,
+             "rar": round(float(rar), 3),
              "se": round(float(se), 3), "sharpe": round(float(rar / se), 2) if se > 0 else 0.0,
              "dataSource": hsrc}
         old = old_hit_by_id.get(e["id"], {})
         e.update({k: old.get(k) for k in carry})
         new_hit.append(e)
     if on_pit:
-        psrc, n_ip, rar, se = pitching_stats(r)
+        psrc, n_ip, n_sample, seasons, rar, se = P
         role, second, also = pitching_role_info(r["PositionsPlayed"])
         pit_id = pid or no_id(r)
         if pid and pid == bid and on_hit:
             pit_id = pid + "_pit"  # same convention as the existing two-way entries
-        e = {"id": pit_id, **base, "role": role, "ip": n_ip, "rar": round(float(rar), 3),
+        e = {"id": pit_id, **base, "role": role, "ip": n_ip, "ipSample": n_sample, "seasonsUsed": seasons,
+             "rar": round(float(rar), 3),
              "se": round(float(se), 3), "sharpe": round(float(rar / se), 2) if se > 0 else 0.0,
              "secondPos": second, "alsoHits": bool(also), "dataSource": psrc}
         old = old_pit_by_id.get(pit_id.replace("_pit", ""), {})
@@ -360,13 +406,31 @@ removed = [(p["name"], p["team"]) for p in hit_old + pit_old if p.get("source") 
 print(f"\nNon-pool ('current') entries kept: {len(kept_hit)} hitters, {len(kept_pit)} pitchers; "
       f"removed {len(removed)} that were really available players")
 
-# Kept current-roster entries were built with the old w-based SE: convert to sqrt(w).
-for board, vol, k in ((kept_hit, "pa", K_HIT), (kept_pit, "ip", K_PIT)):
+# Current-roster (other teams') entries: recompute with the SAME all-2024-2026 method,
+# matched to their All2026 row by name.
+all26 = xl.parse("All2026")
+by_name26 = {}
+for _, row in all26.iterrows():
+    for nm in (row["NCAAName"], row["TrackmanName"]):
+        if isinstance(nm, str):
+            by_name26.setdefault(norm(nm), row)
+unmatched = 0
+for board, kind in ((kept_hit, "hit"), (kept_pit, "pit")):
     for p in board:
-        n = float(p.get(vol) or 0)
-        if n > 0 and p["se"] > 0:
-            p["se"] = round(p["se"] / np.sqrt(n / (n + k)), 3)
-            p["sharpe"] = round(p["rar"] / p["se"], 2)
+        row = by_name26.get(norm(p["name"]))
+        if row is None:
+            unmatched += 1
+            continue
+        if kind == "hit":
+            src, vol, n_s, seasons, rar, se = hitting_stats(row["NCAAName"], row["Team"], as_id(row["TrackmanBatterID"]))
+            p["pa"], p["paSample"] = vol, n_s
+        else:
+            src, vol, n_s, seasons, rar, se = pitching_stats(row["NCAAName"], row["Team"], as_id(row["TrackmanPitcherID"]))
+            p["ip"], p["ipSample"] = vol, n_s
+        p["rar"], p["se"] = round(float(rar), 3), round(float(se), 3)
+        p["sharpe"] = round(float(rar / se), 2) if se > 0 else 0.0
+        p["dataSource"], p["seasonsUsed"] = src, seasons
+print(f"Current-roster entries recomputed; {unmatched} not found in All2026 (left as they were)")
 
 hit_board, pit_board = kept_hit + new_hit, kept_pit + new_pit
 for board in (hit_board, pit_board):
@@ -392,5 +456,6 @@ print(f"\nAvailable players: {len(audit)}   on a board: {len(audit) - len(missin
 print(f"Hitting board: {len(hit_board)} ({len(new_hit)} available + {len(kept_hit)} current)")
 print(f"Pitching board: {len(pit_board)} ({len(new_pit)} available + {len(kept_pit)} current)")
 print("Hitting data source:", audit.loc[audit.hitting_board, "hitting_data"].value_counts().to_dict())
+print(f"Ambiguous name/season box-score matches skipped: {len(ambiguous)}", sorted(set(ambiguous))[:10])
 print("Pitching data source:", audit.loc[audit.pitching_board, "pitching_data"].value_counts().to_dict())
 assert len(missing) == 0, "Some available players are not on any board"
