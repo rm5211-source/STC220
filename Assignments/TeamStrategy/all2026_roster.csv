@@ -1,0 +1,577 @@
+TrackmanName,TrackmanBatterID,TrackmanPitcherID,SynergyName,NCAAName,TrackmanTeam,Team,Year,RosterPosition,Bats,Throws,PositionsPlayed,PA,IP,TeamBudget,NIL
+"Alvarez, Andreas",,813951.0,"Alvarez, Andreas",Andreas Alvarez,AUB_TIG,Auburn University,So.,P,,RHP,SP 100%,0,85.0,1495000,85000
+"Belyeu, Cade",811297.0,,"Belyeu, Cade",Cade Belyeu,AUB_TIG,Auburn University,Jr.,OF,LHB,RHP,CF 56% / RF 35%,123,0.0,1495000,0
+"Belza, Taylor",828159.0,,"Belza, Taylor",Taylor Belza,AUB_TIG,Auburn University,Fr.,C,LHB,RHP,DH 88% / C 12%,41,0.0,1495000,0
+"Bingaman, Ethin",815810.0,815810.0,"Bingaman, Ethin",Ethin Bingaman,AUB_TIG,Auburn University,Fr.,UT,RHB,RHP,1B 79% / RF 18%,248,1.0,1495000,45000
+"Brewer, Garrett",,838104.0,"Brewer, Garrett",Garrett Brewer,AUB_TIG,Auburn University,Jr.,P,LHB,LHP,CP 53% / RP 47%,0,18.3,1495000,0
+"Carter, Bristol",806043.0,,"Carter, Bristol",Bristol Carter,AUB_TIG,Auburn University,So.,OF,RHB,RHP,CF 100%,196,0.0,1495000,70000
+"Chancellor, Abe",,830185.0,"Chancellor, Abe",Abe Chancellor,AUB_TIG,Auburn University,Sr.,P,,LHP,RP 75% / CP 25%,0,12.7,1495000,0
+"Clay, Todd",832174.0,,"Clay, Todd",Todd Clay,AUB_TIG,Auburn University,Sr.,INF,RHB,RHP,3B 52% / DH 36% / 1B 11%,51,0.0,1495000,0
+"Combs, Caiden",831476.0,,"Combs, Caiden",Caiden Combs,AUB_TIG,Auburn University,Fr.,INF,RHB,RHP,DH 67% / 1B 33%,16,0.0,1495000,0
+"Cormier, LJ",,834576.0,"Cormier, LJ",LJ Cormier,AUB_TIG,Auburn University,Fr.,P,,RHP,RP 78% / CP 22%,0,50.3,1495000,120000
+"de Jong, Justice",,815863.0,"de Jong, Justice",Justice de Jong,AUB_TIG,Auburn University,Fr.,P,,RHP,RP 100%,0,5.3,1495000,0
+"Farber, Ryne",822903.0,,"Farber, Ryne",Ryne Farber,AUB_TIG,Auburn University,Jr.,INF,SHB,RHP,SS 100%,17,0.0,1495000,0
+"Fralick, Chase",812834.0,,"Fralick, Chase",Chase Fralick,AUB_TIG,Auburn University,So.,UT,LHB,RHP,C 81% / 1B 11%,289,0.0,1495000,205000
+"Gatwood, Connor",,815192.0,"Gatwood, Connor ",Connor Gatwood,AUB_TIG,Auburn University,Fr.,P,,RHP,RP 58% / CP 42%,0,1.7,1495000,0
+"Graves, Griffin",,806089.0,"Graves, Griffin",Griffin Graves,AUB_TIG,Auburn University,Jr.,P,,LHP,SP 80% / RP 20%,0,13.7,1495000,0
+"Gregorio, Logan",834964.0,,"Gregorio, Logan",Logan Gregorio,AUB_TIG,Auburn University,Sr.,UT,LHB,RHP,DH 98%,62,0.0,1495000,0
+"Guevara, Eric",804561.0,,"Guevara, Eric",Eric Guevara,AUB_TIG,Auburn University,Jr.,INF,RHB,RHP,3B 86% / SS 14%,284,0.0,1495000,105000
+"Harden, Ethan",,809891.0,"Harden, Ethan",Ethan Harden,AUB_TIG,Auburn University,Jr.,P,RHB,LHP,RP 76% / CP 24%,0,6.3,1495000,0
+"Hetzler, Ryan",,830184.0,"Hetzler, Ryan",Ryan Hetzler,AUB_TIG,Auburn University,Jr.,P,RHB,RHP,CP 59% / RP 30% / SP 10%,0,37.0,1495000,55000
+"Johnston, Jett",,814347.0,"Johnston, Jett",Jett Johnston,AUB_TIG,Auburn University,Jr.,UT,RHB,RHP,RP 90% / CP 10%,0,24.0,1495000,20000
+"Kulik, Marcel",,832380.0,"Kulik, Marcel",Marcel Kulik,AUB_TIG,Auburn University,So.,P,RHB,RHP,RP 91%,0,13.0,1495000,0
+"Madrigal, Eddie",813794.0,,"Madrigal, Eddie",Eddie Madrigal,AUB_TIG,Auburn University,Jr.,INF,LHB,RHP,DH 65% / 1B 35%,89,0.0,1495000,0
+"Marciano, Jake",,827673.0,"Marciano, Jake",Jake Marciano,AUB_TIG,Auburn University,So.,P,LHB,LHP,SP 100%,0,86.7,1495000,115000
+"McCraine, Brandon",830187.0,,"McCraine, Brandon",Brandon McCraine,AUB_TIG,Auburn University,Fr.,INF,RHB,RHP,SS 81% / 2B 13%,252,0.0,1495000,60000
+"McCraine, Mason",834854.0,,"McCraine, Mason",Mason McCraine,AUB_TIG,Auburn University,Fr.,UT,LHB,LHP,RF 87%,216,0.0,1495000,60000
+"Petrovic, Alex",,830186.0,"Petrovic, Alex",Alex Petrovic,AUB_TIG,Auburn University,So.,P,,RHP,SP 100%,0,92.7,1495000,405000
+"Roberts, Saxon",,820826.0,"Roberts, Saxon",Saxon Roberts,AUB_TIG,Auburn University,So.,P,,RHP,RP 100%,0,0.0,1495000,0
+"Sanders, Jackson",,815160.0,"Sanders, Jackson",Jackson Sanders,AUB_TIG,Auburn University,So.,P,,LHP,SP 54% / CP 30% / RP 15%,0,70.3,1495000,110000
+"Steele, Lucas",823780.0,,"Steele, Lucas",Lucas Steele,AUB_TIG,Auburn University,Sr.,C,SHB,RHP,C 51% / DH 41%,108,0.0,1495000,0
+"Terrell, Bub",825565.0,,"Terrell, Bub",Bub Terrell,AUB_TIG,Auburn University,So.,OF,LHB,LHP,LF 90%,271,0.0,1495000,40000
+"Thompson, Ty",828104.0,,"Thompson, Ty",Ty Thompson,AUB_TIG,Auburn University,Fr.,INF,RHB,RHP,2B 100%,1,0.0,1495000,0
+"Whalen, Drew",,838103.0,"Whalen, Drew",Drew Whalen,AUB_TIG,Auburn University,Jr.,P,RHB,RHP,RP 85% / CP 15%,0,11.0,1495000,0
+,,,,Trevor Booton,AUB_TIG,Auburn University,So.,P,,RHP,,0,0.0,1495000,0
+,,,,Mason Koch,AUB_TIG,Auburn University,Sr.,P,RHB,RHP,,0,0.0,1495000,0
+,,,,Wade Shelley,AUB_TIG,Auburn University,Fr.,OF,RHB,RHP,,0,0.0,1495000,0
+,,,,Clayton Armah,AUB_TIG,Auburn University,Fr.,UT,RHB,RHP,,0,0.0,1495000,0
+"Arrambide, Cade",806679.0,,"Arrambide, Cade",Cade Arrambide,LSU_TIG,Louisiana State University,So.,C,RHB,RHP,C 73% / DH 27%,223,0.0,405000,80000
+"Braun, Mason",816096.0,,"Braun, Mason",Mason Braun,LSU_TIG,Louisiana State University,Fr.,OF,LHB,LHP,1B 48% / DH 27% / RF 14%,187,0.0,405000,25000
+"Brown, Jake",806701.0,,"Brown, Jake",Jake Brown,LSU_TIG,Louisiana State University,Jr.,OF,LHB,LHP,RF 97%,194,0.0,405000,35000
+"Caraway, Trent",800620.0,,"Caraway, Trent",Trent Caraway,LSU_TIG,Louisiana State University,Jr.,INF,RHB,RHP,3B 82% / 2B 18%,87,0.0,405000,0
+"Clauss, Ethan",815980.0,,"Clauss, Ethan",Ethan Clauss,LSU_TIG,Louisiana State University,Fr.,INF,LHB,RHP,2B 67% / SS 33%,4,0.0,405000,0
+"Cowan, Zac",,828823.0,"Cowan, Zac",Zac Cowan,LSU_TIG,Louisiana State University,Sr.,P,SHB,RHP,RP 53% / SP 36% / CP 11%,0,44.0,405000,5000
+"Curiel, Derek",815156.0,,"Curiel, Derek",Derek Curiel,LSU_TIG,Louisiana State University,So.,OF,LHB,LHP,CF 98%,274,0.0,405000,105000
+"Dardar, Seth",830362.0,,"Dardar, Seth",Seth Dardar,LSU_TIG,Louisiana State University,Sr.,INF,LHB,RHP,2B 70% / DH 12%,153,0.0,405000,0
+"Dathe, Dax",,686590.0,"Dathe, Dax",Dax Dathe,LSU_TIG,Louisiana State University,Sr.,P,RHB,RHP,RP 86% / CP 14%,0,6.3,405000,0
+"Evans, Casan",,815786.0,"Evans, Casan",Casan Evans,LSU_TIG,Louisiana State University,So.,P,RHB,RHP,SP 97%,0,60.7,405000,25000
+"Fontenot, Grant",,701584.0,"Fontenot, Grant",Grant Fontenot,LSU_TIG,Louisiana State University,Sr.,P,RHB,RHP,RP 64% / SP 28%,0,32.3,405000,0
+"Garcia, Santiago",,10147459.0,"Garcia, Santiago",Santiago Garcia,LSU_TIG,Louisiana State University,Jr.,P,LHB,LHP,RP 92%,0,22.7,405000,0
+"Guidry, Gavin",,702633.0,"Guidry, Gavin",Gavin Guidry,LSU_TIG,Louisiana State University,Jr.,P,RHB,RHP,RP 65% / SP 18% / CP 17%,0,43.7,405000,5000
+"Harden, Daniel",826541.0,,"Harden, Daniel",Daniel Harden,LSU_TIG,Louisiana State University,Jr.,OF,LHB,LHP,LF 60% / DH 27% / RF 13%,28,0.0,405000,0
+"Lachenmayer, Danny",,837273.0,"Lachenmayer, Danny",Danny Lachenmayer,LSU_TIG,Louisiana State University,So.,P,RHB,LHP,RP 73% / SP 27%,0,16.7,405000,0
+"Milam, Steven",800625.0,,"Milam, Steven",Steven Milam,LSU_TIG,Louisiana State University,Jr.,INF,SHB,RHP,SS 100%,271,0.0,405000,40000
+"Moore, Cooper",,806489.0,"Moore, Cooper",Cooper Moore,LSU_TIG,Louisiana State University,Jr.,P,RHB,RHP,SP 100%,0,32.0,405000,15000
+"Noot, Jaden",,702562.0,"Noot, Jaden",Jaden Noot,LSU_TIG,Louisiana State University,Jr.,P,RHB,RHP,RP 50% / SP 48%,0,9.3,405000,0
+"Patrick, William",828065.0,,"Patrick, William",William Patrick,LSU_TIG,Louisiana State University,Fr.,OF,RHB,RHP,RF 90%,51,0.0,405000,0
+"Paz, Marcos",,815602.0,"Paz, Marcos",Marcos Paz,LSU_TIG,Louisiana State University,Fr.,P,RHB,RHP,SP 58% / RP 37%,0,29.3,405000,0
+"Pearson, John",816162.0,,"Pearson, John",John Pearson,LSU_TIG,Louisiana State University,So.,INF,RHB,RHP,3B 90%,134,0.0,405000,10000
+"Plog, Ethan",,827725.0,"Plog, Ethan",Ethan Plog,LSU_TIG,Louisiana State University,So.,P,LHB,LHP,RP 100%,0,15.3,405000,0
+"Primeaux, DJ",,1000138024.0,DJ Primeaux,DJ Primeaux,LSU_TIG,Louisiana State University,Jr.,P,LHB,LHP,RP 100%,0,2.3,405000,0
+"Ricken, Reagan",,1000258857.0,"Ricken, Reagan",Reagan Ricken,LSU_TIG,Louisiana State University,Fr.,P,RHB,RHP,RP 67% / SP 22% / CP 11%,0,19.3,405000,0
+"Rizy, Mavrick",,807259.0,"Rizy, Mavrick",Mavrick Rizy,LSU_TIG,Louisiana State University,So.,P,RHB,RHP,RP 93%,0,21.3,405000,0
+"Ruckert, Jack",828180.0,,"Ruckert, Jack",Jack Ruckert,LSU_TIG,Louisiana State University,Fr.,INF,LHB,RHP,2B 99%,82,0.0,405000,0
+"Schmidt, William",,815537.0,"Schmidt, William",William Schmidt,LSU_TIG,Louisiana State University,So.,P,RHB,RHP,SP 100%,0,64.0,405000,0
+"Serna, Omar",815788.0,,"Serna Jr., Omar",Omar Serna Jr.,LSU_TIG,Louisiana State University,Fr.,C,RHB,RHP,C 51% / DH 46%,185,0.0,405000,45000
+"Sheerin, Deven",,828822.0,"Sheerin, Deven",Deven Sheerin,LSU_TIG,Louisiana State University,So.,P,RHB,RHP,RP 77% / CP 23%,0,37.7,405000,5000
+"Simpson, Brayden",835719.0,,"Simpson, Brayden",Brayden Simpson,LSU_TIG,Louisiana State University,Sr.,INF,RHB,RHP,2B 43% / LF 31% / 3B 13%,59,0.0,405000,0
+"Stanfield, Chris",702525.0,,"Stanfield, Chris",Chris Stanfield,LSU_TIG,Louisiana State University,Sr.,OF,RHB,RHP,LF 93%,138,0.0,405000,0
+"Theophilus, Zion",,812173.0,"Theophilus, Zion",Zion Theophilus,LSU_TIG,Louisiana State University,Fr.,P,LHB,RHP,RP 99%,0,16.3,405000,0
+"Williams, Cooper",,815570.0,"Williams, Cooper",Cooper Williams,LSU_TIG,Louisiana State University,So.,P,LHB,LHP,RP 92%,0,17.0,405000,0
+"Yamin IV, Edward",825096.0,,Edward Yamin IV,Edward Yamin IV,LSU_TIG,Louisiana State University,Jr.,C,RHB,RHP,LF 37% / DH 24% / 1B 21%,51,0.0,405000,0
+"Yorke, Zach",808905.0,,"Yorke, Zach",Zach Yorke,LSU_TIG,Louisiana State University,Sr.,UT,LHB,RHP,1B 97%,158,0.0,405000,10000
+,,,,Jonah Aase,LSU_TIG,Louisiana State University,Fr.,P,LHB,LHP,,0,0.0,405000,0
+"Bauer, Jack",,815627.0,"Bauer, Jack",Jack Bauer,MSU_BDG,Mississippi State University,Fr.,P,LHB,LHP,RP 90% / CP 10%,0,26.7,1520000,0
+"Beliveau, Tanner",,828053.0,"Beliveau, Tanner",Tanner Beliveau,MSU_BDG,Mississippi State University,Fr.,P,RHB,RHP,RP 70% / CP 30%,0,1.7,1520000,0
+"Bevis, Blake",838765.0,,"Bevis, Blake",Blake Bevis,MSU_BDG,Mississippi State University,Sr.,1B,RHB,RHP,1B 76% / LF 24%,99,0.0,1520000,15000
+"Billingsley, Chris",,814695.0,"Billingsley Jr., Chris",Chris Billingsley Jr.,MSU_BDG,Mississippi State University,Jr.,P,RHB,RHP,SP 54% / RP 46%,0,23.7,1520000,0
+"Chance, Bryce",820842.0,,"Chance, Bryce",Bryce Chance,MSU_BDG,Mississippi State University,Sr.,OF,RHB,RHP,LF 57% / CF 38%,251,0.0,1520000,110000
+"Davis, Ben",,1000369101.0,"Davis, Ben",Ben Davis,MSU_BDG,Mississippi State University,Sr.,P,RHB,RHP,RP 70% / CP 30%,0,47.0,1520000,50000
+"Fowler, Peyton",,835866.0,"Fowler, Peyton",Peyton Fowler,MSU_BDG,Mississippi State University,Fr.,P,RHB,RHP,RP 77% / CP 23%,0,6.3,1520000,0
+"Frei, Gehrig",831539.0,,"Frei, Gehrig",Gehrig Frei,MSU_BDG,Mississippi State University,Sr.,INF,SHB,RHP,2B 94%,259,0.0,1520000,100000
+"Gleason, Jack",,831541.0,"Gleason, Jack",Jack Gleason,MSU_BDG,Mississippi State University,Fr.,P,RHB,RHP,RP 86% / CP 14%,0,26.3,1520000,10000
+"James, Chone",827316.0,,"James, Chone",Chone James,MSU_BDG,Mississippi State University,So.,INF,RHB,RHP,C 92%,61,0.0,1520000,0
+"Kirk, William",,815478.0,"Kirk, William",William Kirk,MSU_BDG,Mississippi State University,Fr.,P,LHB,LHP,RP 74% / SP 26%,0,5.7,1520000,0
+"Logar, Jackson",,838764.0,"Logar, Jackson",Jackson Logar,MSU_BDG,Mississippi State University,Jr.,P,RHB,RHP,RP 100%,0,1.0,1520000,0
+"McPherson, Ryan",,804439.0,"McPherson, Ryan",Ryan McPherson,MSU_BDG,Mississippi State University,So.,P,RHB,RHP,SP 100%,0,43.0,1520000,55000
+"Mershon, Peter",828079.0,,"Mershon, Peter",Peter Mershon,MSU_BDG,Mississippi State University,Fr.,UT,RHB,RHP,DH 100%,15,0.0,1520000,0
+"Milewski, Kevin",831000.0,,Kevin Milewski,Kevin Milewski,MSU_BDG,Mississippi State University,Jr.,C,RHB,RHP,C 100%,154,0.0,1520000,25000
+"Miller, Maddox",,834974.0,"Miller, Maddox",Maddox Miller,MSU_BDG,Mississippi State University,Fr.,P,LHB,LHP,RP 85%,0,25.7,1520000,15000
+"Nunnallee, James",825763.0,,"Nunnallee, James",James Nunnallee,MSU_BDG,Mississippi State University,So.,OF,LHB,RHP,RF 73% / LF 25%,64,0.0,1520000,0
+"Parker, Jacob",815834.0,,"Parker, Jacob",Jacob Parker,MSU_BDG,Mississippi State University,Fr.,OF,LHB,RHP,RF 96%,205,0.0,1520000,115000
+"Pitzer, Tyler",,814197.0,"Pitzer, Tyler",Tyler Pitzer,MSU_BDG,Mississippi State University,Jr.,P,LHB,RHP,RP 74% / CP 13% / SP 13%,0,30.0,1520000,30000
+"Raymond, Andrew",838762.0,,"Raymond, Andrew",Andrew Raymond,MSU_BDG,Mississippi State University,So.,C,LHB,RHP,C 100%,54,0.0,1520000,20000
+"Reese, Ace",814505.0,,"Reese, Ace",Ace Reese,MSU_BDG,Mississippi State University,Jr.,INF,LHB,RHP,3B 100%,292,0.0,1520000,230000
+"Rhodes, Parker",,1000218715.0,"Rhodes, Parker",Parker Rhodes,MSU_BDG,Mississippi State University,Fr.,P,RHB,RHP,RP 85% / CP 15%,0,11.3,1520000,5000
+"Sanders, Gatlin",831542.0,,"Sanders, Gatlin",Gatlin Sanders,MSU_BDG,Mississippi State University,Sr.,INF,LHB,RHP,2B 54% / SS 46%,17,0.0,1520000,0
+"Stallman, Reed",827671.0,,"Stallman, Reed",Reed Stallman,MSU_BDG,Mississippi State University,Sr.,1B,LHB,LHP,1B 96%,205,0.0,1520000,140000
+"Stone, Duke",,831536.0,"Stone, Duke",Duke Stone,MSU_BDG,Mississippi State University,So.,P,RHB,RHP,SP 93%,0,79.7,1520000,25000
+"Sullivan, Noah",813559.0,,"Sullivan, Noah",Noah Sullivan,MSU_BDG,Mississippi State University,Sr.,UT,RHB,RHP,DH 95%,266,0.0,1520000,225000
+"Sweeney, Brendan",,821310.0,"Sweeney, Brendan",Brendan Sweeney,MSU_BDG,Mississippi State University,Sr.,P,RHB,RHP,RP 49% / CP 28% / SP 23%,0,20.0,1520000,0
+"Teel, Aidan",813359.0,,"Teel, Aidan",Aidan Teel,MSU_BDG,Mississippi State University,Jr.,OF,LHB,RHP,CF 99%,168,0.0,1520000,15000
+"Valincius, Tomas",,815561.0,"Valincius, Tomas",Tomas Valincius,MSU_BDG,Mississippi State University,So.,P,LHB,LHP,SP 100%,0,97.7,1520000,275000
+"Valincius, Vytas",695756.0,,"Valincius, Vytas",Vytas Valincius,MSU_BDG,Mississippi State University,Sr.,OF,RHB,RHP,LF 69% / RF 27%,132,0.0,1520000,25000
+"Webb, Maddox",,703570.0,"Webb, Maddox",Maddox Webb,MSU_BDG,Mississippi State University,Jr.,P,RHB,RHP,RP 79% / CP 21%,0,25.3,1520000,0
+"Woodson, Ryder",829665.0,,"Woodson, Ryder",Ryder Woodson,MSU_BDG,Mississippi State University,So.,INF,RHB,RHP,SS 100%,234,0.0,1520000,20000
+"Wyers, Drew",805587.0,,"Wyers, Drew",Drew Wyers,MSU_BDG,Mississippi State University,Sr.,INF,RHB,RHP,2B 54% / SS 31%,78,0.0,1520000,15000
+,,,,Patrick Spencer Jr.,MSU_BDG,Mississippi State University,So.,P,RHB,RHP,,0,0.0,1520000,0
+,,,,Charlie Wortham,MSU_BDG,Mississippi State University,Fr.,UT,RHB,RHP,,0,0.0,1520000,0
+,,,,Nick Frontino,MSU_BDG,Mississippi State University,Fr.,INF,RHB,RHP,,0,0.0,1520000,0
+"Becker, Zane",815591.0,,"Becker, Zane",Zane Becker,TEX_AGG,Texas A&M University,So.,C,RHB,RHP,C 100%,17,0.0,775000,0
+"Billings, Luke",805607.0,805607.0,"Billings, Luke",Luke Billings,TEX_AGG,Texas A&M University,Fr.,UT,RHB,RHP,RP 100%,1,1.3,775000,0
+"Binderup, Blake",702713.0,,"Binderup, Blake",Blake Binderup,TEX_AGG,Texas A&M University,Jr.,INF,RHB,RHP,DH 55% / 1B 45%,110,0.0,775000,25000
+"Bond, Hunter",,838499.0,"Bond, Hunter",Hunter Bond,TEX_AGG,Texas A&M University,Jr.,P,LHB,LHP,RP 100%,0,9.3,775000,0
+"Chestnut, Travis",809764.0,,"Chestnut, Travis",Travis Chestnut,TEX_AGG,Texas A&M University,Sr.,UT,RHB,RHP,2B 70% / CF 30%,59,0.0,775000,5000
+"Cunningham, Grant",,822707.0,"Cunningham, Grant",Grant Cunningham,TEX_AGG,Texas A&M University,Sr.,P,RHB,RHP,RP 93%,0,33.0,775000,0
+"Darden, Ethan",,703443.0,"Darden, Ethan",Ethan Darden,TEX_AGG,Texas A&M University,Sr.,P,LHB,LHP,RP 68% / SP 30%,0,34.0,775000,0
+"Duer, Jake",808786.0,,"Duer, Jake",Jake Duer,TEX_AGG,Texas A&M University,Sr.,OF,LHB,LHP,LF 73% / DH 27%,256,0.0,775000,30000
+"Erickson, Sam",815384.0,,"Erickson, Sam",Sam Erickson,TEX_AGG,Texas A&M University,So.,OF,RHB,LHP,LF 100%,3,0.0,775000,0
+"Farr, Sawyer",820828.0,,"Farr, Sawyer",Sawyer Farr,TEX_AGG,Texas A&M University,So.,INF,SHB,RHP,2B 98%,50,0.0,775000,0
+"Freshcorn, Clayton",,827621.0,"Freshcorn, Clayton",Clayton Freshcorn,TEX_AGG,Texas A&M University,Jr.,P,RHB,RHP,CP 55% / RP 31% / SP 14%,0,54.3,775000,75000
+"Grahovac, Gavin",800606.0,,"Grahovac, Gavin",Gavin Grahovac,TEX_AGG,Texas A&M University,Jr.,INF,RHB,RHP,1B 83% / 3B 17%,273,0.0,775000,80000
+"Hacopian, Christopher",806680.0,,Chris Hacopian,Chris Hacopian,TEX_AGG,Texas A&M University,Jr.,INF,RHB,RHP,2B 68% / DH 32%,195,0.0,775000,40000
+"Harrison, Bear",824424.0,,Bear Harrison,Bear Harrison,TEX_AGG,Texas A&M University,Jr.,C,RHB,RHP,C 100%,222,0.0,775000,120000
+"Hubert, Cole",,838500.0,"Hubert, Cole",Cole Hubert,TEX_AGG,Texas A&M University,Fr.,P,LHB,LHP,SP 49% / RP 48%,0,19.3,775000,0
+"Jordan, Wesley",822751.0,,"Jordan, Wesley",Wesley Jordan,TEX_AGG,Texas A&M University,Sr.,UT,RHB,RHP,DH 100%,76,0.0,775000,5000
+"Kellner, Boston",828162.0,,"Kellner, Boston",Boston Kellner,TEX_AGG,Texas A&M University,Fr.,INF,RHB,RHP,SS 100%,223,0.0,775000,5000
+"Kiel II, Terrence",10069127.0,,"Kiel II, Terrence",Terrence Kiel II,TEX_AGG,Texas A&M University,So.,OF,RHB,RHP,RF 55% / LF 45%,160,0.0,775000,20000
+"LaBuda, Blake",1000297905.0,,"LaBuda, Blake",Blake LaBuda,TEX_AGG,Texas A&M University,Sr.,C,RHB,RHP,C 83% / DH 17%,9,0.0,775000,0
+"Lyons, Gavin",,827436.0,"Lyons, Gavin",Gavin Lyons,TEX_AGG,Texas A&M University,So.,P,RHB,RHP,RP 75% / SP 17%,0,69.3,775000,0
+"Moss, Weston",,814320.0,"Moss, Weston",Weston Moss,TEX_AGG,Texas A&M University,Jr.,P,RHB,RHP,SP 99%,0,64.3,775000,20000
+"Partida, Nicholas",10100750.0,,"Partida, Nico",Nico Partida,TEX_AGG,Texas A&M University,Fr.,UT,RHB,RHP,3B 100%,213,0.0,775000,85000
+"Powell, Cooper",,838501.0,"Powell, Cooper",Cooper Powell,TEX_AGG,Texas A&M University,Fr.,P,LHB,LHP,RP 95%,0,12.3,775000,0
+"Royo, Ben",809786.0,,"Royo, Ben",Ben Royo,TEX_AGG,Texas A&M University,Sr.,INF,RHB,RHP,2B 75% / SS 25%,51,0.0,775000,5000
+"Sdao, Shane",,805658.0,"Sdao, Shane",Shane Sdao,TEX_AGG,Texas A&M University,Jr.,P,LHB,LHP,SP 84% / RP 16%,0,71.7,775000,0
+"Sims, Aiden",,831365.0,"Sims, Aiden",Aiden Sims,TEX_AGG,Texas A&M University,So.,P,LHB,RHP,SP 100%,0,68.0,775000,60000
+"Sorrell, Caden",811294.0,,"Sorrell, Caden",Caden Sorrell,TEX_AGG,Texas A&M University,Jr.,OF,LHB,LHP,CF 97%,265,0.0,775000,190000
+"Stewart, Joshua",,1000113361.0,Joshua Stewart,Josh Stewart,TEX_AGG,Texas A&M University,Sr.,P,RHB,RHP,CP 100%,0,6.3,775000,0
+"Vargas, Juan",,10957559.0,"Vargas, Juan",Juan Vargas,TEX_AGG,Texas A&M University,Jr.,P,RHB,RHP,RP 73% / SP 27%,0,26.3,775000,0
+"Vincent, Hunter",,1000298142.0,"Vincent, Hunter",Hunter Vincent,TEX_AGG,Texas A&M University,Fr.,P,LHB,LHP,RP 96%,0,11.3,775000,0
+"Wilson, Jorian",829199.0,,"Wilson, Jorian",Jorian Wilson,TEX_AGG,Texas A&M University,Fr.,OF,LHB,RHP,RF 100%,154,0.0,775000,10000
+,,,,Caden McCoy,TEX_AGG,Texas A&M University,So.,P,RHB,LHP,,0,0.0,775000,0
+,,,,David Ramirez,TEX_AGG,Texas A&M University,Fr.,P,LHB,LHP,,0,0.0,775000,0
+,,,,Cooper Fulbright,TEX_AGG,Texas A&M University,Fr.,P,RHB,RHP,,0,0.0,775000,0
+,,,,MJ Bollinger,TEX_AGG,Texas A&M University,Jr.,P,RHB,RHP,,0,0.0,775000,0
+,,,,Elijah Batista,TEX_AGG,Texas A&M University,Sr.,INF,RHB,RHP,,1,0.0,775000,0
+"Adams, Zane",,806019.0,"Adams, Zane",Zane Adams,ALA_CRI,University of Alabama,Jr.,P,LHB,LHP,SP 100%,0,90.3,410000,15000
+"Alcock, Bobby",,805275.0,"Alcock, Bobby",Bobby Alcock,ALA_CRI,University of Alabama,Sr.,P,RHB,RHP,RP 49% / SP 43%,0,16.3,410000,0
+"Banks, Hagan",,695487.0,"Banks, Hagan",Hagan Banks,ALA_CRI,University of Alabama,Sr.,P,RHB,RHP,RP 55% / CP 45%,0,23.3,410000,5000
+"Barnett, Caleb",1000111109.0,,"Barnett, Caleb",Caleb Barnett,ALA_CRI,University of Alabama,Fr.,INF,RHB,RHP,DH 90% / 3B 10%,14,0.0,410000,0
+"Blackwood, JT",,1000362455.0,"Blackwood, JT",JT Blackwood,ALA_CRI,University of Alabama,Sr.,P,RHB,RHP,SP 80% / RP 20%,0,30.3,410000,5000
+"Chiarodo, Joseph",1000116238.0,1000116238.0,Joseph Chiarodo,Joe Chiarodo,ALA_CRI,University of Alabama,Fr.,OF,RHB,RHP,SP 53% / RP 32% / CP 16%,2,4.3,410000,0
+"Crowther, Ashton",,701372.0,"Crowther, Ashton",Ashton Crowther,ALA_CRI,University of Alabama,Jr.,P,LHB,LHP,RP 74% / CP 26%,0,36.3,410000,15000
+"Fay, Tyler",,823789.0,"Fay, Tyler",Tyler Fay,ALA_CRI,University of Alabama,Jr.,P,RHB,RHP,SP 100%,0,109.0,410000,90000
+"Fowler, Bryce",830736.0,,"Fowler, Bryce",Bryce Fowler,ALA_CRI,University of Alabama,Sr.,OF,LHB,LHP,CF 100%,288,0.0,410000,105000
+"Heiberger, Matthew",,814107.0,"Heiberger, Matthew",Matthew Heiberger,ALA_CRI,University of Alabama,Jr.,P,LHB,LHP,RP 84% / CP 16%,0,45.0,410000,0
+"Hines, Eric",10116414.0,,"Hines, Eric",Eric Hines,ALA_CRI,University of Alabama,Fr.,OF,RHB,RHP,LF 57% / DH 43%,147,0.0,410000,5000
+"Holt, Brennan",801429.0,,"Holt, Brennan",Brennan Holt,ALA_CRI,University of Alabama,Sr.,INF,LHB,RHP,2B 95%,252,0.0,410000,0
+"Humphrey, Kaden",,835419.0,"Humphrey, Kaden",Kaden Humphrey,ALA_CRI,University of Alabama,Sr.,P,RHB,RHP,RP 100%,0,1.7,410000,0
+"Kittrell, Zachary",,830747.0,Zach Kittrell,Zach Kittrell,ALA_CRI,University of Alabama,Sr.,P,RHB,RHP,RP 100%,0,1.3,410000,0
+"Kroberger, Chase",10119626.0,,"Kroberger, Chase",Chase Kroberger,ALA_CRI,University of Alabama,Fr.,OF,RHB,RHP,LF 37% / CF 33% / RF 30%,32,0.0,410000,0
+"Lebron, Justin",807311.0,,"Lebron, Justin",Justin Lebron,ALA_CRI,University of Alabama,Jr.,INF,RHB,RHP,SS 100%,285,0.0,410000,70000
+"Lemm, Johnny",1000221262.0,,John Lemm,John Lemm,ALA_CRI,University of Alabama,Sr.,C,LHB,RHP,C 67% / DH 33%,240,0.0,410000,0
+"Morris, Austin",,10099186.0,"Morris, Austin",Austin Morris,ALA_CRI,University of Alabama,Jr.,P,RHB,RHP,RP 100%,0,17.3,410000,0
+"Neal, Brady",702272.0,,"Neal, Brady",Brady Neal,ALA_CRI,University of Alabama,Sr.,C,LHB,RHP,C 43% / RF 41%,261,0.0,410000,60000
+"Osterhouse, Justin",835276.0,,"Osterhouse, Justin",Justin Osterhouse,ALA_CRI,University of Alabama,Jr.,INF,LHB,RHP,LF 98%,124,0.0,410000,5000
+"Pesci, Anthony",,813146.0,"Pesci, Anthony",Anthony Pesci,ALA_CRI,University of Alabama,So.,P,LHB,RHP,RP 68% / CP 32%,0,5.7,410000,0
+"Purdy, Andrew",1000303453.0,,"Purdy, Andrew",Andrew Purdy,ALA_CRI,University of Alabama,Fr.,INF,LHB,RHP,1B 79% / DH 21%,66,0.0,410000,0
+"Robertson, Tate",,830743.0,"Robertson, Tate",Tate Robertson,ALA_CRI,University of Alabama,Sr.,P,LHB,LHP,RP 82% / CP 18%,0,4.0,410000,0
+"Sarna, Owen",,1000304012.0,"Sarna, Owen",Owen Sarna,ALA_CRI,University of Alabama,Jr.,P,RHB,RHP,RP 100%,0,9.3,410000,0
+"Smyers, Luke",,1000187357.0,"Smyers, Luke",Luke Smyers,ALA_CRI,University of Alabama,Fr.,P,LHB,LHP,RP 69% / SP 26%,0,13.7,410000,0
+"Steckmesser, Evan",,1000449157.0,"Steckmesser, Evan",Evan Steckmesser,ALA_CRI,University of Alabama,Sr.,P,LHB,LHP,RP 77% / CP 23%,0,23.7,410000,5000
+"Taylor, Evan",10103076.0,,"Taylor, Evan",Evan Taylor,ALA_CRI,University of Alabama,Fr.,OF,RHB,RHP,RF 100%,7,0.0,410000,0
+"Torres, Jason",701362.0,,"Torres, Jason",Jason Torres,ALA_CRI,University of Alabama,Sr.,INF,RHB,RHP,3B 100%,271,0.0,410000,0
+"Upchurch, Myles",,1000187374.0,"Upchurch, Myles",Myles Upchurch,ALA_CRI,University of Alabama,Fr.,P,RHB,RHP,SP 100%,0,72.0,410000,25000
+"Vaughn, Luke",814474.0,,"Vaughn, Luke",Luke Vaughn,ALA_CRI,University of Alabama,Jr.,C,RHB,RHP,1B 100%,211,0.0,410000,5000
+,,,,Zack Johnson,ALA_CRI,University of Alabama,Fr.,C,RHB,RHP,,0,0.0,410000,0
+,,,,Ross Lindsey,ALA_CRI,University of Alabama,Fr.,P,LHB,LHP,,0,0.0,410000,0
+,,,,Jon Young Jr.,ALA_CRI,University of Alabama,So.,INF,LHB,RHP,,0,0.0,410000,0
+,,,,Will Rhine,ALA_CRI,University of Alabama,Fr.,INF,SHB,RHP,,0,0.0,410000,0
+,,,,Sam Christiansen,ALA_CRI,University of Alabama,Jr.,INF,LHB,LHP,,0,0.0,410000,0
+,,,,Logen Devenport,ALA_CRI,University of Alabama,Sr.,OF,RHB,RHP,,0,0.0,410000,0
+"Aloy, Kuhio",821920.0,,Kuhio Aloy,Kuhio Aloy,ARK_RAZ,University of Arkansas,Jr.,OF,RHB,RHP,DH 72% / RF 28%,199,0.0,945000,0
+"Briscoe, Tye",,806433.0,"Briscoe, Tye",Tye Briscoe,ARK_RAZ,University of Arkansas,Fr.,UT,LHB,LHP,CP 75% / RP 25%,0,1.0,945000,0
+"Brissey, Mark",,815978.0,"Brissey, Mark",Mark Brissey,ARK_RAZ,University of Arkansas,Fr.,P,RHB,RHP,RP 69% / CP 18% / SP 13%,0,16.3,945000,0
+"Brumbaugh, Carson",815630.0,815630.0,"Brumbaugh, Carson",Carson Brumbaugh,ARK_RAZ,University of Arkansas,Fr.,INF,RHB,RHP,SS 89% / RP 11%,55,1.7,945000,0
+"Coil, Parker",,702689.0,"Coil, Parker",Parker Coil,ARK_RAZ,University of Arkansas,Sr.,P,RHB,LHP,RP 81% / CP 12%,0,47.3,945000,25000
+"Cornelison, Luke",,828316.0,"Cornelison, Luke",Luke Cornelison,ARK_RAZ,University of Arkansas,Fr.,UT,RHB,RHP,RP 100%,0,6.0,945000,0
+"DeCremer, James",,806056.0,"DeCremer, James",James DeCremer,ARK_RAZ,University of Arkansas,So.,P,RHB,RHP,RP 69% / SP 31%,0,19.3,945000,0
+"Dietz, Hunter",,806059.0,"Dietz, Hunter",Hunter Dietz,ARK_RAZ,University of Arkansas,So.,P,RHB,LHP,SP 100%,0,85.7,945000,200000
+"Eaves, Steele",,830326.0,"Eaves, Steele",Steele Eaves,ARK_RAZ,University of Arkansas,So.,P,RHB,RHP,RP 92%,0,43.7,945000,20000
+"Fisher, Colin",,811356.0,"Fisher, Colin",Colin Fisher,ARK_RAZ,University of Arkansas,Jr.,P,LHB,LHP,SP 66% / RP 34%,0,56.3,945000,45000
+"Gaeckle, Gabe",,806076.0,"Gaeckle, Gabe",Gabe Gaeckle,ARK_RAZ,University of Arkansas,Jr.,P,RHB,RHP,SP 77% / RP 23%,0,71.7,945000,10000
+"Gibler, Cole",,815642.0,"Gibler, Cole",Cole Gibler,ARK_RAZ,University of Arkansas,So.,P,LHB,LHP,SP 39% / RP 38% / CP 23%,0,59.3,945000,30000
+"Helfrick, Ryder",805785.0,,"Helfrick, Ryder",Ryder Helfrick,ARK_RAZ,University of Arkansas,Jr.,C,RHB,RHP,C 100%,288,0.0,945000,95000
+"Kircher, Jackson",,815651.0,"Kircher, Jackson",Jackson Kircher,ARK_RAZ,University of Arkansas,So.,P,RHB,RHP,RP 91%,0,10.7,945000,0
+"Kozeal, Camden",806498.0,,"Kozeal, Camden",Camden Kozeal,ARK_RAZ,University of Arkansas,Jr.,INF,LHB,RHP,SS 73% / 2B 26%,289,0.0,945000,210000
+"Lee, Peyton",,828077.0,"Lee, Peyton",Peyton Lee,ARK_RAZ,University of Arkansas,Fr.,P,RHB,RHP,SP 78% / RP 22%,0,15.7,945000,0
+"Lorenzini, Joey",,10922505.0,"Lorenzini, Joey",Joey Lorenzini,ARK_RAZ,University of Arkansas,Fr.,P,LHB,LHP,RP 100%,0,1.0,945000,0
+"Martin, Jordan",,815656.0,"Martin, Jordan",Jordan Martin,ARK_RAZ,University of Arkansas,Fr.,P,RHB,RHP,CP 71% / RP 29%,0,3.0,945000,0
+"McElvain, Ethan",,1000069345.0,Ethan McElvain,Ethan McElvain,ARK_RAZ,University of Arkansas,Jr.,P,SHB,LHP,RP 47% / CP 42% / SP 11%,0,38.3,945000,45000
+"McGuire, Tate",,806479.0,Tate McGuire,Tate McGuire,ARK_RAZ,University of Arkansas,Jr.,P,RHB,RHP,RP 53% / SP 47%,0,49.0,945000,20000
+"Niu, Maika",809569.0,,"Niu, Maika",Maika Niu,ARK_RAZ,University of Arkansas,Sr.,OF,RHB,RHP,CF 100%,246,0.0,945000,10000
+"Peck, Alexander",828153.0,,"Peck, Alexander",Alexander Peck,ARK_RAZ,University of Arkansas,Fr.,INF,RHB,RHP,1B 95%,28,0.0,945000,0
+"Pompey, TJ",10059561.0,,"Pompey, Tj",TJ Pompey,ARK_RAZ,University of Arkansas,Jr.,INF,RHB,RHP,3B 94%,225,0.0,945000,20000
+"Robinett, Reese",808769.0,,"Robinett, Reese",Reese Robinett,ARK_RAZ,University of Arkansas,Jr.,INF,LHB,RHP,1B 90% / 3B 10%,205,0.0,945000,5000
+"Ruiz, Damian",809452.0,,"Ruiz, Damian",Damian Ruiz,ARK_RAZ,University of Arkansas,Jr.,OF,RHB,RHP,LF 91%,245,0.0,945000,90000
+"Rutenbar, Carter",830054.0,,"Rutenbar, Carter",Carter Rutenbar,ARK_RAZ,University of Arkansas,Fr.,C,LHB,RHP,1B 37% / DH 26% / RF 22%,181,0.0,945000,35000
+"Schaefer, Landon",828100.0,,"Schaefer, Landon",Landon Schaefer,ARK_RAZ,University of Arkansas,Fr.,UT,RHB,RHP,RF 100%,7,0.0,945000,0
+"Souza, Nolan",806229.0,,"Souza, Nolan",Nolan Souza,ARK_RAZ,University of Arkansas,Jr.,INF,LHB,RHP,2B 79% / DH 11%,259,0.0,945000,20000
+"Stewart, Zack",702512.0,,"Stewart, Zack",Zack Stewart,ARK_RAZ,University of Arkansas,Sr.,OF,LHB,RHP,RF 73% / DH 23%,213,0.0,945000,65000
+"Turner, Christian",829537.0,,"Turner, Christian",Christian Turner,ARK_RAZ,University of Arkansas,Fr.,OF,LHB,RHP,LF 57% / RF 23% / CF 20%,64,0.0,945000,0
+"Willis, Carson",830327.0,,"Willis, Carson",Carson Willis,ARK_RAZ,University of Arkansas,Fr.,C,RHB,RHP,DH 100%,4,0.0,945000,0
+,,,,Brenton Clark,ARK_RAZ,University of Arkansas,Fr.,OF,LHB,RHP,,0,0.0,945000,0
+,,,,Jacob Imoto,ARK_RAZ,University of Arkansas,So.,P,LHB,LHP,,0,0.0,945000,0
+,,,,Grant Wren,ARK_RAZ,University of Arkansas,Fr.,P,RHB,RHP,,0,0.0,945000,0
+,,,,Cayden Mitchell,ARK_RAZ,University of Arkansas,Fr.,INF,RHB,RHP,,0,0.0,945000,0
+,,,,Brendan Kleiman,ARK_RAZ,University of Arkansas,Sr.,C,RHB,RHP,,1,0.0,945000,0
+"Barberi, Jackson",,815346.0,"Barberi, Jackson",Jackson Barberi,FLA_GAT,University of Florida,So.,P,RHB,RHP,RP 73% / CP 27%,0,37.3,1280000,65000
+"Barlow, Billy",,701775.0,"Barlow, Billy",Billy Barlow,FLA_GAT,University of Florida,Sr.,P,RHB,RHP,RP 70% / SP 25%,0,23.0,1280000,0
+"Biemiller, McCall",,803538.0,"Biemiller, McCall",McCall Biemiller,FLA_GAT,University of Florida,So.,P,SHB,LHP,RP 100%,0,0.0,1280000,0
+"Blair, Eli",,834125.0,"Blair, Eli",Eli Blair,FLA_GAT,University of Florida,Fr.,P,LHB,LHP,RP 100%,0,9.3,1280000,0
+"Bowen, Karson",702710.0,,"Bowen, Karson",Karson Bowen,FLA_GAT,University of Florida,Sr.,C,RHB,RHP,C 85%,249,0.0,1280000,0
+"Cyr, Blake",701331.0,,"Cyr, Blake",Blake Cyr,FLA_GAT,University of Florida,Sr.,INF,RHB,RHP,LF 89% / RF 11%,255,0.0,1280000,45000
+"Hoyt, Jackson",,828059.0,"Hoyt, Jackson",Jackson Hoyt,FLA_GAT,University of Florida,Fr.,P,LHB,LHP,RP 78% / SP 22%,0,7.3,1280000,0
+"Jones, Kyle",812807.0,,"Jones, Kyle",Kyle Jones,FLA_GAT,University of Florida,Jr.,OF,RHB,RHP,CF 98%,275,0.0,1280000,40000
+"Kendall, Jacob",815827.0,,"Kendall, Jacob",Jacob Kendall,FLA_GAT,University of Florida,Fr.,OF,LHB,RHP,LF 54% / DH 46%,89,0.0,1280000,0
+"King, Aidan",,827404.0,Aidan King,Aidan King,FLA_GAT,University of Florida,So.,P,LHB,RHP,SP 100%,0,87.0,1280000,255000
+"Kurland, Cade",804404.0,,"Kurland, Cade",Cade Kurland,FLA_GAT,University of Florida,Sr.,INF,RHB,RHP,2B 98%,212,0.0,1280000,35000
+"Lawson, Brendan",807116.0,,"Lawson, Brendan",Brendan Lawson,FLA_GAT,University of Florida,So.,INF,LHB,RHP,SS 91%,264,0.0,1280000,415000
+"Lugo-Canchola, Ernesto",,,"Lugo-canchola, Ernesto",Ernesto Lugo-Canchola,FLA_GAT,University of Florida,Sr.,P,LHB,LHP,RP 100%,0,34.3,1280000,25000
+"McDonald, Caden",803724.0,803724.0,"McDonald, Caden",Caden McDonald,FLA_GAT,University of Florida,So.,UT,RHB,RHP,RP 61% / DH 31%,103,47.3,1280000,180000
+"McNeillie, Luke",,703667.0,"Mcneillie, Luke",Luke McNeillie,FLA_GAT,University of Florida,Jr.,P,LHB,RHP,RP 63% / SP 19% / CP 18%,0,34.0,1280000,0
+"Miller, Sam",833422.0,,Sam Miller,Sam Miller,FLA_GAT,University of Florida,Sr.,INF,RHB,RHP,3B 85%,51,0.0,1280000,0
+"Peterson, Liam",,805794.0,"Peterson, Liam",Liam Peterson,FLA_GAT,University of Florida,Jr.,P,RHB,RHP,SP 100%,0,84.3,1280000,70000
+"Reeth, Ricky",,802617.0,"Reeth, Ricky",Ricky Reeth,FLA_GAT,University of Florida,Sr.,P,LHB,RHP,RP 96%,0,22.3,1280000,0
+"Rodriguez, Christian",,1000306470.0,"Rodriguez, Christian",Christian Rodriguez,FLA_GAT,University of Florida,So.,P,RHB,RHP,RP 64% / CP 36%,0,1.3,1280000,0
+"Sandefer, Russell",,824531.0,"Sandefer, Russell",Russell Sandefer,FLA_GAT,University of Florida,Jr.,P,RHB,RHP,SP 87% / RP 13%,0,57.0,1280000,65000
+"Sandford, Schuyler",,815161.0,"Sandford, Schuyler",Schuyler Sandford,FLA_GAT,University of Florida,Fr.,P,RHB,RHP,RP 76% / SP 17%,0,20.0,1280000,0
+"Schwarz, Colton",10106329.0,,"Schwarz, Colton",Colton Schwarz,FLA_GAT,University of Florida,Fr.,INF,RHB,RHP,2B 52% / 3B 43%,71,0.0,1280000,0
+"Stanford, Cole",837186.0,,"Stanford, Cole",Cole Stanford,FLA_GAT,University of Florida,Sr.,C,RHB,RHP,C 57% / DH 43%,116,0.0,1280000,0
+"Strayer, Cash",803859.0,,"Strayer, Cash",Cash Strayer,FLA_GAT,University of Florida,Fr.,OF,LHB,RHP,RF 98%,129,0.0,1280000,10000
+"Stripling, Landon",806235.0,,"Stripling, Landon",Landon Stripling,FLA_GAT,University of Florida,Jr.,INF,LHB,RHP,1B 92%,154,0.0,1280000,5000
+"Surowiec, Ethan",814065.0,,"Surowiec, Ethan",Ethan Surowiec,FLA_GAT,University of Florida,So.,INF,RHB,RHP,3B 56% / 1B 44%,287,0.0,1280000,45000
+"Walls, Cooper",,821935.0,"Walls, Cooper",Cooper Walls,FLA_GAT,University of Florida,So.,P,RHB,RHP,SP 80% / RP 20%,0,37.7,1280000,0
+"Whritenour, Joshua",,813963.0,"Whritenour, Joshua",Joshua Whritenour,FLA_GAT,University of Florida,Fr.,P,LHB,RHP,RP 60% / CP 40%,0,36.7,1280000,5000
+"Yost, Hayden",803734.0,,"Yost, Hayden",Hayden Yost,FLA_GAT,University of Florida,Jr.,OF,LHB,LHP,RF 75% / CF 22%,131,0.0,1280000,20000
+,,,,Blake Brookins,FLA_GAT,University of Florida,Jr.,OF,LHB,RHP,,0,0.0,1280000,0
+,,,,Minjae Seo,FLA_GAT,University of Florida,Fr.,P,RHB,RHP,,0,0.0,1280000,0
+,,,,Rivers Kurland,FLA_GAT,University of Florida,Fr.,P,RHB,LHP,,0,0.0,1280000,0
+,,,,AJ Malzone,FLA_GAT,University of Florida,Jr.,C,LHB,RHP,,1,0.0,1280000,0
+,,,,Cooper Moss,FLA_GAT,University of Florida,Fr.,P,RHB,RHP,,0,0.0,1280000,0
+,,,,Nic Partridge,FLA_GAT,University of Florida,Fr.,INF,LHB,RHP,,0,0.0,1280000,0
+,,,,Jaden Bastian,FLA_GAT,University of Florida,Jr.,OF,RHB,RHP,,0,0.0,1280000,0
+"Allen, Henry",815340.0,,"Allen, Henry",Henry Allen,GEO_BUL,University of Georgia,So.,UT,RHB,RHP,LF 96%,194,0.0,3000000,80000
+"Aoki, Caden",,802610.0,"Aoki, Caden",Caden Aoki,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,SP 53% / RP 32% / CP 15%,0,86.0,3000000,155000
+"Arcamone, Jack",834921.0,,"Arcamone, Jack",Jack Arcamone,GEO_BUL,University of Georgia,Jr.,C,LHB,RHP,DH 56% / RF 38%,100,0.0,3000000,30000
+"Black Jr., Ryan",1000232995.0,,"Black, Ryan",Ryan Black,GEO_BUL,University of Georgia,Sr.,INF,LHB,RHP,2B 46% / RF 43%,232,0.0,3000000,185000
+"Branch, Kolby",702705.0,,"Branch, Kolby",Kolby Branch,GEO_BUL,University of Georgia,Sr.,INF,RHB,RHP,SS 100%,280,0.0,3000000,160000
+"Brennan, Teddy",,822512.0,"Brennan, Teddy",Teddy Brennan,GEO_BUL,University of Georgia,Sr.,P,LHB,LHP,RP 100%,0,3.3,3000000,0
+"Brown, Zachary",,1000334133.0,"Brown, Zach",Zach Brown,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,RP 43% / SP 38% / CP 20%,0,36.0,3000000,65000
+"Byrd, Justin",,830986.0,"Byrd, Justin",Justin Byrd,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,RP 61% / CP 32%,0,62.7,3000000,165000
+"Calloway, Bryce",701797.0,701797.0,Bryce Calloway,Bryce Calloway,GEO_BUL,University of Georgia,Sr.,UT,RHB,RHP,1B 69% / DH 24%,79,1.0,3000000,30000
+"Edwards, Grant",,838974.0,"Edwards, Grant",Grant Edwards,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,RP 95%,0,14.3,3000000,0
+"Ellisen, Thomas",,808829.0,"Ellisen, Thomas",Thomas Ellisen,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,RP 81% / SP 19%,0,16.3,3000000,5000
+"Hudson, Brennan",830984.0,,"Hudson, Brennan",Brennan Hudson,GEO_BUL,University of Georgia,Sr.,C,LHB,RHP,1B 64% / C 24% / RF 12%,223,0.0,3000000,275000
+"Ishikawa, Keni",1000274623.0,1000274623.0,"Ishikawa, Kenny",Kenny Ishikawa,GEO_BUL,University of Georgia,So.,UT,LHB,LHP,LF 31% / RF 25% / SP 24%,160,14.3,3000000,75000
+"Jackson, Daniel",828714.0,,"Jackson, Daniel",Daniel Jackson,GEO_BUL,University of Georgia,Jr.,C,RHB,RHP,C 83% / DH 17%,319,0.0,3000000,585000
+"Jameson, Caleb",,831099.0,"Jameson, Caleb",Caleb Jameson,GEO_BUL,University of Georgia,Jr.,P,LHB,LHP,RP 90% / SP 10%,0,17.7,3000000,5000
+"Johnson, Cole",828075.0,,"Johnson, Cole",Cole Johnson,GEO_BUL,University of Georgia,Fr.,OF,LHB,LHP,RF 36% / LF 33% / CF 30%,80,0.0,3000000,25000
+"Koniarsky, Cole",701636.0,,"Koniarsky, Cole",Cole Koniarsky,GEO_BUL,University of Georgia,Sr.,OF,RHB,RHP,RF 59% / DH 41%,34,0.0,3000000,10000
+"Kosowick, Mason",,1000127390.0,"Kosowick, Mason",Mason Kosowick,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,RP 58% / CP 42%,0,5.0,3000000,0
+"Lujo, Rylan",803863.0,,"Lujo, Rylan",Rylan Lujo,GEO_BUL,University of Georgia,So.,INF,RHB,RHP,CF 93%,255,0.0,3000000,300000
+"Newman, Scott",836021.0,,"Newman, Scott",Scott Newman,GEO_BUL,University of Georgia,Jr.,OF,RHB,LHP,CF 100%,21,0.0,3000000,0
+"Nottingham, Joe",,834608.0,"Nottingham, Joe",Joe Nottingham,GEO_BUL,University of Georgia,Fr.,P,RHB,RHP,RP 79% / CP 21%,0,13.3,3000000,0
+"Oriach, Jordy",830563.0,,"Oriach, Jordy",Jordy Oriach,GEO_BUL,University of Georgia,Sr.,OF,LHB,LHP,DH 79% / 1B 12%,138,0.0,3000000,50000
+"O'Shaughnessy, Michael",811241.0,,"O'Shaughnessy, Michael",Michael O'Shaughnessy,GEO_BUL,University of Georgia,Sr.,INF,LHB,RHP,1B 47% / 3B 26% / DH 22%,197,0.0,3000000,80000
+"Peavy, Jackson",,829149.0,"Peavy, Jackson",Jackson Peavy,GEO_BUL,University of Georgia,Fr.,P,LHB,LHP,RP 64% / CP 36%,0,2.3,3000000,0
+"Peeples, Ty",815985.0,,"Peeples, Ty",Ty Peeples,GEO_BUL,University of Georgia,Fr.,OF,LHB,RHP,CF 27% / DH 27% / RF 27%,25,0.0,3000000,10000
+"Phelps, Tre",804569.0,,"Phelps, Tre",Tre Phelps,GEO_BUL,University of Georgia,Jr.,INF,RHB,RHP,3B 85% / 2B 15%,312,0.0,3000000,320000
+"Pruett, Brad",,822041.0,"Pruett, Brad",Brad Pruett,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,RP 71% / CP 29%,0,7.7,3000000,0
+"Scott, Matt",,702523.0,"Scott, Matt",Matt Scott,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,RP 63% / CP 21% / SP 15%,0,59.7,3000000,50000
+"Spivey, Logan",,830985.0,"Spivey, Logan",Logan Spivey,GEO_BUL,University of Georgia,Sr.,P,RHB,RHP,RP 100%,0,1.3,3000000,0
+"Stephens, Jordan",,827270.0,"Stephens, Jordan",Jordan Stephens,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,RP 73% / SP 27%,0,18.3,3000000,0
+"Vigue, Dylan",,815068.0,"Vigue, Dylan",Dylan Vigue,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,SP 95%,0,63.0,3000000,70000
+"Volchko, Joey",,811285.0,"Volchko, Joey",Joey Volchko,GEO_BUL,University of Georgia,Jr.,P,RHB,RHP,SP 100%,0,95.3,3000000,230000
+"Wood, Dylan",,828141.0,"Wood, Dylan",Dylan Wood,GEO_BUL,University of Georgia,Fr.,P,RHB,RHP,RP 87% / CP 13%,0,4.7,3000000,0
+"Wynn, Ryan",807231.0,,"Wynn, Ryan",Ryan Wynn,GEO_BUL,University of Georgia,Jr.,INF,RHB,RHP,2B 93%,146,0.0,3000000,40000
+,,,,Andrew Behnke,GEO_BUL,University of Georgia,Sr.,P,LHB,LHP,,0,0.0,3000000,0
+,,,,TL Saxon,GEO_BUL,University of Georgia,Jr.,INF,RHB,RHP,,3,0.0,3000000,0
+"Adcock, Nile",,827616.0,"Adcock, Nile",Nile Adcock,KEN_WIL,University of Kentucky,Sr.,P,,,RP 78% / CP 22%,0,36.0,565000,10000
+"Austin, Ira",,1000362565.0,Ira Austin IV,Ira Austin,KEN_WIL,University of Kentucky,Sr.,P,RHB,RHP,RP 100%,0,15.3,565000,0
+"Bell, Tyler",1000364941.0,,"Bell, Tyler",Tyler Bell,KEN_WIL,University of Kentucky,So.,INF,SHB,,SS 79% / DH 21%,194,0.0,565000,110000
+"Bennett, Jack",,1000115798.0,"Bennett, Jack",Jack Bennett,KEN_WIL,University of Kentucky,Sr.,P,RHB,RHP,RP 76% / CP 18%,0,38.3,565000,0
+"Bounds, Burkley",,1000460180.0,"Bounds, Burkley",Burkley Bounds,KEN_WIL,University of Kentucky,So.,P,RHB,RHP,RP 81% / CP 19%,0,19.3,565000,0
+"Brown, Hudson",1000097974.0,,"Brown, Hudson",Hudson Brown,KEN_WIL,University of Kentucky,So.,INF,LHB,,1B 91%,200,0.0,565000,95000
+"Campbell, Scott",1000113515.0,,Scott Campbell Jr.,Scott Campbell,KEN_WIL,University of Kentucky,Sr.,OF,RHB,RHP,LF 99%,152,0.0,565000,0
+"Cerny, Tyler",804889.0,,"Cerny, Tyler",Tyler Cerny,KEN_WIL,University of Kentucky,Sr.,INF,RHB,RHP,3B 64% / 1B 36%,103,0.0,565000,0
+"Cleaver, Ben",,814183.0,"Cleaver, Ben",Ben Cleaver,KEN_WIL,University of Kentucky,Jr.,P,,LHP,SP 100%,0,45.0,565000,15000
+"Cloud, Caeden",1000438814.0,,"Cloud, Caeden",Caeden Cloud,KEN_WIL,University of Kentucky,Fr.,INF,RHB,,3B 98%,126,0.0,565000,0
+"Coleman, Will",,1000150216.0,"Coleman, Will",William Coleman,KEN_WIL,University of Kentucky,Fr.,P,,LHP,SP 58% / RP 42%,0,9.7,565000,0
+"Duffey, Alex",824545.0,,"Duffey, Alex",Alex Duffey,KEN_WIL,University of Kentucky,Sr.,C,LHB,RHP,C 67% / DH 33%,15,0.0,565000,0
+"Hansen, Carson",1000114974.0,,"Hansen, Carson",Carson Hansen,KEN_WIL,University of Kentucky,Sr.,OF,LHB,LHP,LF 38% / RF 34% / DH 26%,127,0.0,565000,0
+"Harris, Nate",,815644.0,"Harris, Nate",Nate Harris,KEN_WIL,University of Kentucky,So.,P,,,SP 100%,0,46.0,565000,15000
+"Hindle, Ethan",806122.0,,"Hindle, Ethan",Ethan Hindle,KEN_WIL,University of Kentucky,Jr.,INF,RHB,,2B 68% / DH 16%,251,0.0,565000,125000
+"Hunter, Tristan",827720.0,827720.0,"Hunter, Tristan",Tristan Hunter,KEN_WIL,University of Kentucky,So.,P,,,RP 100%,1,17.0,565000,0
+"Jelkin, Jaxon",,801210.0,"Jelkin, Jaxon",Jaxon Jelkin,KEN_WIL,University of Kentucky,Sr.,P,RHB,RHP,SP 94%,0,97.0,565000,95000
+"Jenkins, Owen",10073432.0,,"Jenkins, Owen",Owen Jenkins,KEN_WIL,University of Kentucky,Fr.,UT,RHB,,C 88% / DH 12%,164,0.0,565000,0
+"Lawrence, Luke",833072.0,,"Lawrence, Luke",Luke Lawrence,KEN_WIL,University of Kentucky,Sr.,INF,LHB,RHP,SS 43% / 2B 34% / 3B 13%,265,0.0,565000,30000
+"Marcy, Will",803084.0,,"Marcy, Will",Will Marcy,KEN_WIL,University of Kentucky,Sr.,OF,RHB,RHP,LF 46% / RF 27% / 1B 23%,88,0.0,565000,0
+"Mattison, Connor",,814195.0,"Mattison, Connor",Connor Mattison,KEN_WIL,University of Kentucky,Jr.,P,RHB,RHP,SP 57% / RP 43%,0,36.7,565000,0
+"Mullan, Ryan",,805866.0,"Mullan, Ryan",Ryan Mullan,KEN_WIL,University of Kentucky,Jr.,P,,,RP 92%,0,16.0,565000,0
+"Peterson, Toby",,1000304505.0,"Peterson, Toby",Tobias Peterson,KEN_WIL,University of Kentucky,Fr.,P,,LHP,RP 100%,0,1.7,565000,0
+"Sams, Jack",,1000275807.0,"Sams, Jack",Jack Sams,KEN_WIL,University of Kentucky,Fr.,P,,,RP 99%,0,16.7,565000,10000
+"Schwartz, Ryan",815538.0,815538.0,Ryan Schwartz,Ryan Schwartz,KEN_WIL,University of Kentucky,So.,UT,RHB,,RF 80% / C 15%,137,0.3,565000,0
+"Skelding, Tommy",,823130.0,"Skelding, Tommy",Tommy Skelding,KEN_WIL,University of Kentucky,So.,P,,,RP 100%,0,19.7,565000,0
+"Soucie, Jackson",,805735.0,"Soucie, Jackson",Jackson Soucie,KEN_WIL,University of Kentucky,Sr.,P,LHB,LHP,RP 73% / SP 16% / CP 12%,0,20.7,565000,0
+"Tharnish, Jayce",814421.0,,"Tharnish, Jayce",Jayce Tharnish,KEN_WIL,University of Kentucky,Sr.,OF,RHB,RHP,CF 98%,267,0.0,565000,60000
+"Treichel, Bryson",,1000224657.0,"Treichel, Bryson",Bryson Treichel,KEN_WIL,University of Kentucky,So.,P,RHB,RHP,RP 100%,0,3.0,565000,0
+"Tyson, Tagger",703539.0,,"Tyson, Tagger",Tagger Tyson,KEN_WIL,University of Kentucky,Jr.,UT,RHB,RHP,C 82% / DH 18%,90,0.0,565000,0
+"Van Cleave, Braxton",1000166297.0,,"Van Cleave, Braxton",Braxton Van Cleave,KEN_WIL,University of Kentucky,Fr.,OF,LHB,,RF 59% / DH 41%,104,0.0,565000,0
+,,,,Michael Gardner,KEN_WIL,University of Kentucky,Fr.,INF,,,,0,0.0,565000,0
+,,,,Ryan Foscolo,KEN_WIL,University of Kentucky,Fr.,OF,,,,0,0.0,565000,0
+,,,,Maxime Boies,KEN_WIL,University of Kentucky,Fr.,INF,LHB,RHP,,0,0.0,565000,0
+,,,,Lucas Hail,KEN_WIL,University of Kentucky,Fr.,P,,,,0,0.0,565000,0
+,,,,Will Pryor,KEN_WIL,University of Kentucky,Jr.,P,RHB,RHP,,0,0.0,565000,0
+"Allen, Noah",,812868.0,"Allen, Noah",Noah Allen,OLE_REB,University of Mississippi,Fr.,P,RHB,RHP,RP 81% / CP 19%,0,9.3,990000,0
+"Bissetta, Tristan",803124.0,,"Bissetta, Tristan",Tristan Bissetta,OLE_REB,University of Mississippi,Sr.,OF,LHB,LHP,RF 93%,288,0.0,990000,140000
+"Calhoun, Hudson",,1000211056.0,"Calhoun, Hudson",Hudson Calhoun,OLE_REB,University of Mississippi,Jr.,P,RHB,RHP,RP 68% / SP 17% / CP 15%,0,46.7,990000,20000
+"Collopy, Patrick",,821335.0,"Collopy, Patrick",Patrick Collopy,OLE_REB,University of Mississippi,Jr.,P,RHB,LHP,RP 100%,0,2.3,990000,0
+"Decker, Dominic",1000093386.0,,"Decker, Dom",Dom Decker,OLE_REB,University of Mississippi,Jr.,INF,LHB,RHP,2B 100%,299,0.0,990000,5000
+"Elliott, Hunter",,695545.0,"Elliott, Hunter",Hunter Elliott,OLE_REB,University of Mississippi,Sr.,P,LHB,LHP,SP 100%,0,85.0,990000,0
+"Fawley, Austin",701366.0,,"Fawley, Austin",Austin Fawley,OLE_REB,University of Mississippi,Jr.,C,RHB,RHP,C 99%,225,0.0,990000,30000
+"Federico, Hayden",820838.0,,"Federico, Hayden",Hayden Federico,OLE_REB,University of Mississippi,So.,INF,SHB,RHP,CF 94%,256,0.0,990000,75000
+"Furniss, Will",702645.0,,"Furniss, Will",Will Furniss,OLE_REB,University of Mississippi,Sr.,INF,LHB,RHP,1B 100%,281,0.0,990000,140000
+"Gibson, Grayson",,811080.0,"Gibson, Grayson",Grayson Gibson,OLE_REB,University of Mississippi,Fr.,P,LHB,LHP,RP 64% / SP 27%,0,16.0,990000,0
+"Goldin, Cannon",815981.0,,"Goldin, Cannon",Cannon Goldin,OLE_REB,University of Mississippi,Fr.,OF,LHB,LHP,LF 80% / RF 20%,66,0.0,990000,0
+"Hancock, Owen",,815411.0,"Hancock, Owen",Owen Hancock,OLE_REB,University of Mississippi,So.,P,RHB,RHP,RP 100%,0,14.3,990000,0
+"Hayes, Terry",,833377.0,"Hayes Jr., Terry",Terry Hayes Jr.,OLE_REB,University of Mississippi,So.,P,LHB,RHP,RP 67% / SP 33%,0,12.3,990000,0
+"Hooks, Walker",,827090.0,"Hooks, Walker",Walker Hooks,OLE_REB,University of Mississippi,So.,P,LHB,LHP,RP 61% / CP 39%,0,58.3,990000,125000
+"Jones, Topher",827053.0,,"Jones, Topher",Topher Jones,OLE_REB,University of Mississippi,So.,INF,RHB,RHP,LF 83% / DH 17%,74,0.0,990000,0
+"Kelly, Owen",,835437.0,"Kelly, Owen",Owen Kelly,OLE_REB,University of Mississippi,Jr.,P,RHB,RHP,SP 60% / RP 37%,0,29.7,990000,5000
+"Koenig, Landon",,838731.0,"Koenig, Landon",Landon Koenig,OLE_REB,University of Mississippi,Jr.,P,RHB,RHP,RP 88% / CP 12%,0,22.7,990000,0
+"Libbert, Wil",,806143.0,"Libbert, Wil",Wil Libbert,OLE_REB,University of Mississippi,So.,P,LHB,LHP,SP 71% / RP 25%,0,48.0,990000,5000
+"Moseley, Brett",830162.0,,"Moseley, Brett",Brett Moseley,OLE_REB,University of Mississippi,Fr.,OF,SHB,RHP,CF 75% / LF 12%,42,0.0,990000,0
+"Odom, Leo",,827020.0,"Odom, Leo",Leo Odom,OLE_REB,University of Mississippi,Fr.,P,RHB,RHP,RP 100%,0,6.0,990000,0
+"Pacella, Daniel",834972.0,,"Pacella, Daniel",Daniel Pacella,OLE_REB,University of Mississippi,Sr.,OF,LHB,LHP,LF 80% / DH 16%,81,0.0,990000,0
+"Paino, Owen",807273.0,,"Paino, Owen",Owen Paino,OLE_REB,University of Mississippi,So.,INF,LHB,RHP,SS 71% / DH 22%,150,0.0,990000,0
+"Perera Arellano, Kelven",10106298.0,,"Perera, Kelven",Kelven Perera,OLE_REB,University of Mississippi,Fr.,C,RHB,RHP,C 100%,13,0.0,990000,0
+"Rabe, Taylor",,815040.0,"Rabe, Taylor",Taylor Rabe,OLE_REB,University of Mississippi,So.,P,RHB,RHP,SP 72% / RP 23%,0,76.0,990000,220000
+"Randle, Brayden",814167.0,,"Randle, Brayden",Brayden Randle,OLE_REB,University of Mississippi,Jr.,INF,LHB,RHP,SS 92%,189,0.0,990000,5000
+"Reigert, Jake",,815525.0,"Reigert, Jake",Jake Reigert,OLE_REB,University of Mississippi,Fr.,P,RHB,RHP,CP 100%,0,1.0,990000,0
+"Reuter, Collin",801469.0,,"Reuter, Collin",Collin Reuter,OLE_REB,University of Mississippi,Sr.,C,RHB,RHP,DH 82% / C 18%,211,0.0,990000,35000
+"Robertson, JP",,830163.0,"Robertson, JP",JP Robertson,OLE_REB,University of Mississippi,So.,P,RHB,RHP,RP 81% / CP 10%,0,37.3,990000,15000
+"Romine, Luke",827045.0,,"Romine, Luke",Luke Romine,OLE_REB,University of Mississippi,Fr.,1B,LHB,LHP,DH 77% / 1B 23%,26,0.0,990000,0
+"Sipila, Marko",,815443.0,"Sipila, Marko",Marko Sipila,OLE_REB,University of Mississippi,Sr.,P,RHB,RHP,RP 62% / SP 38%,0,6.0,990000,0
+"Townsend, Cade",,807254.0,"Townsend, Cade",Cade Townsend,OLE_REB,University of Mississippi,So.,P,RHB,RHP,SP 100%,0,64.0,990000,35000
+"Utermark, Judd",824607.0,,"Utermark, Judd",Judd Utermark,OLE_REB,University of Mississippi,Sr.,INF,RHB,RHP,3B 97%,291,0.0,990000,135000
+"Waters, Landon",,830161.0,"Waters, Landon",Landon Waters,OLE_REB,University of Mississippi,Sr.,P,RHB,RHP,RP 71% / CP 29%,0,24.0,990000,0
+,,,,Bryden Bull,OLE_REB,University of Mississippi,Fr.,OF,LHB,LHP,,0,0.0,990000,0
+,,,,Evan Farrow,OLE_REB,University of Mississippi,Fr.,P,RHB,RHP,,0,0.0,990000,0
+,,,,Blake Ilitch,OLE_REB,University of Mississippi,Fr.,P,RHB,RHP,,0,0.0,990000,0
+"Basler, Peyton",801930.0,,"Basler, Peyton",Peyton Basler,MIZ_TIG,University of Missouri,Sr.,INF,SHB,RHP,2B 83% / 3B 17%,6,0.0,400000,0
+"Benson, Cameron",813272.0,,"Benson, Cameron",Cameron Benson,MIZ_TIG,University of Missouri,Sr.,OF,LHB,RHP,LF 57% / DH 43%,134,0.0,400000,5000
+"Bjorn, Dane",,806469.0,"Bjorn, Dane",Dane Bjorn,MIZ_TIG,University of Missouri,Fr.,P,LHB,LHP,RP 62% / CP 21% / SP 17%,0,16.3,400000,0
+"Campos, Julio",1000365460.0,,"Campos, Juliomar",Juliomar Campos,MIZ_TIG,University of Missouri,Fr.,C,RHB,RHP,C 100%,29,0.0,400000,0
+"Dohrmann, JD",,1000355150.0,"Dohrmann, JD",JD Dohrmann,MIZ_TIG,University of Missouri,Fr.,P,RHB,RHP,SP 70% / RP 21%,0,23.7,400000,10000
+"Durnin, Kamden",806494.0,,Kam Durnin,Kam Durnin,MIZ_TIG,University of Missouri,Jr.,INF,RHB,RHP,SS 100%,192,0.0,400000,120000
+"Fricker, Luke",,1000210596.0,"Fricker, Luke",Luke Fricker,MIZ_TIG,University of Missouri,Sr.,P,RHB,RHP,RP 94%,0,7.7,400000,0
+"Frost, Isaiah",801981.0,,"Frost, Isaiah",Isaiah Frost,MIZ_TIG,University of Missouri,Sr.,OF,LHB,LHP,LF 53% / RF 34%,77,0.0,400000,0
+"George, Jamal",805322.0,,Jamal George,Jamal George,MIZ_TIG,University of Missouri,Sr.,C,RHB,RHP,C 44% / LF 30% / 2B 17%,66,0.0,400000,10000
+"Goldbeck, Gehrig",831294.0,,"Goldbeck, Gehrig",Gehrig Goldbeck,MIZ_TIG,University of Missouri,Sr.,INF,LHB,RHP,SS 100%,15,0.0,400000,0
+"Gonzalez, Keyler",,1000258422.0,"Gonzalez, Keyler",Keyler Gonzalez,MIZ_TIG,University of Missouri,Jr.,P,RHB,RHP,RP 65% / SP 35%,0,28.7,400000,5000
+"Humbert, Leo",10055569.0,,"Humbert, Leo",Leo Humbert,MIZ_TIG,University of Missouri,Fr.,OF,RHB,LHP,LF 52% / CF 48%,24,0.0,400000,0
+"Jordan, Donovan",815713.0,,"Jordan, Donovan",Donovan Jordan,MIZ_TIG,University of Missouri,Fr.,OF,RHB,RHP,LF 59% / RF 27% / DH 14%,111,0.0,400000,10000
+"Kehlenbrink, Brady",,815650.0,"Kehlenbrink, Brady",Brady Kehlenbrink,MIZ_TIG,University of Missouri,So.,P,RHB,LHP,SP 100%,0,74.3,400000,30000
+"Kohlhoff, Keagen",,835268.0,"Kohlhoff, Keagen",Keagen Kohlhoff,MIZ_TIG,University of Missouri,Fr.,P,LHB,RHP,RP 100%,0,4.3,400000,0
+"Lohse, Ian",,809339.0,"Lohse, Ian",Ian Lohse,MIZ_TIG,University of Missouri,Sr.,P,LHB,LHP,RP 75% / CP 25%,0,12.7,400000,0
+"Macon, Tyler",823527.0,,"Macon, Tyler",Tyler Macon,MIZ_TIG,University of Missouri,So.,INF,RHB,RHP,1B 56% / CF 32%,135,0.0,400000,30000
+"Maisonet, Eric",835908.0,,"Maisonet, Eric",Eric Maisonet,MIZ_TIG,University of Missouri,Jr.,INF,SHB,RHP,2B 57% / SS 27% / 3B 15%,126,0.0,400000,0
+"McDevitt, Josh",,814834.0,"Mcdevitt, Josh",Josh McDevitt,MIZ_TIG,University of Missouri,Jr.,P,RHB,RHP,SP 100%,0,79.3,400000,55000
+"Muckley, Kadin",,1000123559.0,"Muckley, Kadin",Kadin Muckley,MIZ_TIG,University of Missouri,Jr.,P,RHB,RHP,RP 100%,0,0.3,400000,0
+"Parker, Sam",806179.0,,"Parker, Sam",Sam Parker,MIZ_TIG,University of Missouri,Jr.,OF,LHB,LHP,1B 84% / DH 16%,42,0.0,400000,5000
+"Patterson, Christopher",1000080435.0,,Christopher Patterson,Chris Patterson,MIZ_TIG,University of Missouri,So.,INF,RHB,RHP,3B 100%,94,0.0,400000,5000
+"Peer, Kaden",10119948.0,,"Peer, Kaden",Kaden Peer,MIZ_TIG,University of Missouri,Jr.,OF,LHB,RHP,CF 100%,177,0.0,400000,5000
+"Pimental, Javyn",,695286.0,"Pimental, Javyn",Javyn Pimental,MIZ_TIG,University of Missouri,Jr.,P,LHB,LHP,SP 100%,0,28.3,400000,5000
+"Rosand, Sam",,1000439091.0,"Rosand, Sam",Sam Rosand,MIZ_TIG,University of Missouri,Fr.,P,RHB,RHP,RP 60% / SP 23% / CP 17%,0,31.7,400000,5000
+"Salas, Isaiah",,1000194791.0,"Salas, Isaiah",Isaiah Salas,MIZ_TIG,University of Missouri,Fr.,P,LHB,LHP,RP 98%,0,18.7,400000,0
+"Seals, Pierre",825287.0,,"Seals, Pierre",Pierre Seals,MIZ_TIG,University of Missouri,Sr.,OF,RHB,RHP,RF 93%,186,0.0,400000,0
+"Skidmore, Elijah",,1000212030.0,"Skidmore, Eli",Eli Skidmore,MIZ_TIG,University of Missouri,Fr.,P,RHB,RHP,RP 69% / CP 31%,0,26.7,400000,0
+"Sobel, Jackson",,823294.0,"Sobel, Jackson",Jackson Sobel,MIZ_TIG,University of Missouri,So.,P,LHB,LHP,RP 70% / SP 30%,0,9.7,400000,0
+"Sullivan, Luke",,1000466246.0,"Sullivan, Luke",Luke Sullivan,MIZ_TIG,University of Missouri,Fr.,P,RHB,RHP,SP 59% / RP 33%,0,27.3,400000,0
+"Villarreal, Juan",,821402.0,"Villarreal, Juan",Juan Villarreal,MIZ_TIG,University of Missouri,Jr.,P,LHB,LHP,RP 96%,0,26.7,400000,0
+"Ward, Blaize",1000263242.0,,"Ward, Blaize",Blaize Ward,MIZ_TIG,University of Missouri,Fr.,INF,LHB,RHP,2B 70% / DH 28%,185,0.0,400000,15000
+"Woita, Jase",831805.0,,"Woita, Jase",Jase Woita,MIZ_TIG,University of Missouri,Sr.,INF,LHB,RHP,1B 59% / DH 41%,231,0.0,400000,85000
+,,,,Ethan Johnson,MIZ_TIG,University of Missouri,Fr.,C,LHB,RHP,,0,0.0,400000,0
+,,,,Richie Swain,MIZ_TIG,University of Missouri,Fr.,P,RHB,RHP,,0,0.0,400000,0
+,,,,Aeneas Clark,MIZ_TIG,University of Missouri,Jr.,P,RHB,RHP,,0,0.0,400000,0
+"Bixby, Mason",,807750.0,"Bixby, Mason",Mason Bixby,OKL_SOO,University of Oklahoma,Jr.,P,RHB,RHP,RP 80% / CP 20%,0,18.0,570000,0
+"Blair, Alec",828231.0,,"Blair, Alec",Alec Blair,OKL_SOO,University of Oklahoma,Fr.,OF,LHB,LHP,RF 70% / LF 14% / DH 13%,103,0.0,570000,0
+"Bodin, Jason",,813899.0,"Bodin, Jason",Jason Bodin,OKL_SOO,University of Oklahoma,Jr.,P,LHB,RHP,RP 87% / CP 13%,0,36.0,570000,0
+"Branch, Kyle",830620.0,,"Branch, Kyle",Kyle Branch,OKL_SOO,University of Oklahoma,So.,INF,RHB,RHP,2B 100%,226,0.0,570000,0
+"Brock, Brendan",833392.0,,"Brock, Brendan",Brendan Brock,OKL_SOO,University of Oklahoma,Jr.,C,RHB,RHP,C 52% / LF 20% / RF 18%,286,0.0,570000,100000
+"Brumbaugh, Cayden",801086.0,,"Brumbaugh, Cayden",Cayden Brumbaugh,OKL_SOO,University of Oklahoma,Sr.,UT,RHB,RHP,2B 91%,15,0.0,570000,0
+"Catalano, Michael",,830624.0,"Catalano, Michael",Michael Catalano,OKL_SOO,University of Oklahoma,So.,P,RHB,RHP,SP 82% / RP 18%,0,33.3,570000,0
+"Cleveland, Jackson",,809669.0,"Cleveland, Jackson",Jackson Cleveland,OKL_SOO,University of Oklahoma,Sr.,P,LHB,RHP,RP 68% / CP 32%,0,40.7,570000,10000
+"Collier, Trent",,821498.0,"Collier, Trent",Trent Collier,OKL_SOO,University of Oklahoma,So.,P,LHB,LHP,RP 89% / SP 11%,0,23.7,570000,5000
+"Davis, Myles",815374.0,,"Davis, Myles",Myles Davis,OKL_SOO,University of Oklahoma,So.,INF,RHB,RHP,3B 60% / 2B 20% / DH 20%,10,0.0,570000,0
+"Dickerson, Drew",815379.0,,Drew Dickerson,Drew Dickerson,OKL_SOO,University of Oklahoma,So.,OF,RHB,LHP,DH 93%,107,0.0,570000,10000
+"Gambill, Trey",830622.0,,"Gambill, Trey",Trey Gambill,OKL_SOO,University of Oklahoma,Sr.,OF,LHB,LHP,LF 73% / DH 27%,272,0.0,570000,70000
+"Harris, Dasan",814352.0,,"Harris, Dasan",Dasan Harris,OKL_SOO,University of Oklahoma,Jr.,OF,LHB,LHP,RF 53% / CF 32% / LF 15%,176,0.0,570000,25000
+"Hensley, Reid",,822042.0,"Hensley, Reid",Reid Hensley,OKL_SOO,University of Oklahoma,Sr.,P,RHB,RHP,RP 95%,0,12.3,570000,0
+"Johnson, Cam",,702987.0,Cameron Johnson,Cameron Johnson,OKL_SOO,University of Oklahoma,Jr.,P,LHB,LHP,SP 100%,0,53.7,570000,0
+"Johnson, Camden",825128.0,,"Johnson, Camden",Camden Johnson,OKL_SOO,University of Oklahoma,Jr.,INF,LHB,RHP,3B 94%,297,0.0,570000,170000
+"Jones, Gavyn",,807749.0,"Jones, Gavyn",Gavyn Jones,OKL_SOO,University of Oklahoma,Jr.,UT,LHB,LHP,RP 67% / SP 18% / CP 15%,0,26.7,570000,0
+"Lachance, Deiten",802500.0,,"Lachance, Deiten",Deiten Lachance,OKL_SOO,University of Oklahoma,Jr.,C,RHB,RHP,C 53% / 1B 42%,285,0.0,570000,25000
+"Larkin, Connor",838282.0,,"Larkin, Connor",Connor Larkin,OKL_SOO,University of Oklahoma,Fr.,UT,LHB,LHP,1B 97%,38,0.0,570000,0
+"Leon, Kadyn",,815620.0,"Leon, Kadyn",Kadyn Leon,OKL_SOO,University of Oklahoma,So.,P,RHB,RHP,RP 70% / SP 17% / CP 13%,0,26.3,570000,10000
+"Mercurius, LJ",,702969.0,"Mercurius, Lj",LJ Mercurius,OKL_SOO,University of Oklahoma,Jr.,P,RHB,RHP,SP 80% / RP 16%,0,83.3,570000,45000
+"Mercurius, Xander",,815716.0,"Mercurius, Xander",Xander Mercurius,OKL_SOO,University of Oklahoma,Fr.,P,RHB,RHP,RP 70% / SP 28%,0,54.7,570000,0
+"Prado, Gerardo",815049.0,,"Prado, Gerardo",Gerardo Prado,OKL_SOO,University of Oklahoma,Jr.,OF,RHB,RHP,DH 75% / LF 25%,15,0.0,570000,0
+"Rager, Cord",,828576.0,"Rager, Cord",Cord Rager,OKL_SOO,University of Oklahoma,Fr.,P,LHB,LHP,SP 100%,0,76.0,570000,30000
+"Rerick, Drew",,815526.0,"Rerick, Drew",Drew Rerick,OKL_SOO,University of Oklahoma,So.,P,RHB,RHP,SP 54% / CP 23% / RP 23%,0,2.3,570000,0
+"Smith, Brisco",,838283.0,"Smith, Brisco",Brisco Smith,OKL_SOO,University of Oklahoma,Fr.,P,SHB,RHP,RP 100%,0,1.0,570000,0
+"Smithburg, Nate",,830627.0,"Smithburg, Nate",Nate Smithburg,OKL_SOO,University of Oklahoma,Jr.,P,LHB,LHP,RP 82% / CP 18%,0,19.0,570000,5000
+"Stevens, Nolan",805786.0,805786.0,"Stevens, Nolan",Nolan Stevens,OKL_SOO,University of Oklahoma,Jr.,OF,LHB,LHP,RF 57% / DH 36%,87,0.7,570000,5000
+"Tockey, Dayton",830621.0,,"Tockey, Dayton",Dayton Tockey,OKL_SOO,University of Oklahoma,Sr.,INF,LHB,LHP,1B 100%,129,0.0,570000,5000
+"Walk, Jason",811306.0,,"Walk, Jason",Jason Walk,OKL_SOO,University of Oklahoma,Jr.,OF,SHB,RHP,CF 90%,258,0.0,570000,5000
+"Walters, Uriah",838281.0,,"Walters, Uriah",Uriah Walters,OKL_SOO,University of Oklahoma,Jr.,INF,RHB,RHP,SS 78% / 2B 11% / 3B 11%,12,0.0,570000,0
+"Wesloski, Nick",,828573.0,"Wesloski, Nick",Nick Wesloski,OKL_SOO,University of Oklahoma,Fr.,P,RHB,RHP,RP 75% / SP 25%,0,37.0,570000,10000
+"Williams, Isaac",,703631.0,"Williams, Isaac",Isaac Williams,OKL_SOO,University of Oklahoma,Jr.,P,RHB,RHP,RP 85% / CP 15%,0,14.0,570000,0
+"Willits, Jaxon",806261.0,,"Willits, Jaxon",Jaxon Willits,OKL_SOO,University of Oklahoma,Jr.,INF,SHB,RHP,SS 100%,280,0.0,570000,40000
+,,,,Jaxon Grossman,OKL_SOO,University of Oklahoma,Jr.,P,RHB,RHP,,0,0.0,570000,0
+,,,,Gunnar Dillard,OKL_SOO,University of Oklahoma,Fr.,C,RHB,RHP,,0,0.0,570000,0
+"Bak, Tyler",838415.0,,"Bak, Tyler",Tyler Bak,SOU_GAM,University of South Carolina,Jr.,OF,LHB,LHP,CF 100%,233,0.0,400000,10000
+"Braland, Gavin",816167.0,,"Braland, Gavin",Gavin Braland,SOU_GAM,University of South Carolina,So.,C,RHB,RHP,C 100%,8,0.0,400000,0
+"Chicoli, Connor",,815363.0,"Chicoli, Connor",Connor Chicoli,SOU_GAM,University of South Carolina,So.,P,RHB,RHP,SP 55% / RP 43%,0,39.3,400000,45000
+"Craddock, Will",834714.0,,"Craddock, Will",Will Craddock,SOU_GAM,University of South Carolina,Fr.,INF,RHB,RHP,1B 54% / 2B 31% / DH 13%,221,0.0,400000,0
+"Dudley, Patrick",,828131.0,"Dudley, Patrick",Patrick Dudley,SOU_GAM,University of South Carolina,Fr.,P,RHB,LHP,RP 42% / CP 39% / SP 19%,0,7.3,400000,10000
+"Evans, Patrick",835394.0,,"Evans, Patrick",Patrick Evans,SOU_GAM,University of South Carolina,Jr.,INF,RHB,RHP,2B 43% / RF 29% / LF 13%,211,0.0,400000,0
+"Foster, Elijah",,1000302010.0,"Foster, Elijah",Elijah Foster,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,RP 90% / CP 10%,0,9.0,400000,0
+"Goodman, Riley",,815400.0,"Goodman, Riley",Riley Goodman,SOU_GAM,University of South Carolina,Fr.,P,RHB,RHP,SP 80% / RP 17%,0,22.0,400000,0
+"Gregoire, Joshua",,10064804.0,"Gregoire, Josh",Josh Gregoire,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,RP 100%,0,23.0,400000,20000
+"Gunther, Josh",,822650.0,Josh Gunther,Josh Gunther,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,SP 69% / RP 31%,0,37.7,400000,0
+"Harman, Dawson",807313.0,,"Harman, Dawson",Dawson Harman,SOU_GAM,University of South Carolina,Jr.,INF,RHB,RHP,3B 99%,154,0.0,400000,35000
+"Hodges, Bradley",,702618.0,"Hodges, Bradley",Bradley Hodges,SOU_GAM,University of South Carolina,Jr.,P,LHB,LHP,SP 67% / RP 33%,0,3.3,400000,0
+"Hoover, Caleb",1000091549.0,,"Hoover, Caleb",Caleb Hoover,SOU_GAM,University of South Carolina,Jr.,UT,LHB,RHP,LF 62% / DH 38%,12,0.0,400000,0
+"Horowicz, Cullen",,821330.0,"Horowicz, Cullen",Cullen Horowicz,SOU_GAM,University of South Carolina,Sr.,P,RHB,RHP,RP 100%,0,2.3,400000,0
+"Jamison, Aaron",813877.0,,"Jamison, Aaron",Aaron Jamison,SOU_GAM,University of South Carolina,Jr.,OF,LHB,LHP,RF 33% / CF 24% / LF 24%,51,0.0,400000,0
+"LeCroy, Talmadge",701782.0,,Talmadge LeCroy,Talmadge LeCroy,SOU_GAM,University of South Carolina,Sr.,C,RHB,RHP,C 96%,245,0.0,400000,20000
+"Lee, Hudson",,703444.0,"Lee, Hudson",Hudson Lee,SOU_GAM,University of South Carolina,Jr.,P,RHB,LHP,RP 93%,0,9.7,400000,5000
+"Lizama, Ethan",801886.0,,"Lizama, Ethan",Ethan Lizama,SOU_GAM,University of South Carolina,Sr.,OF,LHB,LHP,LF 94%,188,0.0,400000,0
+"Marlatt, Parker",,822602.0,"Marlatt, Parker",Parker Marlatt,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,RP 93%,0,25.3,400000,0
+"Moore, Reese",808868.0,,"Moore, Reese",Reese Moore,SOU_GAM,University of South Carolina,Jr.,C,LHB,RHP,DH 100%,24,0.0,400000,5000
+"Navarre, Bryce",,815512.0,"Navarre, Bryce",Bryce Navarre,SOU_GAM,University of South Carolina,So.,P,LHB,LHP,RP 100%,0,1.7,400000,0
+"Parker, Erik",1000209296.0,,"Parker, Erik",Erik Parker,SOU_GAM,University of South Carolina,So.,INF,RHB,RHP,3B 86%,48,0.0,400000,0
+"Parks, Cooper",,831804.0,"Parks, Cooper",Cooper Parks,SOU_GAM,University of South Carolina,So.,P,RHB,RHP,RP 82% / CP 18%,0,34.3,400000,65000
+"Phillips, Amp",,834616.0,"Phillips, Amp",Amp Phillips,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,SP 100%,0,67.7,400000,65000
+"Philpott, Alex",,806193.0,"Philpott, Alex",Alex Philpott,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,RP 81% / CP 15%,0,27.7,400000,0
+"Prisco, Logan",,838417.0,"Prisco, Logan",Logan Prisco,SOU_GAM,University of South Carolina,So.,P,LHB,LHP,RP 79% / SP 15%,0,28.7,400000,10000
+"Randolph, Jake",804804.0,,"Randolph, Jake",Jake Randolph,SOU_GAM,University of South Carolina,Sr.,C,RHB,RHP,DH 86%,133,0.0,400000,15000
+"Reynolds, Jack",702543.0,,"Reynolds, Jack",Jack Reynolds,SOU_GAM,University of South Carolina,Jr.,INF,LHB,RHP,2B 72% / 3B 28%,33,0.0,400000,0
+"Russell, Zach",,827361.0,"Russell, Zach",Zach Russell,SOU_GAM,University of South Carolina,So.,P,RHB,RHP,RP 80% / CP 20%,0,32.0,400000,20000
+"Scobey, KJ",10304446.0,,KJ Scobey,KJ Scobey,SOU_GAM,University of South Carolina,So.,INF,RHB,RHP,SS 100%,244,0.0,400000,20000
+"Stone, Brandon",,825762.0,"Stone, Brandon",Brandon Stone,SOU_GAM,University of South Carolina,Jr.,P,RHB,RHP,SP 66% / RP 25%,0,68.7,400000,30000
+"Sutter, Logan",806513.0,,Logan Sutter,Logan Sutter,SOU_GAM,University of South Carolina,Sr.,INF,RHB,RHP,2B 57% / DH 33%,101,0.0,400000,0
+"Valentin, Alex",,806251.0,"Valentin, Alex",Alex Valentin,SOU_GAM,University of South Carolina,Jr.,P,LHB,LHP,SP 59% / CP 24% / RP 18%,0,52.0,400000,25000
+"Yuhasz, Luke",822973.0,,"Yuhasz, Luke",Luke Yuhasz,SOU_GAM,University of South Carolina,Sr.,OF,RHB,RHP,RF 92%,157,0.0,400000,0
+,,,,Brandon Cromer,SOU_GAM,University of South Carolina,Fr.,UT,RHB,LHP,,0,0.0,400000,0
+,,,,Jake McCoy,SOU_GAM,University of South Carolina,Jr.,P,LHB,LHP,,0,0.0,400000,0
+"Abraham, Nic",,815338.0,"Abraham, Nic",Nic Abraham,TEN_VOL,University of Tennessee,So.,P,LHB,RHP,RP 71% / SP 27%,0,34.7,650000,25000
+"Antigua, Ariel",806021.0,,"Antigua, Ariel",Ariel Antigua,TEN_VOL,University of Tennessee,Jr.,INF,RHB,RHP,SS 56% / 2B 32% / 3B 12%,53,0.0,650000,0
+"Appenzeller, Cameron",,1000402583.0,"Appenzeller, Cam",Cam Appenzeller,TEN_VOL,University of Tennessee,Fr.,P,LHB,LHP,RP 66% / CP 22% / SP 12%,0,56.7,650000,55000
+"Arvidson, Brandon",,805312.0,"Arvidson, Brandon",Brandon Arvidson,TEN_VOL,University of Tennessee,Jr.,P,RHB,LHP,RP 62% / CP 25% / SP 13%,0,37.3,650000,10000
+"Baiotto, Ethan",,829309.0,"Baiotto, Ethan",Ethan Baiotto,TEN_VOL,University of Tennessee,Fr.,P,RHB,RHP,RP 78% / SP 22%,0,23.3,650000,0
+"Bates, Finley",814198.0,,"Bates, Finley",Finley Bates,TEN_VOL,University of Tennessee,Jr.,INF,RHB,RHP,2B 55% / 3B 36%,14,0.0,650000,0
+"Bishop, Jax",,828127.0,"Bishop, Jax",Jax Bishop,TEN_VOL,University of Tennessee,Fr.,P,RHB,RHP,RP 67% / CP 33%,0,2.7,650000,0
+"Blanco, Evan",,702711.0,"Blanco, Evan",Evan Blanco,TEN_VOL,University of Tennessee,Sr.,P,LHB,LHP,SP 100%,0,89.0,650000,50000
+"Brown, Blaine",825579.0,825579.0,"Brown, Blaine",Blaine Brown,TEN_VOL,University of Tennessee,So.,UT,LHB,LHP,LF 72% / DH 22%,250,3.0,650000,15000
+"Chapman, Reese",702256.0,,"Chapman, Reese",Reese Chapman,TEN_VOL,University of Tennessee,Sr.,OF,LHB,RHP,RF 97%,243,0.0,650000,90000
+"Clark, Levi",815155.0,,"Clark, Levi",Levi Clark,TEN_VOL,University of Tennessee,So.,UT,RHB,RHP,1B 70% / C 30%,233,0.0,650000,50000
+"Day, Chandler",,835661.0,"Day, Chandler",Chandler Day,TEN_VOL,University of Tennessee,Fr.,P,LHB,LHP,RP 64% / CP 22% / SP 14%,0,12.7,650000,0
+"Deering, Sawyer",,838303.0,"Deering, Sawyer",Sawyer Deering,TEN_VOL,University of Tennessee,Fr.,P,RHB,RHP,RP 93%,0,6.7,650000,0
+"Eisfelder, Nathan",10103272.0,,"Eisfelder, Nate",Nate Eisfelder,TEN_VOL,University of Tennessee,Fr.,OF,RHB,RHP,RF 80% / LF 20%,33,0.0,650000,0
+"Ford, Henry",814822.0,,"Ford, Henry",Henry Ford,TEN_VOL,University of Tennessee,Jr.,UT,RHB,RHP,3B 98%,272,0.0,650000,15000
+"Frederick, Brady",,824475.0,"Frederick, Brady",Brady Frederick,TEN_VOL,University of Tennessee,Jr.,P,RHB,RHP,RP 88% / CP 12%,0,31.7,650000,5000
+"Grimmer, Blake",804084.0,,"Grimmer, Blake",Blake Grimmer,TEN_VOL,University of Tennessee,So.,UT,LHB,RHP,2B 54% / 1B 38%,218,0.0,650000,70000
+"Grindlinger, Trent",815821.0,,"Grindlinger, Trent",Trent Grindlinger,TEN_VOL,University of Tennessee,Fr.,C,RHB,RHP,DH 91%,165,0.0,650000,20000
+"Haas, William",,10264539.0,"Haas, Will",Will Haas,TEN_VOL,University of Tennessee,Fr.,P,LHB,LHP,RP 95%,0,14.0,650000,0
+"Hankins, Evan",815822.0,,"Hankins, Evan",Evan Hankins,TEN_VOL,University of Tennessee,Fr.,UT,LHB,LHP,1B 100%,7,0.0,650000,0
+"High, Hunter",822072.0,,"High, Hunter",Hunter High,TEN_VOL,University of Tennessee,Jr.,UT,LHB,RHP,1B 56% / RF 22% / 2B 11%,15,0.0,650000,0
+"Hindy, Mark",,810962.0,"Hindy, Mark",Mark Hindy,TEN_VOL,University of Tennessee,Sr.,P,LHB,LHP,RP 98%,0,11.3,650000,0
+"Krenzel, Brayden",,815480.0,"Krenzel, Brayden",Brayden Krenzel,TEN_VOL,University of Tennessee,So.,P,RHB,RHP,RP 71% / CP 29%,0,17.3,650000,0
+"Kuhns, Tegan",,815158.0,"Kuhns, Tegan",Tegan Kuhns,TEN_VOL,University of Tennessee,So.,P,SHB,RHP,SP 94%,0,81.0,650000,110000
+"Mack, Landon",,814982.0,"Mack, Landon",Landon Mack,TEN_VOL,University of Tennessee,So.,P,SHB,RHP,SP 100%,0,61.7,650000,15000
+"Marin, Manny",804563.0,,Manny Marin,Manny Marin,TEN_VOL,University of Tennessee,So.,INF,RHB,RHP,SS 100%,219,0.0,650000,15000
+"Myatt, Tyler",826051.0,,"Myatt, Tyler",Tyler Myatt,TEN_VOL,University of Tennessee,So.,UT,LHB,RHP,2B 50% / DH 33% / LF 17%,86,0.0,650000,0
+"Rhudy, Bo",,806205.0,"Rhudy, Bo",Bo Rhudy,TEN_VOL,University of Tennessee,Jr.,P,RHB,RHP,RP 77% / CP 23%,0,32.0,650000,25000
+"Tracey, Taylor",815625.0,815625.0,"Tracey, Taylor",Taylor Tracey,TEN_VOL,University of Tennessee,Fr.,UT,RHB,LHP,SP 49% / RP 48%,2,19.3,650000,0
+"Wright, Garrett",835226.0,,"Wright, Garrett",Garrett Wright,TEN_VOL,University of Tennessee,Jr.,UT,RHB,RHP,CF 60% / C 23% / LF 17%,221,0.0,650000,80000
+,,,,Cash Williams,TEN_VOL,University of Tennessee,Fr.,UT,RHB,RHP,,0,0.0,650000,0
+,,,,Ethan Moore,TEN_VOL,University of Tennessee,Fr.,INF,SHB,RHP,,0,0.0,650000,0
+,,,,DJ McDowell,TEN_VOL,University of Tennessee,Fr.,P,RHB,RHP,,0,0.0,650000,0
+,,,,Jackson Estes,TEN_VOL,University of Tennessee,Fr.,P,LHB,LHP,,0,0.0,650000,0
+,,,,Hutson Chance,TEN_VOL,University of Tennessee,Fr.,UT,LHB,RHP,,0,0.0,650000,0
+,,,,Ari Bethea,TEN_VOL,University of Tennessee,Fr.,P,RHB,RHP,,0,0.0,650000,0
+"Becerra, Temo",701530.0,,"Becerra, Temo",Temo Becerra,TEX_LON,University of Texas,Sr.,INF,RHB,RHP,3B 72% / 2B 14% / SS 13%,278,0.0,2610000,70000
+"Borba, Casey",806033.0,,"Borba, Casey",Casey Borba,TEX_LON,University of Texas,Jr.,INF,RHB,RHP,1B 71% / 3B 29%,266,0.0,2610000,120000
+"Burns, Thomas",,814706.0,"Burns, Thomas",Thomas Burns,TEX_LON,University of Texas,Jr.,P,RHB,RHP,RP 78% / CP 22%,0,22.3,2610000,10000
+"Courville, Presley",828160.0,,"Courville, Presley",Presley Courville,TEX_LON,University of Texas,Fr.,C,RHB,RHP,DH 75% / C 25%,28,0.0,2610000,0
+"Cozart, Sam",,828217.0,"Cozart, Sam",Samuel Cozart,TEX_LON,University of Texas,Fr.,P,RHB,RHP,RP 52% / SP 30% / CP 18%,0,52.3,2610000,275000
+"Crossland, Brett",,815815.0,"Crossland, Brett",Brett Crossland,TEX_LON,University of Texas,Fr.,P,RHB,RHP,RP 97%,0,23.3,2610000,15000
+"Duplantier, Jayden",702979.0,,"Duplantier, Jayden",Jayden Duplantier,TEX_LON,University of Texas,Sr.,INF,RHB,RHP,RF 74% / LF 14%,116,0.0,2610000,15000
+"Ermis, Andrew",836699.0,,"Ermis, Andrew",Andrew Ermis,TEX_LON,University of Texas,Jr.,C,RHB,RHP,C 100%,28,0.0,2610000,0
+"Grubbs, Max",,808763.0,"Grubbs, Max",Max Grubbs,TEX_LON,University of Texas,Sr.,P,RHB,RHP,RP 71% / SP 16% / CP 14%,0,29.3,2610000,20000
+"Hamilton, Hudson",,815123.0,"Hamilton, Hudson",Hudson Hamilton,TEX_LON,University of Texas,Jr.,P,RHB,RHP,RP 77% / SP 16%,0,13.7,2610000,5000
+"Harrison, Luke",,801393.0,"Harrison, Luke",Luke Harrison,TEX_LON,University of Texas,Sr.,P,LHB,LHP,SP 97%,0,83.3,2610000,110000
+"Higgins, Cal",,1000114380.0,"Higgins, Cal",Cal Higgins,TEX_LON,University of Texas,Sr.,P,LHB,LHP,RP 90% / CP 10%,0,11.3,2610000,0
+"Howard, Cody",,695714.0,"Howard, Cody",Cody Howard,TEX_LON,University of Texas,Sr.,P,RHB,RHP,RP 78% / SP 22%,0,14.3,2610000,20000
+"Larson, Ashton",806137.0,,"Larson, Ashton",Ashton Larson,TEX_LON,University of Texas,Jr.,OF,LHB,LHP,LF 35% / DH 33% / 1B 31%,172,0.0,2610000,50000
+"Leffew, Haiden",,806140.0,"Leffew, Haiden",Haiden Leffew,TEX_LON,University of Texas,Jr.,P,LHB,RHP,RP 90% / CP 10%,0,20.0,2610000,20000
+"Livingston, Josh",1000107441.0,,"Livingston, Josh",Josh Livingston,TEX_LON,University of Texas,Sr.,INF,LHB,RHP,DH 73% / 1B 27%,97,0.0,2610000,15000
+"McCreery, Connor",,,Connor McCreery,Connor McCreery,TEX_LON,University of Texas,Sr.,P,RHB,RHP,CP 100%,0,0.3,2610000,5000
+"Mendoza, Ethan",806453.0,,"Mendoza, Ethan",Ethan Mendoza,TEX_LON,University of Texas,Jr.,INF,RHB,RHP,2B 85% / DH 15%,283,0.0,2610000,70000
+"Monsour, Maddox",828082.0,,"Monsour, Maddox",Maddox Monsour,TEX_LON,University of Texas,Fr.,OF,RHB,RHP,CF 45% / DH 29% / RF 20%,61,0.0,2610000,0
+"Pack Jr., Anthony",1000258854.0,,"Pack Jr., Anthony",Anthony Pack Jr.,TEX_LON,University of Texas,Fr.,OF,LHB,LHP,LF 74% / RF 25%,275,0.0,2610000,300000
+"Pendergrass, Dariyan",814531.0,,"Pendergrass, Dariyan",Dariyan Pendergrass,TEX_LON,University of Texas,Sr.,OF,LHB,LHP,CF 76% / RF 24%,58,0.0,2610000,0
+"Riojas, Ruger",,823162.0,"Riojas, Ruger",Ruger Riojas,TEX_LON,University of Texas,Sr.,P,RHB,RHP,SP 100%,0,81.7,2610000,275000
+"Robbins, Aiden",828657.0,,"Robbins, Aiden",Aiden Robbins,TEX_LON,University of Texas,Jr.,OF,RHB,RHP,CF 76% / RF 24%,284,0.0,2610000,155000
+"Rodriguez, Adrian",831164.0,,"Rodriguez, Adrian",Adrian Rodriguez,TEX_LON,University of Texas,So.,INF,SHB,BHP,SS 100%,249,0.0,2610000,100000
+"Rogers, Kaleb",,828179.0,"Rogers, Kaleb",Kaleb Rogers,TEX_LON,University of Texas,Fr.,P,RHB,RHP,RP 100%,0,0.7,2610000,0
+"Tinney, Carson",806245.0,,"Tinney, Carson",Carson Tinney,TEX_LON,University of Texas,Jr.,C,RHB,RHP,C 88% / DH 12%,286,0.0,2610000,480000
+"Volantis, Dylan",,824414.0,"Volantis, Dylan",Dylan Volantis,TEX_LON,University of Texas,So.,P,LHB,LHP,SP 98%,0,95.0,2610000,445000
+"Walker, Ethan",,806531.0,Ethan Walker,Ethan Walker,TEX_LON,University of Texas,Jr.,P,LHB,LHP,RP 85% / CP 15%,0,17.3,2610000,20000
+"Walls, Brody",,828229.0,"Walls, Brody",Brody Walls,TEX_LON,University of Texas,Fr.,P,RHB,RHP,RP 91%,0,31.7,2610000,5000
+"Williams, Jonah",831165.0,,"Williams, Jonah",Jonah Williams,TEX_LON,University of Texas,So.,OF,LHB,LHP,RF 57% / DH 43%,29,0.0,2610000,10000
+"Winter, Michael",,834238.0,"Winter, Michael",Michael Winter,TEX_LON,University of Texas,Fr.,P,RHB,RHP,RP 71% / SP 15% / CP 14%,0,13.7,2610000,0
+,,,,Grady Westphal,TEX_LON,University of Texas,Fr.,P,RHB,RHP,,0,0.0,2610000,0
+,,,,Jack Mckernan,TEX_LON,University of Texas,Fr.,P,LHB,RHP,,0,0.0,2610000,0
+,,,,William Hill,TEX_LON,University of Texas,Fr.,OF,RHB,RHP,,0,0.0,2610000,0
+,,,,Callum Early,TEX_LON,University of Texas,So.,INF,LHB,RHP,,6,0.0,2610000,0
+,,,,Jack Paris,TEX_LON,University of Texas,Fr.,P,RHB,RHP,,0,0.0,2610000,0
+"Baird, Tyler",,815977.0,"Baird, Tyler",Tyler Baird,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 53% / SP 31% / CP 16%,0,45.0,610000,10000
+"Barczi, Colin",807738.0,,"Barczi, Colin",Colin Barczi,VAN_COM,Vanderbilt University,Jr.,C,RHB,RHP,DH 87% / C 13%,135,0.0,610000,10000
+"Barton, Hudson",,826310.0,"Barton, Hudson",Hudson Barton,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 100%,0,1.7,610000,0
+"Brightwell, Collin",828629.0,,"Brightwell, Collin",Collin Brightwell,VAN_COM,Vanderbilt University,Fr.,OF,SHB,RHP,CF 43% / RF 36% / LF 21%,16,0.0,610000,0
+"Bristow, Tristan",,807285.0,"Bristow, Tristan",Tristan Bristow,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 93%,0,8.3,610000,0
+"Bryan, England",,815357.0,"Bryan, England",England Bryan,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 100%,0,5.3,610000,0
+"Casoliba, Adria",,828343.0,"Casoliba, Adria",Adria Casoliba,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 100%,0,5.3,610000,0
+"Faulkner, Jacob",,824045.0,"Faulkner, Jacob",Jacob Faulkner,VAN_COM,Vanderbilt University,Sr.,P,RHB,RHP,RP 73% / SP 25%,0,36.0,610000,5000
+"Fennell, Connor",,830729.0,"Fennell, Connor",Connor Fennell,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,SP 100%,0,85.3,610000,95000
+"Goodin, Tommy",815399.0,,"Goodin, Tommy",Tommy Goodin,VAN_COM,Vanderbilt University,So.,OF,LHB,RHP,1B 70% / DH 30%,167,0.0,610000,0
+"Guth, Luke",,823224.0,"Guth, Luke",Luke Guth,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 87% / CP 13%,0,33.0,610000,0
+"Hamilton, Connor",,828095.0,"Hamilton, Connor",Connor Hamilton,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,SP 80% / RP 20%,0,36.3,610000,5000
+"Hampton, Will",815409.0,,"Hampton, Will",Will Hampton,VAN_COM,Vanderbilt University,So.,UT,LHB,LHP,LF 66% / DH 34%,40,0.0,610000,0
+"Holcomb, Braden",804133.0,,"Holcomb, Braden",Braden Holcomb,VAN_COM,Vanderbilt University,Jr.,INF,RHB,RHP,CF 41% / LF 41% / 3B 10%,266,0.0,610000,60000
+"Jensen, Max",837557.0,,"Jensen, Max",Max Jensen,VAN_COM,Vanderbilt University,Sr.,INF,LHB,RHP,1B 71% / DH 29%,43,0.0,610000,0
+"Johnston, Brodie",815428.0,,"Johnston, Brodie",Brodie Johnston,VAN_COM,Vanderbilt University,So.,INF,RHB,RHP,3B 92%,278,0.0,610000,100000
+"Johnstone, Carter",837553.0,,"Johnstone, Carter",Carter Johnstone,VAN_COM,Vanderbilt University,So.,INF,LHB,RHP,2B 79% / 1B 17%,52,0.0,610000,0
+"Johnstone, Logan",801627.0,,"Johnstone, Logan",Logan Johnstone,VAN_COM,Vanderbilt University,Sr.,OF,LHB,RHP,RF 100%,241,0.0,610000,95000
+"Kea, Aukai",815474.0,,"Kea, Aukai",Aukai Kea,VAN_COM,Vanderbilt University,So.,C,RHB,RHP,C 100%,18,0.0,610000,0
+"Kranzler, Alex",,702962.0,"Kranzler, Alex",Alex Kranzler,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 55% / SP 34% / CP 11%,0,43.7,610000,10000
+"Mancini, Mike",811760.0,,"Mancini, Mike",Mike Mancini,VAN_COM,Vanderbilt University,Sr.,INF,LHB,RHP,2B 57% / LF 42%,254,0.0,610000,85000
+"Nadeau, Wyatt",,834410.0,"Nadeau, Wyatt",Wyatt Nadeau,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,SP 80% / RP 13%,0,52.3,610000,5000
+"Nye, Austin",,830730.0,"Nye, Austin",Austin Nye,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,SP 100%,0,10.0,610000,5000
+"Reynolds, Korbin",828066.0,,"Reynolds, Korbin",Korbin Reynolds,VAN_COM,Vanderbilt University,Fr.,C,RHB,RHP,C 100%,184,0.0,610000,0
+"Rigdon, Rustan",815527.0,,"Rigdon, Rustan",Rustan Rigdon,VAN_COM,Vanderbilt University,So.,INF,SHB,RHP,CF 61% / 2B 29%,233,0.0,610000,0
+"Schlote, Nate",,828347.0,"Schlote, Nate",Nate Schlote,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 92%,0,23.7,610000,5000
+"Sears, Cade",837555.0,,"Sears, Cade",Cade Sears,VAN_COM,Vanderbilt University,So.,OF,LHB,LHP,CF 50% / DH 25% / RF 25%,4,0.0,610000,0
+"Seiber, Brennan",,823225.0,"Seiber, Brennan",Brennan Seiber,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 63% / CP 28%,0,42.0,610000,5000
+"Shorey, Matthew",,830731.0,"Shorey, Matthew",Matthew Shorey,VAN_COM,Vanderbilt University,So.,P,LHB,LHP,RP 79% / CP 21%,0,6.0,610000,0
+"Stillman, Aiden",,829305.0,"Stillman, Aiden",Aiden Stillman,VAN_COM,Vanderbilt University,Fr.,P,RHB,LHP,SP 59% / RP 41%,0,14.0,610000,0
+"Taylor, Nate",,815556.0,"Taylor, Nate",Nate Taylor,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,SP 68% / RP 29%,0,27.3,610000,0
+"Teague, Nate",,806243.0,"Teague, Nate",Nate Teague,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 100%,0,3.0,610000,0
+"Waite, Ryker",830733.0,,"Waite, Ryker",Ryker Waite,VAN_COM,Vanderbilt University,So.,INF,SHB,RHP,SS 100%,257,0.0,610000,110000
+"Whitcomb, Mack",837556.0,,"Whitcomb, Mack",Mack Whitcomb,VAN_COM,Vanderbilt University,Jr.,C,RHB,RHP,DH 68% / C 32%,79,0.0,610000,5000
+,,,,Deegan Cordova,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,,0,0.0,610000,0
+,,,,Carson Quillen,VAN_COM,Vanderbilt University,Fr.,UT,RHB,RHP,,0,0.0,610000,0

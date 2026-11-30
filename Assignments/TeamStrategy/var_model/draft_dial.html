@@ -1,0 +1,426 @@
+<title>Draft Strategy Dial</title>
+<style>
+  :root {
+    /* layout: header + sticky slider rail, then a scanning list of rank rows, search above the list */
+    --surface:        #fcfcfb;
+    --surface-raised: #ffffff;
+    --surface-sunken: #f1f0ec;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --grid:           #e4e2d9;
+    --safe:           #2a78d6;
+    --safe-soft:      #cde2fb;
+    --upside:         #eb6834;
+    --upside-soft:    #fbe0d2;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --surface:        #171715;
+      --surface-raised: #1f1f1c;
+      --surface-sunken: #121210;
+      --text-primary:   #f5f4f0;
+      --text-secondary: #b0aea3;
+      --grid:           #34332d;
+      --safe:           #3987e5;
+      --safe-soft:      #1c3454;
+      --upside:         #ff8552;
+      --upside-soft:    #4a2a18;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --surface:        #171715;
+    --surface-raised: #1f1f1c;
+    --surface-sunken: #121210;
+    --text-primary:   #f5f4f0;
+    --text-secondary: #b0aea3;
+    --grid:           #34332d;
+    --safe:           #3987e5;
+    --safe-soft:      #1c3454;
+    --upside:         #ff8552;
+    --upside-soft:    #4a2a18;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--surface);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    margin: 0;
+    padding-inline: 20px;
+    padding-block: 28px calc(28px + env(safe-area-inset-bottom, 0px));
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(28px, 5vw, 38px);
+    margin: 0 0 6px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .sub {
+    color: var(--text-secondary);
+    font-size: 15px;
+    max-width: 62ch;
+    line-height: 1.5;
+    margin: 0 0 28px;
+  }
+
+  .dial-card {
+    background: var(--surface-raised);
+    border: 1px solid var(--grid);
+    border-radius: 16px;
+    padding: 22px 24px 20px;
+    margin-bottom: 20px;
+  }
+  .dial-labels {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .dial-label {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .dial-label.right { text-align: right; }
+  .dial-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .dial-label.left .dial-tag { color: var(--safe); }
+  .dial-label.right .dial-tag { color: var(--upside); }
+  .dial-desc { font-size: 12.5px; color: var(--text-secondary); }
+
+  .slider-row { position: relative; padding-block: 6px 2px; }
+  input[type="range"] {
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--safe), var(--upside));
+    outline: none;
+    margin: 0;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--surface-raised);
+    border: 3px solid var(--text-primary);
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+  }
+  input[type="range"]::-moz-range-thumb {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--surface-raised);
+    border: 3px solid var(--text-primary);
+    cursor: pointer;
+  }
+  .dial-readout {
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 10px;
+  }
+  .dial-readout b { color: var(--text-primary); }
+
+  .presets {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+  .preset-btn {
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 7px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--grid);
+    background: var(--surface-sunken);
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+  .preset-btn:hover { border-color: var(--text-secondary); color: var(--text-primary); }
+  .preset-btn.active {
+    background: var(--text-primary);
+    color: var(--surface);
+    border-color: var(--text-primary);
+  }
+
+  .toolbar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .search {
+    flex: 1 1 220px;
+    min-width: 0;
+    font-family: var(--font-body);
+    font-size: 14px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--grid);
+    background: var(--surface-raised);
+    color: var(--text-primary);
+  }
+  .search:focus { outline: 2px solid var(--safe); outline-offset: 1px; }
+  .view-toggle { display: flex; gap: 6px; }
+  .view-btn {
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--grid);
+    background: var(--surface-raised);
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+  .view-btn.active { background: var(--text-primary); color: var(--surface); border-color: var(--text-primary); }
+
+  .list { display: flex; flex-direction: column; gap: 6px; }
+  .row {
+    display: grid;
+    grid-template-columns: 26px minmax(0,1fr) 150px;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--surface-raised);
+    border: 1px solid var(--grid);
+    position: relative;
+  }
+  .row:hover { border-color: var(--text-secondary); }
+  .rank { font-family: var(--font-mono); font-size: 13px; color: var(--text-secondary); text-align: right; }
+  .who { min-width: 0; }
+  .who .nm { font-weight: 600; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .who .meta { font-size: 11.5px; color: var(--text-secondary); font-family: var(--font-mono); }
+  .barwrap { position: relative; height: 22px; background: var(--surface-sunken); border-radius: 5px; overflow: hidden; }
+  .bar { position: absolute; top: 0; left: 0; bottom: 0; border-radius: 5px; }
+  .barlabel {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--text-primary);
+  }
+  .why { font-size: 10.5px; color: var(--text-secondary); margin-top: 3px; font-family: var(--font-mono); }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .data-table th, .data-table td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--grid); font-family: var(--font-mono); }
+  .data-table th:first-child, .data-table td:first-child,
+  .data-table th:nth-child(2), .data-table td:nth-child(2) { text-align: left; }
+  .data-table th { color: var(--text-secondary); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .table-scroll { overflow-x: auto; border: 1px solid var(--grid); border-radius: 12px; }
+
+  .foot {
+    margin-top: 22px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-style: italic;
+    line-height: 1.6;
+    border-top: 1px solid var(--grid);
+    padding-top: 14px;
+  }
+  [hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+
+<div class="wrap">
+  <h1>Draft Strategy Dial</h1>
+  <p class="sub">One slider, two philosophies. Every pitcher's rank above 50 IP in 2026, re-ranked live between a <b>confidence-first</b> read (penalize uncertainty hard) and an <b>upside-first</b> read (reward raw value above replacement, uncertainty aside).</p>
+
+  <div class="dial-card">
+    <div class="dial-labels">
+      <div class="dial-label left">
+        <span class="dial-tag">Safe pick</span>
+        <span class="dial-desc">ranks by RAR ÷ uncertainty</span>
+      </div>
+      <div class="dial-label right">
+        <span class="dial-tag">Upside pick</span>
+        <span class="dial-desc">ranks by raw value, risk aside</span>
+      </div>
+    </div>
+    <div class="slider-row">
+      <input type="range" id="dial" min="0" max="100" value="50" step="1" aria-label="Pick-context dial, safe to upside">
+    </div>
+    <div class="dial-readout">Blend: <b id="dialPct">50</b>% upside-weighted — <span id="dialNote">use for mid-round, roster-building picks</span></div>
+    <div class="presets">
+      <button class="preset-btn" data-v="0">Early / can't-bust pick</button>
+      <button class="preset-btn active" data-v="50">Roster-building pick</button>
+      <button class="preset-btn" data-v="100">Late / upside swing</button>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="Find a pitcher or team (e.g. Flora, VAN_COM)…" />
+    <div class="view-toggle">
+      <button class="view-btn active" data-view="ranked">Ranked</button>
+      <button class="view-btn" data-view="table">Table</button>
+    </div>
+  </div>
+
+  <div id="rankedView" class="list"></div>
+  <div id="tableView" class="table-scroll" hidden>
+    <table class="data-table">
+      <thead><tr><th>#</th><th>Pitcher</th><th>Team</th><th>IP</th><th>RAR</th><th>SE</th><th>Sharpe</th><th>Blend</th></tr></thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <p class="foot">Blend score = (upside weight)×z(RAR, shrunk) + (safe weight)×z(RAR ÷ SE). Pool: 499 D1 pitchers, 50+ IP, 2026 season — the floor needed before a risk-adjusted ranking stops rewarding tiny, unproven samples (see methodology deck). RAR and SE come from our own regression against real runs allowed, not borrowed sabermetric constants.</p>
+</div>
+
+<script>
+(function () {
+  var data = [];
+  var state = { dial: 50, search: "", view: "ranked" };
+
+  function blendScore(d, upsideWeight) {
+    var safeWeight = 1 - upsideWeight;
+    return upsideWeight * d.zRar + safeWeight * d.zSharpe;
+  }
+
+  function computeRanked() {
+    var w = state.dial / 100;
+    var scored = data.map(function (d) {
+      return Object.assign({}, d, { blend: blendScore(d, w) });
+    });
+    scored.sort(function (a, b) { return b.blend - a.blend; });
+    return scored;
+  }
+
+  function filterData(list) {
+    var q = state.search.trim().toLowerCase();
+    if (!q) return list;
+    return list.filter(function (d) {
+      return d.name.toLowerCase().indexOf(q) !== -1 || d.team.toLowerCase().indexOf(q) !== -1;
+    });
+  }
+
+  function dominantFactor(d) {
+    var w = state.dial / 100;
+    var upsideContribution = w * d.zRar;
+    var safeContribution = (1 - w) * d.zSharpe;
+    if (Math.abs(upsideContribution) >= Math.abs(safeContribution)) {
+      return { label: "driven by raw value", color: "var(--upside)" };
+    }
+    return { label: "driven by confidence", color: "var(--safe)" };
+  }
+
+  function render() {
+    var ranked = filterData(computeRanked());
+    var top = state.search ? ranked : ranked.slice(0, 20);
+
+    var maxBlend = Math.max.apply(null, computeRanked().map(function (d) { return d.blend; }));
+    var minBlend = Math.min.apply(null, computeRanked().map(function (d) { return d.blend; }));
+    var span = maxBlend - minBlend || 1;
+
+    var rankedEl = document.getElementById("rankedView");
+    rankedEl.innerHTML = "";
+    top.forEach(function (d, i) {
+      var rankIdx = ranked.indexOf(d) + 1;
+      var pct = Math.max(4, ((d.blend - minBlend) / span) * 100);
+      var w = state.dial / 100;
+      var barColor = "color-mix(in oklab, var(--safe) " + ((1 - w) * 100).toFixed(0) + "%, var(--upside) " + (w * 100).toFixed(0) + "%)";
+      var dom = dominantFactor(d);
+      var row = document.createElement("div");
+      row.className = "row";
+      row.innerHTML =
+        '<div class="rank">' + rankIdx + "</div>" +
+        '<div class="who"><div class="nm">' + d.name + "</div>" +
+        '<div class="meta">' + d.team + " · " + d.ip + " IP · RAR " + d.rar.toFixed(1) + " ± " + d.se.toFixed(2) + "</div>" +
+        '<div class="why" style="color:' + dom.color + '">' + dom.label + " · Sharpe " + d.sharpe.toFixed(1) + "</div></div>" +
+        '<div class="barwrap"><div class="bar" style="width:' + pct.toFixed(1) + "%; background:" + barColor + ';"></div>' +
+        '<div class="barlabel">' + d.blend.toFixed(2) + "</div></div>";
+      rankedEl.appendChild(row);
+    });
+    if (top.length === 0) {
+      rankedEl.innerHTML = '<p style="color:var(--text-secondary);font-size:13px;">No pitcher matches that search.</p>';
+    }
+
+    var tbody = document.getElementById("tableBody");
+    tbody.innerHTML = "";
+    (state.search ? ranked : ranked.slice(0, 50)).forEach(function (d) {
+      var rankIdx = ranked.indexOf(d) + 1;
+      var tr = document.createElement("tr");
+      tr.innerHTML =
+        "<td>" + rankIdx + "</td><td>" + d.name + "</td><td>" + d.team + "</td><td>" + d.ip.toFixed(1) + "</td>" +
+        "<td>" + d.rar.toFixed(1) + "</td><td>" + d.se.toFixed(2) + "</td><td>" + d.sharpe.toFixed(1) + "</td><td>" + d.blend.toFixed(2) + "</td>";
+      tbody.appendChild(tr);
+    });
+
+    var pctEl = document.getElementById("dialPct");
+    pctEl.textContent = state.dial;
+    var noteEl = document.getElementById("dialNote");
+    if (state.dial <= 15) noteEl.textContent = "use for early picks you can't afford to bust";
+    else if (state.dial >= 85) noteEl.textContent = "use for late, developmental upside swings";
+    else noteEl.textContent = "use for mid-round, roster-building picks";
+
+    document.querySelectorAll(".preset-btn").forEach(function (btn) {
+      btn.classList.toggle("active", parseInt(btn.dataset.v, 10) === state.dial);
+    });
+  }
+
+  function boot(initial) {
+    data = (initial && initial.pitchers) || [];
+    fetch("pitcher_sharpe_data.json").then(function (r) { return r.json(); }).then(function (json) {
+      data = json;
+      render();
+    }).catch(function () { render(); });
+
+    var dial = document.getElementById("dial");
+    dial.addEventListener("input", function () {
+      state.dial = parseInt(dial.value, 10);
+      render();
+    });
+
+    document.querySelectorAll(".preset-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.dial = parseInt(btn.dataset.v, 10);
+        dial.value = state.dial;
+        render();
+      });
+    });
+
+    document.getElementById("search").addEventListener("input", function (e) {
+      state.search = e.target.value;
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll(".view-btn").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        state.view = btn.dataset.view;
+        document.getElementById("rankedView").hidden = state.view !== "ranked";
+        document.getElementById("tableView").hidden = state.view !== "table";
+      });
+    });
+
+    render();
+  }
+
+  if (window.claude && window.claude.hot) {
+    window.claude.hot.ready ? window.claude.hot.ready(boot) : boot(window.claude.hot.data || {});
+  } else {
+    boot({});
+  }
+})();
+</script>

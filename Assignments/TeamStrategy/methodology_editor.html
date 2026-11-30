@@ -1,0 +1,312 @@
+<!-- layout: single-column stack of section cards; fixed formula + title, editable "why" textarea per card -->
+<title>Methodology Editor</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --gold: #866D4B;
+  --ink: #23262b;
+  --muted: #83817a;
+  --page-bg: #f4f3ef;
+  --card-bg: #ffffff;
+  --card-border: #e4e2d9;
+  --hitter: #8a2e2e;
+  --pitcher: #2a4a6b;
+  --accent: var(--gold);
+  --ok: #3f7a4f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #eceae6; --muted: #a6a39c; --page-bg: #1b1a18;
+    --card-bg: #242321; --card-border: #38352f; --ok: #6fbf7e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ink: #eceae6; --muted: #a6a39c; --page-bg: #1b1a18;
+  --card-bg: #242321; --card-border: #38352f; --ok: #6fbf7e;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--page-bg); color: var(--ink);
+  font-family: 'Inter', -apple-system, sans-serif;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 60px;
+}
+.wrap { max-width: 880px; margin: 0 auto; }
+header.top { margin-bottom: 22px; }
+h1 { font-family: 'Space Grotesk', sans-serif; font-size: 23px; margin: 0 0 6px 0; }
+.sub { color: var(--muted); font-size: 13.5px; line-height: 1.5; max-width: 62ch; }
+.policy-note {
+  margin-top: 12px; padding: 10px 14px; background: var(--card-bg);
+  border: 1px solid var(--card-border); border-left: 3px solid var(--accent);
+  border-radius: 6px; font-size: 12.3px; color: var(--muted); line-height: 1.45;
+}
+.section-nav {
+  display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 26px 0;
+}
+.section-nav a {
+  font-size: 11.5px; color: var(--muted); text-decoration: none;
+  border: 1px solid var(--card-border); border-radius: 20px; padding: 4px 10px;
+  background: var(--card-bg);
+}
+.section-nav a:hover { border-color: var(--accent); color: var(--ink); }
+
+.card {
+  background: var(--card-bg); border: 1px solid var(--card-border);
+  border-radius: 10px; padding: 18px 20px; margin-bottom: 16px;
+  border-top: 3px solid var(--card-accent, var(--accent));
+}
+.card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.badge {
+  width: 24px; height: 24px; border-radius: 6px; background: var(--card-accent, var(--accent));
+  color: #fff; font-size: 12px; font-weight: 700; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Space Grotesk', sans-serif;
+}
+.card-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 15.5px; }
+.card-title .sub-label { font-size: 11.5px; color: var(--muted); font-weight: 500; display: block; margin-top: 1px; }
+
+.eqblock {
+  background: var(--page-bg); border-left: 3px solid var(--card-accent, var(--accent));
+  border-radius: 4px; padding: 8px 14px; margin-bottom: 12px;
+}
+.eqline { padding: 2px 0; font-size: 13.5px; overflow-x: auto; }
+.eqnote { font-size: 10.5px; color: var(--muted); font-style: italic; margin-left: 8px; }
+
+label.fieldlabel {
+  display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.3px;
+  color: var(--muted); text-transform: uppercase; margin-bottom: 5px;
+}
+textarea {
+  width: 100%; min-height: 110px; resize: vertical;
+  font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.5;
+  color: var(--ink); background: var(--page-bg);
+  border: 1px solid var(--card-border); border-radius: 6px; padding: 10px 12px;
+}
+textarea:focus { outline: 2px solid var(--card-accent, var(--accent)); outline-offset: 1px; }
+.meta-row { display: flex; justify-content: space-between; margin-top: 6px; font-size: 10.8px; color: var(--muted); }
+.save-state.saved { color: var(--ok); }
+
+.footer-bar {
+  position: sticky; bottom: 0; margin-top: 10px;
+  background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px;
+  padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.footer-text { font-size: 12px; color: var(--muted); max-width: 46ch; line-height: 1.4; }
+button.copyall {
+  font-family: 'Inter', sans-serif; font-weight: 600; font-size: 13px;
+  background: var(--accent); color: #fff; border: none; border-radius: 6px;
+  padding: 10px 16px; cursor: pointer; flex-shrink: 0;
+}
+button.copyall:hover { opacity: 0.92; }
+button.copyall.copied { background: var(--ok); }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Vanderbilt Draft Valuation — Methodology</h1>
+    <div class="sub">Working space for rewriting the Methodology page in your own words, with more of the "why" behind each decision. The formulas below are fixed (already correct and in the real deliverable) — write in the boxes underneath each one.</div>
+    <div class="policy-note">STC220's course policy says LLMs can't write your prose for a graded deliverable — so these boxes start empty. Claude can explain the reasoning out loud and proofread what you write, but the words going in are yours.</div>
+  </header>
+
+  <nav class="section-nav">
+    <a href="#s1">1. Hitters RAR</a>
+    <a href="#s2">2. Pitchers RAR</a>
+    <a href="#s3">3. Outfield D</a>
+    <a href="#s3b">3b. Infield D</a>
+    <a href="#s4">4. Catching — Framing</a>
+    <a href="#s4b">4b. Throwing</a>
+    <a href="#s5">5. Confidence &amp; Ranking</a>
+    <a href="#s6">6. Value vs. NIL</a>
+  </nav>
+
+  <div id="cards"></div>
+
+  <div class="footer-bar">
+    <div class="footer-text">Your text autosaves as you type. When you're happy with it, tell Claude — it'll drop the final wording into the real build script and regenerate the actual Draft Plan PDF with the same design and formulas you already have.</div>
+    <button class="copyall" id="copyAllBtn">Copy all text</button>
+  </div>
+</div>
+
+<script>
+const SECTIONS = [
+  { id: "s1", num: "1", title: "Hitters — Runs Above Replacement (RAR)", accent: "var(--hitter)",
+    eqs: [
+      "\\text{RunValue} = \\textstyle\\sum_{\\text{event}} n_{\\text{event}}\\cdot w_{\\text{event}} - \\text{ParkAdj}",
+      "w_{PA} = \\dfrac{PA}{PA+277}, \\quad \\text{ShrunkRate} = w_{PA}\\cdot\\dfrac{\\text{RunValue}}{PA} + (1-w_{PA})\\cdot 0.0175",
+      "\\text{RAR} = (\\text{ShrunkRate} - (-0.0274))\\cdot PA"
+    ],
+    placeholder: "Why SLG's \"HR = 4x a single\" assumption is wrong, and why we derived real weights from our own play-by-play instead of borrowing a formula. Why shrinkage toward league mean. Why replacement = 20th percentile, not average. Why park-neutral matters in the SEC specifically." },
+  { id: "s2", num: "2", title: "Pitchers — Runs Above Replacement (RAR)", accent: "var(--hitter)",
+    eqs: [
+      "\\text{TBIP} = \\text{TBIP}_{\\text{raw}} - \\text{ParkAdj}_{\\text{bases}}/IP",
+      "w_{IP} = \\dfrac{IP}{IP + 164}",
+      "\\text{ShrunkTBIP} = w_{IP}\\cdot\\text{TBIP} + (1-w_{IP})\\cdot 2.338",
+      "\\text{RAR} = 0.3960(2.778-\\text{ShrunkTBIP})\\,IP"
+    ],
+    placeholder: "Why TBIP instead of ERA or FIP. Why it's shrunk by innings pitched rather than games. Why it's made park-neutral the same way hitters are." },
+  { id: "s3", num: "3", title: "Outfield Defense (OAA)", accent: "var(--pitcher)",
+    eqs: [
+      "p(\\text{catch}) = \\text{logistic}(b_0 + b_1\\,ASN + b_2\\,ASN^2)",
+      "OAA = \\textstyle\\sum_i \\left(\\text{Caught}_i - p_i\\right)",
+      "\\text{RAR}_{OF} = OAA\\cdot 0.0610"
+    ],
+    placeholder: "Why ASN (distance needed ÷ time available) instead of a simpler range stat. Why wall-adjacent plays get their own separate model." },
+  { id: "s3b", num: "3b", title: "Infield Defense (OAA)", sub_label: "the hardest one to get right", accent: "var(--pitcher)",
+    eqs: [
+      "\\text{SpeedNeeded} = \\dfrac{\\text{Distance}(\\text{FixedPos}_{\\text{role}},\\,\\text{Landing})}{\\text{GroundBallTime}}",
+      "p(\\text{field}) = \\text{logistic}(b_0+b_1\\,\\text{SpeedNeeded}+b_2\\,\\text{SpeedNeeded}^2)",
+      "\\text{RAR}_{IF} = \\textstyle\\sum_i(\\text{Fielded}_i-p_i)\\cdot 0.0617"
+    ],
+    placeholder: "Why infield is noisier than outfield (no tracked starting position in either database). Why we used one fixed assumed depth instead of guessing per play. Why we're flagging this as the least certain number on the whole board, and what that means for how much weight to put on it." },
+  { id: "s4", num: "4", title: "Catching — Framing", accent: "var(--muted)",
+    eqs: [
+      "p(\\text{strike}) = \\text{logistic}(b_0+b_1p_x+b_2p_x^2+b_3p_{z}+b_4p_{z}^2)",
+      "\\text{ExtraStrikes} = \\textstyle\\sum_i(\\text{Strike}_i-p_i),\\quad \\text{RAR}_{\\text{framing}} = \\text{ExtraStrikes}\\cdot 0.02088"
+    ],
+    placeholder: "Why framing is measured as extra strikes vs. a real strike-zone model, not a scouting eye test. Why pitch location is normalized to each batter's own zone." },
+  { id: "s4b", num: "4b", title: "Catching — Throwing", sub_label: "+ why pickoff runs aren't included", accent: "var(--muted)",
+    eqs: [
+      "\\text{RAR}_{\\text{throwing}} = (\\text{ActualCS}-\\text{ExpectedCS})\\cdot 0.08623",
+      "\\text{TotalRAR} = \\text{RAR}_{\\text{framing,shrunk}} + \\text{RAR}_{\\text{throwing,shrunk}}"
+    ],
+    placeholder: "Why caught-stealing rate vs. league average, on attempts only. Why we didn't guess at pickoff runs once the database's result codes turned out to have no codebook." },
+  { id: "s5", num: "5", title: "Confidence, Standardization & Ranking", accent: "var(--hitter)",
+    eqs: [
+      "z = \\dfrac{x-\\mu_{\\text{domain}}}{\\sigma_{\\text{domain}}}",
+      "\\text{Score} = d\\cdot z_{\\text{RAR}} + (1-d)\\,z_{\\text{Sharpe}} + \\text{needBoost}"
+    ],
+    placeholder: "Why Sharpe (RAR per unit of uncertainty) exists alongside RAR itself. Why z-scores are computed within each domain separately instead of pooled across all five boards. Why a two-way player shows up as two separate rows instead of one combined number." },
+  { id: "s6", num: "6", title: "Value vs. NIL Cost", accent: "var(--gold)",
+    eqs: [
+      "\\widehat{y} = m\\ln(\\text{NIL}+1) + b",
+      "\\text{ValueResidual} = \\widehat{y} - y"
+    ],
+    placeholder: "Why we fit a cost line against NIL instead of just sorting by raw RAR. Why the residual (not raw rank) is what actually drives the Draft Plan's target list." },
+];
+
+const cardsEl = document.getElementById("cards");
+cardsEl.innerHTML = SECTIONS.map(s => `
+  <div class="card" id="${s.id}" style="--card-accent:${s.accent}">
+    <div class="card-head">
+      <div class="badge">${s.num}</div>
+      <div class="card-title">${s.title}${s.sub_label ? `<span class="sub-label">${s.sub_label}</span>` : ""}</div>
+    </div>
+    <div class="eqblock">
+      ${s.eqs.map(e => `<div class="eqline">\\(${e}\\)</div>`).join("")}
+    </div>
+    <label class="fieldlabel" for="ta-${s.id}">Your explanation</label>
+    <textarea id="ta-${s.id}" placeholder="${s.placeholder.replace(/"/g, '&quot;')}"></textarea>
+    <div class="meta-row">
+      <span class="wordcount" id="wc-${s.id}">0 words</span>
+      <span class="save-state" id="save-${s.id}"></span>
+    </div>
+  </div>
+`).join("");
+
+document.addEventListener("DOMContentLoaded", function() {
+  renderMathInElement(document.body, {
+    delimiters: [{left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+
+let db = null;
+const saveTimers = {};
+
+async function boot() {
+  try {
+    db = await claude.use("db");
+  } catch (e) { db = null; }
+
+  for (const s of SECTIONS) {
+    const ta = document.getElementById(`ta-${s.id}`);
+    const wcEl = document.getElementById(`wc-${s.id}`);
+    const saveEl = document.getElementById(`save-${s.id}`);
+
+    if (db) {
+      try {
+        const doc = await db.get("sections", s.id);
+        if (doc && doc.data && typeof doc.data.body === "string") {
+          ta.value = doc.data.body;
+        }
+      } catch (e) { /* no saved doc yet, start empty */ }
+    }
+    updateWordCount(ta, wcEl);
+
+    ta.addEventListener("input", () => {
+      updateWordCount(ta, wcEl);
+      if (saveEl) saveEl.textContent = "";
+      clearTimeout(saveTimers[s.id]);
+      saveTimers[s.id] = setTimeout(() => saveSection(s.id, ta, saveEl), 800);
+    });
+  }
+}
+
+function updateWordCount(ta, wcEl) {
+  const n = ta.value.trim().length ? ta.value.trim().split(/\s+/).length : 0;
+  if (wcEl) wcEl.textContent = `${n} word${n === 1 ? "" : "s"}`;
+}
+
+async function saveSection(id, ta, saveEl) {
+  if (!db) { if (saveEl) saveEl.textContent = "not signed in — can't autosave"; return; }
+  try {
+    let existing = null;
+    try { existing = await db.get("sections", id); } catch (e) { existing = null; }
+    if (existing) {
+      await db.update("sections", id, { body: ta.value, updated_at: Date.now() }, existing.version);
+    } else {
+      await db.set("sections", id, { body: ta.value, updated_at: Date.now() });
+    }
+    if (saveEl) {
+      saveEl.textContent = "saved";
+      saveEl.classList.add("saved");
+    }
+  } catch (e) {
+    if (saveEl) saveEl.textContent = "save failed, will retry";
+  }
+}
+
+if (window.claude && window.claude.use) {
+  boot();
+} else {
+  for (const s of SECTIONS) {
+    const ta = document.getElementById(`ta-${s.id}`);
+    const wcEl = document.getElementById(`wc-${s.id}`);
+    ta.addEventListener("input", () => updateWordCount(ta, wcEl));
+  }
+}
+
+document.getElementById("copyAllBtn").addEventListener("click", async (e) => {
+  const parts = SECTIONS.map(s => {
+    const ta = document.getElementById(`ta-${s.id}`);
+    return `${s.num}. ${s.title}\n${ta.value.trim() || "(not written yet)"}`;
+  });
+  const text = parts.join("\n\n");
+  const btn = e.currentTarget;
+  try {
+    await navigator.clipboard.writeText(text);
+    btn.textContent = "Copied!";
+    btn.classList.add("copied");
+    setTimeout(() => { btn.textContent = "Copy all text"; btn.classList.remove("copied"); }, 1800);
+  } catch (err) {
+    const range = document.createRange();
+    const temp = document.createElement("pre");
+    temp.textContent = text;
+    temp.style.position = "fixed";
+    temp.style.opacity = "0";
+    document.body.appendChild(temp);
+    range.selectNode(temp);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    document.execCommand("copy");
+    document.body.removeChild(temp);
+    btn.textContent = "Copied!";
+    setTimeout(() => { btn.textContent = "Copy all text"; }, 1800);
+  }
+});
+</script>

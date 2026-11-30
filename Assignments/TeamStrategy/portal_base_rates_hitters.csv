@@ -1,0 +1,10 @@
+ExpYearLabel,UsageTier,LeftRate,N
+Yr1 (Fr-like),bench (<50 AB),0.6377858002406739,8310
+Yr1 (Fr-like),part-time (50-149 AB),0.5469819539514623,3214
+Yr1 (Fr-like),everyday (150+ AB),0.6337760910815939,1054
+Yr2 (So-like),bench (<50 AB),0.6876015159718463,1847
+Yr2 (So-like),part-time (50-149 AB),0.6557600545330606,1467
+Yr2 (So-like),everyday (150+ AB),0.7112135176651305,651
+Yr3 (Jr-like),bench (<50 AB),0.7311475409836066,305
+Yr3 (Jr-like),part-time (50-149 AB),0.7348242811501597,313
+Yr3 (Jr-like),everyday (150+ AB),0.7950310559006211,161

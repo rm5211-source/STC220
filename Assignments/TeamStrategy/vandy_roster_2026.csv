@@ -1,0 +1,37 @@
+TrackmanName,TrackmanBatterID,TrackmanPitcherID,SynergyName,NCAAName,TrackmanTeam,Team,Year,RosterPosition,Bats,Throws,PositionsPlayed,PA,IP,NIL
+"Waite, Ryker",830733.0,,"Waite, Ryker",Ryker Waite,VAN_COM,Vanderbilt University,So.,INF,SHB,RHP,SS 100%,257,0.0,110000
+"Johnston, Brodie",815428.0,,"Johnston, Brodie",Brodie Johnston,VAN_COM,Vanderbilt University,So.,INF,RHB,RHP,3B 92%,278,0.0,100000
+"Fennell, Connor",,830729.0,"Fennell, Connor",Connor Fennell,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,SP 100%,0,85.3,95000
+"Johnstone, Logan",801627.0,,"Johnstone, Logan",Logan Johnstone,VAN_COM,Vanderbilt University,Sr.,OF,LHB,RHP,RF 100%,241,0.0,95000
+"Mancini, Mike",811760.0,,"Mancini, Mike",Mike Mancini,VAN_COM,Vanderbilt University,Sr.,INF,LHB,RHP,2B 57% / LF 42%,254,0.0,85000
+"Holcomb, Braden",804133.0,,"Holcomb, Braden",Braden Holcomb,VAN_COM,Vanderbilt University,Jr.,INF,RHB,RHP,CF 41% / LF 41% / 3B 10%,266,0.0,60000
+"Kranzler, Alex",,702962.0,"Kranzler, Alex",Alex Kranzler,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 55% / SP 34% / CP 11%,0,43.7,10000
+"Baird, Tyler",,815977.0,"Baird, Tyler",Tyler Baird,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 53% / SP 31% / CP 16%,0,45.0,10000
+"Barczi, Colin",807738.0,,"Barczi, Colin",Colin Barczi,VAN_COM,Vanderbilt University,Jr.,C,RHB,RHP,DH 87% / C 13%,135,0.0,10000
+"Schlote, Nate",,828347.0,"Schlote, Nate",Nate Schlote,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 92%,0,23.7,5000
+"Nye, Austin",,830730.0,"Nye, Austin",Austin Nye,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,SP 100%,0,10.0,5000
+"Nadeau, Wyatt",,834410.0,"Nadeau, Wyatt",Wyatt Nadeau,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,SP 80% / RP 13%,0,52.3,5000
+"Seiber, Brennan",,823225.0,"Seiber, Brennan",Brennan Seiber,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 63% / CP 28%,0,42.0,5000
+"Faulkner, Jacob",,824045.0,"Faulkner, Jacob",Jacob Faulkner,VAN_COM,Vanderbilt University,Sr.,P,RHB,RHP,RP 73% / SP 25%,0,36.0,5000
+"Hamilton, Connor",,828095.0,"Hamilton, Connor",Connor Hamilton,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,SP 80% / RP 20%,0,36.3,5000
+"Whitcomb, Mack",837556.0,,"Whitcomb, Mack",Mack Whitcomb,VAN_COM,Vanderbilt University,Jr.,C,RHB,RHP,DH 68% / C 32%,79,0.0,5000
+,,,,Carson Quillen,VAN_COM,Vanderbilt University,Fr.,UT,RHB,RHP,,0,0.0,0
+"Bristow, Tristan",,807285.0,"Bristow, Tristan",Tristan Bristow,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 93%,0,8.3,0
+,,,,Deegan Cordova,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,,0,0.0,0
+"Guth, Luke",,823224.0,"Guth, Luke",Luke Guth,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 87% / CP 13%,0,33.0,0
+"Barton, Hudson",,826310.0,"Barton, Hudson",Hudson Barton,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 100%,0,1.7,0
+"Teague, Nate",,806243.0,"Teague, Nate",Nate Teague,VAN_COM,Vanderbilt University,Jr.,P,RHB,RHP,RP 100%,0,3.0,0
+"Taylor, Nate",,815556.0,"Taylor, Nate",Nate Taylor,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,SP 68% / RP 29%,0,27.3,0
+"Stillman, Aiden",,829305.0,"Stillman, Aiden",Aiden Stillman,VAN_COM,Vanderbilt University,Fr.,P,RHB,LHP,SP 59% / RP 41%,0,14.0,0
+"Reynolds, Korbin",828066.0,,"Reynolds, Korbin",Korbin Reynolds,VAN_COM,Vanderbilt University,Fr.,C,RHB,RHP,C 100%,184,0.0,0
+"Shorey, Matthew",,830731.0,"Shorey, Matthew",Matthew Shorey,VAN_COM,Vanderbilt University,So.,P,LHB,LHP,RP 79% / CP 21%,0,6.0,0
+"Johnstone, Carter",837553.0,,"Johnstone, Carter",Carter Johnstone,VAN_COM,Vanderbilt University,So.,INF,LHB,RHP,2B 79% / 1B 17%,52,0.0,0
+"Bryan, England",,815357.0,"Bryan, England",England Bryan,VAN_COM,Vanderbilt University,So.,P,RHB,RHP,RP 100%,0,5.3,0
+"Brightwell, Collin",828629.0,,"Brightwell, Collin",Collin Brightwell,VAN_COM,Vanderbilt University,Fr.,OF,SHB,RHP,CF 43% / RF 36% / LF 21%,16,0.0,0
+"Casoliba, Adria",,828343.0,"Casoliba, Adria",Adria Casoliba,VAN_COM,Vanderbilt University,Fr.,P,RHB,RHP,RP 100%,0,5.3,0
+"Hampton, Will",815409.0,,"Hampton, Will",Will Hampton,VAN_COM,Vanderbilt University,So.,UT,LHB,LHP,LF 66% / DH 34%,40,0.0,0
+"Sears, Cade",837555.0,,"Sears, Cade",Cade Sears,VAN_COM,Vanderbilt University,So.,OF,LHB,LHP,CF 50% / DH 25% / RF 25%,4,0.0,0
+"Rigdon, Rustan",815527.0,,"Rigdon, Rustan",Rustan Rigdon,VAN_COM,Vanderbilt University,So.,INF,SHB,RHP,CF 61% / 2B 29%,233,0.0,0
+"Jensen, Max",837557.0,,"Jensen, Max",Max Jensen,VAN_COM,Vanderbilt University,Sr.,INF,LHB,RHP,1B 71% / DH 29%,43,0.0,0
+"Goodin, Tommy",815399.0,,"Goodin, Tommy",Tommy Goodin,VAN_COM,Vanderbilt University,So.,OF,LHB,RHP,1B 70% / DH 30%,167,0.0,0
+"Kea, Aukai",815474.0,,"Kea, Aukai",Aukai Kea,VAN_COM,Vanderbilt University,So.,C,RHB,RHP,C 100%,18,0.0,0

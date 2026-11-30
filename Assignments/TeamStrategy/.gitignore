@@ -1,0 +1,19 @@
+# Large intermediate/scratch data files, regenerable from the raw course databases.
+# Not needed for anyone to read the code or final outputs, and too large for GitHub.
+var_model/catcher_pitches_raw.csv
+var_model/catcher_pitches_with_count.csv
+var_model/catcher_pitches_with_framing.csv
+var_model/catcher_pitches_with_framing_v2.csv
+var_model/hitter_profile_raw.csv
+var_model/infield_balls_raw.csv
+var_model/infield_balls_with_oaa.csv
+var_model/infield_balls_with_outcome.csv
+var_model/infield_outcomes_raw.csv
+var_model/mre24_pa_base.pkl
+var_model/mre24_pa_values.pkl
+var_model/outfield_balls_raw.csv
+var_model/outfield_balls_with_oaa.csv
+var_model/outfield_balls_with_outcome.csv
+var_model/pitcher_trackman_raw.csv
+var_model/pool_catcher_pitches_raw.csv
+var_model/synergy_events_raw.pkl

@@ -1,0 +1,10 @@
+ExpYearLabel,UsageTier,LeftRate,N
+Yr1 (Fr-like),fringe (<10 IP),0.6675469483568075,6816
+Yr1 (Fr-like),role arm (10-29 IP),0.5661987338287916,3633
+Yr1 (Fr-like),workhorse (30+ IP),0.6160310277957337,1547
+Yr2 (So-like),fringe (<10 IP),0.7283950617283951,1458
+Yr2 (So-like),role arm (10-29 IP),0.6679748822605965,1274
+Yr2 (So-like),workhorse (30+ IP),0.69375,800
+Yr3 (Jr-like),fringe (<10 IP),0.7750865051903114,289
+Yr3 (Jr-like),role arm (10-29 IP),0.7209302325581395,258
+Yr3 (Jr-like),workhorse (30+ IP),0.7552083333333334,192

@@ -1,0 +1,1245 @@
+<title>Vanderbilt Draft Board</title>
+<style>
+  :root {
+    /* layout: domain tabs, then needs/dial cards, headline, toolbar, ranked list, picks feed */
+    --surface:        #fcfcfb;
+    --surface-raised: #ffffff;
+    --surface-sunken: #f1f0ec;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --grid:           #e4e2d9;
+    --safe:           #2a78d6;
+    --upside:         #eb6834;
+    --need:           #1baf7a;
+    --vandy:          #4a3aa7;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --surface: #171715; --surface-raised: #1f1f1c; --surface-sunken: #121210;
+      --text-primary: #f5f4f0; --text-secondary: #b0aea3; --grid: #34332d;
+      --safe: #3987e5; --upside: #ff8552; --need: #22c98a; --vandy: #9085e9;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --surface: #171715; --surface-raised: #1f1f1c; --surface-sunken: #121210;
+    --text-primary: #f5f4f0; --text-secondary: #b0aea3; --grid: #34332d;
+    --safe: #3987e5; --upside: #ff8552; --need: #22c98a; --vandy: #9085e9;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--surface); color: var(--text-primary); font-family: var(--font-body);
+    margin: 0; padding-inline: 20px; padding-block: 26px calc(26px + env(safe-area-inset-bottom, 0px));
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(26px, 5vw, 36px); margin: 0 0 6px; text-wrap: balance; }
+  .sub { color: var(--text-secondary); font-size: 14.5px; max-width: 68ch; line-height: 1.5; margin: 0 0 16px; }
+  .status { font-size: 12px; color: var(--text-secondary); margin-bottom: 16px; display: flex; gap: 8px; align-items: center; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--need); flex-shrink: 0; }
+  .dot.off { background: var(--text-secondary); }
+  .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .stat-tile { background: var(--surface-raised); border: 1px solid var(--grid); border-radius: 12px; padding: 12px 14px; }
+  .stat-tile .tile-lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 4px; }
+  .stat-tile .tile-big { font-family: var(--font-mono); font-size: 21px; font-weight: 700; display: block; }
+  .stat-tile .tile-sub { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
+  .stat-tile .bar { margin-top: 7px; height: 6px; background: var(--surface-sunken); border-radius: 3px; overflow: hidden; }
+  .stat-tile .fill { height: 100%; background: var(--vandy); border-radius: 3px; }
+  .theme-toggle {
+    margin-left: auto; font-size: 11.5px; font-weight: 600; padding: 5px 10px; border-radius: 999px;
+    border: 1px solid var(--grid); background: var(--surface-raised); color: var(--text-secondary); cursor: pointer;
+  }
+
+  .tabs { display: flex; gap: 6px; margin-bottom: 18px; border-bottom: 1px solid var(--grid); padding-bottom: 0; }
+  .tab-btn {
+    font-size: 13.5px; font-weight: 700; padding: 10px 16px; border: none; background: none; color: var(--text-secondary);
+    cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  .tab-btn.active { color: var(--text-primary); border-bottom-color: var(--vandy); }
+
+  .grid-top { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; margin-bottom: 18px; }
+  @media (max-width: 720px) { .grid-top { grid-template-columns: 1fr; } }
+
+  .card { background: var(--surface-raised); border: 1px solid var(--grid); border-radius: 16px; padding: 18px 20px; }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 14px; color: var(--text-secondary); font-weight: 700; }
+
+  .need-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .need-row:last-child { margin-bottom: 0; }
+  .need-label { font-size: 13px; font-weight: 600; width: 64px; flex-shrink: 0; }
+  .need-bar { flex: 1; height: 9px; background: var(--surface-sunken); border-radius: 5px; overflow: hidden; min-width: 0; }
+  .need-fill { height: 100%; border-radius: 5px; }
+  .need-count { font-family: var(--font-mono); font-size: 11.5px; width: 150px; text-align: right; flex-shrink: 0; }
+  .need-targets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .need-targets .tgt { display: flex; align-items: center; gap: 4px; }
+  .need-targets label { font-size: 11px; color: var(--text-secondary); }
+  .need-targets input { width: 38px; font-family: var(--font-mono); font-size: 12.5px; padding: 3px 5px; border-radius: 6px; border: 1px solid var(--grid); background: var(--surface-sunken); color: var(--text-primary); }
+  .need-note { font-size: 11px; color: var(--text-secondary); margin-top: 8px; }
+
+  .dial-labels { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 8px; }
+  .dial-labels .l { color: var(--safe); } .dial-labels .r { color: var(--upside); }
+  input[type="range"] {
+    width: 100%; appearance: none; -webkit-appearance: none; height: 7px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--safe), var(--upside)); outline: none; margin: 4px 0 2px;
+  }
+  input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--surface-raised); border: 3px solid var(--text-primary); cursor: pointer; }
+  input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--surface-raised); border: 3px solid var(--text-primary); cursor: pointer; }
+  .dial-note { font-size: 11.5px; color: var(--text-secondary); text-align: center; margin-top: 6px; }
+  .presets { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+  .preset-btn { font-size: 11.5px; font-weight: 600; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--grid); background: var(--surface-sunken); color: var(--text-secondary); cursor: pointer; }
+  .preset-btn.active { background: var(--text-primary); color: var(--surface); border-color: var(--text-primary); }
+
+  .headline { background: linear-gradient(135deg, var(--vandy), var(--safe)); border-radius: 16px; padding: 18px 22px; margin-bottom: 18px; color: #fff; }
+  .headline .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.85; }
+  .headline .nm { font-family: var(--font-display); font-size: clamp(22px, 4vw, 28px); font-weight: 600; margin: 4px 0 6px; }
+  .headline .meta { font-size: 13px; opacity: 0.92; font-family: var(--font-mono); }
+
+  .toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+  .search { flex: 1 1 220px; min-width: 0; font-size: 14px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--grid); background: var(--surface-raised); color: var(--text-primary); }
+  .search:focus { outline: 2px solid var(--safe); outline-offset: 1px; }
+  .role-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+  .rf-btn { font-size: 11.5px; font-weight: 600; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--grid); background: var(--surface-raised); color: var(--text-secondary); cursor: pointer; }
+  .rf-btn.active { background: var(--text-primary); color: var(--surface); border-color: var(--text-primary); }
+
+  .list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 22px; }
+  .row { display: grid; grid-template-columns: 24px minmax(0,1fr) auto; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--surface-raised); border: 1px solid var(--grid); }
+  .rank { font-family: var(--font-mono); font-size: 12.5px; color: var(--text-secondary); text-align: right; }
+  .who { min-width: 0; }
+  .who .nm { font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .roletag { font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; margin-left: 6px; letter-spacing: 0.03em; background: var(--text-secondary); color: var(--surface); }
+  .needtag { font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; margin-left: 4px; background: var(--need); color: #fff; }
+  .who .meta { font-size: 11px; color: var(--text-secondary); font-family: var(--font-mono); margin-top: 2px; }
+  .score { font-family: var(--font-mono); font-size: 14px; font-weight: 700; text-align: right; }
+  .actions { display: flex; gap: 6px; margin-top: 4px; }
+  .act-btn { font-size: 11px; font-weight: 600; padding: 5px 9px; border-radius: 7px; border: 1px solid var(--grid); background: var(--surface-sunken); color: var(--text-primary); cursor: pointer; white-space: nowrap; }
+  .act-btn.vandy { background: var(--vandy); color: #fff; border-color: var(--vandy); }
+  .act-btn:hover { filter: brightness(0.95); }
+  .other-input { display: none; gap: 6px; margin-top: 6px; }
+  .other-input.show { display: flex; }
+  .other-input input { flex: 1; min-width: 0; font-size: 12px; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--grid); }
+  .other-input button { font-size: 11px; padding: 5px 9px; border-radius: 6px; border: none; background: var(--text-primary); color: var(--surface); cursor: pointer; }
+
+  .feed { display: flex; flex-direction: column; gap: 6px; max-height: 320px; overflow-y: auto; }
+  .feed-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12.5px; padding: 6px 10px; border-radius: 8px; background: var(--surface-sunken); }
+  .feed-row .fnm { font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed-domain { font-size: 9px; font-weight: 700; text-transform: uppercase; color: var(--text-secondary); margin-right: 6px; }
+  .feed-row .fteam { font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary); }
+  .feed-row .undo { font-size: 10.5px; background: none; border: 1px solid var(--grid); border-radius: 6px; padding: 3px 7px; cursor: pointer; color: var(--text-secondary); flex-shrink: 0; }
+  .empty { color: var(--text-secondary); font-size: 13px; padding: 10px 0; }
+
+  .foot { margin-top: 10px; font-size: 11.5px; color: var(--text-secondary); font-style: italic; line-height: 1.6; border-top: 1px solid var(--grid); padding-top: 14px; }
+  [hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+
+<div class="wrap">
+  <h1>Vanderbilt Draft Board</h1>
+  <p class="sub">Live, shared pick tracker across every domain we've built. Mark a player as drafted — by us or by anyone else — and the board re-ranks instantly for the rest of the room, factoring in value, confidence, and what Vanderbilt's roster still needs.</p>
+  <div class="status">
+    <span class="dot off" id="connDot"></span><span id="connText">Connecting to shared board…</span>
+    <button class="theme-toggle" id="themeToggle">Dark mode</button>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-tile">
+      <div class="tile-lbl">Roster</div>
+      <span class="tile-big" id="rosterTotalCount">—</span>
+      <div class="tile-sub" id="rosterTotalLabel">players toward a full roster</div>
+      <div class="bar"><div class="fill" id="rosterTotalFill" style="width:0%"></div></div>
+    </div>
+    <div class="stat-tile">
+      <div class="tile-lbl">Cap</div>
+      <span class="tile-big" id="capTotalCount">—</span>
+      <div class="tile-sub" id="capTotalLabel">NIL spent</div>
+      <div class="bar"><div class="fill" id="capTotalFill" style="width:0%"></div></div>
+    </div>
+    <div class="stat-tile">
+      <div class="tile-lbl">Roster Value</div>
+      <span class="tile-big" id="rosterValueCount">—</span>
+      <div class="tile-sub">runs above replacement</div>
+    </div>
+    <div class="stat-tile">
+      <div class="tile-lbl">Value per $M</div>
+      <span class="tile-big" id="valuePerMCount">—</span>
+      <div class="tile-sub">roster value ÷ cap spent</div>
+    </div>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div id="normalView">
+  <div class="grid-top">
+    <div class="card">
+      <h2 id="needsTitle">Vanderbilt roster so far</h2>
+      <div id="needsBody"></div>
+      <div class="need-targets" id="needsTargets"></div>
+      <div class="need-note">Targets are placeholder defaults — set them to what you and Dylan actually want the roster to look like.</div>
+    </div>
+    <div class="card">
+      <h2>Your lens (just you — not shared)</h2>
+      <div class="dial-labels"><span class="l">Safe / confident</span><span class="r">Upside / ceiling</span></div>
+      <input type="range" id="dial" min="0" max="100" value="50" step="1" aria-label="Value vs confidence weighting" />
+      <div class="dial-note" id="dialNote">Balanced — equal weight on value and confidence</div>
+      <div class="presets">
+        <button class="preset-btn" data-v="10">Can't-bust pick</button>
+        <button class="preset-btn active" data-v="50">Roster-building</button>
+        <button class="preset-btn" data-v="90">Late upside swing</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="cutsCard" style="margin-bottom:18px;">
+    <h2>Roster cuts assumed (shared — edit if the real list changes)</h2>
+    <p style="font-size:12px;color:var(--text-secondary);margin:0 0 10px;">One player per line, "Last, First" format. These players are removed from Vanderbilt's current-roster counts (so need bars reflect life after cuts) across every tab. Everyone viewing this board sees the same list.</p>
+    <textarea id="cutsInput" rows="4" style="width:100%;font-family:var(--font-mono);font-size:12.5px;padding:8px 10px;border-radius:8px;border:1px solid var(--grid);background:var(--surface-sunken);color:var(--text-primary);resize:vertical;"></textarea>
+    <div id="cutsStatus" style="font-size:11px;color:var(--text-secondary);margin-top:6px;"></div>
+  </div>
+
+  <div class="headline" id="headline" hidden>
+    <div class="tag">Best available pick right now</div>
+    <div class="nm" id="headlineName">—</div>
+    <div class="meta" id="headlineMeta">—</div>
+  </div>
+
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="Find a player or team…" />
+    <div class="role-filter" id="roleFilter"></div>
+  </div>
+
+  <div id="list" class="list"></div>
+
+  <div class="card">
+    <h2>Recent picks (all domains)</h2>
+    <div id="feed" class="feed"><div class="empty">No picks yet — the board is wide open.</div></div>
+  </div>
+
+  <p class="foot" id="foot"></p>
+  </div>
+
+  <div id="trackmanView" hidden>
+    <p class="sub" style="margin-top:0;">Pitch- and batted-ball tracking behind the similarity model. Hover a dot for the player; click a column header to sort the table.</p>
+    <div class="toolbar">
+      <div class="role-filter">
+        <button class="rf-btn active" id="tmPitchersBtn" data-group="pitchers">Pitchers</button>
+        <button class="rf-btn" id="tmHittersBtn" data-group="hitters">Hitters</button>
+      </div>
+      <label style="font-size:12px;color:var(--text-secondary);">X axis
+        <select id="tmXAxis" class="search" style="width:auto;display:inline-block;margin-left:4px;"></select>
+      </label>
+      <label style="font-size:12px;color:var(--text-secondary);">Y axis
+        <select id="tmYAxis" class="search" style="width:auto;display:inline-block;margin-left:4px;"></select>
+      </label>
+    </div>
+    <div style="display:flex;gap:16px;align-items:center;margin-bottom:10px;font-size:12px;color:var(--text-secondary);">
+      <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--upside);margin-right:5px;"></span>My roster</span>
+      <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--safe);margin-right:5px;"></span>Available</span>
+    </div>
+    <div class="card" style="padding:12px;margin-bottom:18px;position:relative;">
+      <svg id="tmScatter" width="100%" height="480" style="display:block;"></svg>
+      <div id="tmTooltip" style="position:absolute;pointer-events:none;display:none;background:var(--surface-sunken);border:1px solid var(--grid);border-radius:10px;padding:10px 13px;font-size:12.5px;box-shadow:0 4px 16px rgba(0,0,0,0.35);z-index:10;min-width:170px;">
+        <div id="tmTooltipName" style="font-weight:700;font-size:13.5px;margin-bottom:3px;"></div>
+        <div id="tmTooltipLine1" style="color:var(--text-secondary);margin-bottom:5px;"></div>
+        <div id="tmTooltipLine2" style="font-family:var(--font-mono);"></div>
+        <div id="tmTooltipLine3" style="font-family:var(--font-mono);"></div>
+      </div>
+    </div>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table id="tmTable" style="width:100%;border-collapse:collapse;font-size:12.5px;"></table>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var DOMAINS = {
+    pitching: {
+      label: "Pitching", idPrefix: "pitch_",
+      poolFile: "draft_board_data.json", rosterFile: "vandy_roster.json",
+      volumeField: "ip", volumeLabel: "IP",
+      categories: ["Starter", "Reliever"],
+      categoryShort: { Starter: "SP", Reliever: "RP" },
+      defaultTargets: { Starter: 5, Reliever: 10 },
+      footNote: "Pool: 197 pitchers (57 current-roster + 60 original recruiting-pool + 80 real 2026 portal/cut departures, 50+ IP for the original pool / 10+ IP for the new 2026 departures, matched to FictionalSEC2026_updated.xlsx) — the IP floor is the point where risk-adjusted ranking stops rewarding tiny, unproven samples. TBIP is now park-neutral: every real batted ball is checked against our hand-traced fence outlines (actual park vs. a 184-park neutral curve at the same bearing), and a real park-driven HR/out flip is netted out in bases before TBIP is computed — SEC parks vary a lot (e.g. Tennessee's Lindsey Nelson Stadium plays notably hitter-friendly), so pitching for or against a launching-pad park no longer skews the number. Score also includes a redundancy/novelty tilt for the original 117: velocity, pitch mix (fastball/breaking/offspeed usage), and handedness compared to the closest-matching arm already on the roster (not yet computed for the 80 new 2026 departures, so those rows won't show a \"Most similar to\" line). A pitcher who also hits meaningfully (e.g. a two-way SP/1B) shows a second position after a slash and an \"also hits\" tag."
+    },
+    hitting: {
+      label: "Hitting", idPrefix: "hit_",
+      poolFile: "draft_board_hitters_data.json", rosterFile: "vandy_hitters_roster.json",
+      volumeField: "pa", volumeLabel: "PA",
+      categories: ["C", "1B", "2B", "3B", "SS", "OF", "DH"],
+      categoryShort: { C: "C", "1B": "1B", "2B": "2B", "3B": "3B", SS: "SS", OF: "OF", DH: "DH" },
+      defaultTargets: { C: 3, "1B": 2, "2B": 2, "3B": 2, SS: 2, OF: 6, DH: 2 },
+      footNote: "Pool: 339 hitters (141 current-roster + 137 original recruiting-pool + 61 real 2026 portal/cut departures, 150+ PA for the original pool / 30+ PA for the new 2026 departures, matched to FictionalSEC2026_updated.xlsx) — the PA floor is the point where risk-adjusted ranking stops rewarding tiny, unproven samples. RAR is now built from real per-event linear weights (HR/3B/2B/1B/BB/HBP/Out/K, each weighted by its actual run value from our own RE24 run-expectancy matrix), not an OBP/SLG blend — SLG credited a HR as worth exactly 4x a single, but our own data says it's really ~2.56x, which was quietly overrating extreme-slugging, lower-contact hitters. Also park-neutral the same way: a real park-driven HR/out flip (actual fence vs. a 184-park neutral curve, from our hand-traced outlines) nets out as a run swing before RAR is computed — matters a lot given how different SEC parks actually are. Score also includes a redundancy/novelty tilt for the original 278: real batted-ball profile (exit velocity, launch angle, whiff rate, hard-hit rate, isolated power, handedness) is compared to the closest-matching player already on the roster (not yet computed for the 61 new 2026 departures, so those rows won't show a \"Most similar to\" line). A hitter who also pitches meaningfully (e.g. a two-way 1B/SP) shows a second position after a slash and an \"also pitches\" tag."
+    },
+    infield: {
+      label: "Infield D", idPrefix: "if_",
+      poolFile: "draft_board_infield_data.json", rosterFile: "vandy_infield_roster.json",
+      volumeField: "ip", volumeLabel: "Chances",
+      categories: ["1B", "2B", "3B", "SS"],
+      categoryShort: { "1B": "1B", "2B": "2B", "3B": "3B", SS: "SS" },
+      defaultTargets: { "1B": 2, "2B": 2, "3B": 2, SS: 2 },
+      footNote: "Pool: 165 infielders (52 current-roster + 113 recruiting-pool/real 2026 departures, 50+ chances) — defensive value only (OAA-based), separate from hitting's offensive RAR. Ground-ball catch-probability model: real fielder attribution from Synergy's own play-by-play (not a geometric guess), speed needed to reach the landing spot from a fixed typical position per infield spot (we don't have real per-play infielder positioning the way outfield does), degree-2 logistic regression. Noisier than the outfield model -- fixed positions are a real simplification -- so treat these RAR values with a bit more caution."
+    },
+    outfield: {
+      label: "Outfield D", idPrefix: "of_",
+      poolFile: "draft_board_outfield_data.json", rosterFile: "vandy_outfield_roster.json",
+      volumeField: "ip", volumeLabel: "Chances",
+      categories: ["LF", "CF", "RF"],
+      categoryShort: { LF: "LF", CF: "CF", RF: "RF" },
+      defaultTargets: { LF: 2, CF: 2, RF: 2 },
+      footNote: "Pool: 143 outfielders (49 current-roster + 94 recruiting-pool/real 2026 departures, 50+ chances, 2024-2026) — defensive value only (OAA-based), separate from hitting's offensive RAR. Rebuilt on a real catch-probability model (adjusted speed needed from each outfielder's tracked position at pitch release to the ball's landing spot, with wall-ball and straight-back-ball adjustments, degree-2 logistic regression), adapted from Gayan's published D1 methodology -- cross-checked against his independently-published 2025 rankings (3 of our top 10 matched his top 10 by name)."
+    },
+    catching: {
+      label: "Catching D", idPrefix: "cat_",
+      poolFile: "draft_board_catching_data.json", rosterFile: "vandy_catching_roster.json",
+      volumeField: "ip", volumeLabel: "Pitches",
+      categories: ["C"],
+      categoryShort: { C: "C" },
+      defaultTargets: { C: 3 },
+      footNote: "Pool: 79 catchers (21 current-roster + 58 recruiting-pool/real 2026 departures, 500+ pitches) — framing + steal-suppression combined (defensive value only), separate from hitting's offensive RAR. Framing: real per-pitch called-strike model (horizontal location + location normalized to each batter's own strike zone) vs. the league rate, same every-pitch-tracked data Synergy's own charting uses. Steal-suppression (rSB): caught-stealing rate above the league average on real stolen-base attempts. Pickoff runs were requested but not included -- Synergy's pickoff-attempt outcome codes have no codebook available, so we couldn't decode them reliably rather than guess."
+    }
+  };
+  var DOMAIN_ORDER = ["pitching", "hitting", "infield", "outfield", "catching"];
+  var TAB_ORDER = ["overall"].concat(DOMAIN_ORDER).concat(["trackman"]);
+
+  var DEFAULT_CUTS = [
+    // Official cuts (8), per FictionalSEC2026_updated.xlsx "Cut2026" sheet:
+    "Johnstone, Carter", "Stillman, Aiden", "Reynolds, Korbin", "Taylor, Nate",
+    "Hampton, Will", "Cordova, Deegan", "Quillen, Carson", "Sears, Cade",
+    // Players who left via the transfer portal (10), per "Transferred2026" sheet --
+    // voluntary departures, not team decisions, but they're no longer on the roster either way:
+    "Kranzler, Alex", "Nye, Austin", "Johnstone, Logan", "Guth, Luke",
+    "Whitcomb, Mack", "Shorey, Matthew", "Jensen, Max", "Goodin, Tommy",
+    "Bristow, Tristan", "Baird, Tyler"
+  ];
+
+  var data = {}; // domain -> {pool, roster}
+  var nameIndex = {}; // domain -> normalized name -> pool entry (for cross-domain bat/glove lookups)
+  var HIT_ROLE_TO_DEF_DOMAIN = { C: "catching", "1B": "infield", "2B": "infield", "3B": "infield", SS: "infield", OF: "outfield" };
+  var picks = {}; // "prefix+id" -> {name, team, ts, domain}
+  var settings = { targets: {}, cuts: DEFAULT_CUTS.slice() };
+  DOMAIN_ORDER.forEach(function (k) { settings.targets[k] = Object.assign({}, DOMAINS[k].defaultTargets); });
+
+  var state = { domain: "overall", dial: 50, search: "", roleFilter: "all" };
+  var db = null, canWrite = true;
+
+  function normName(n) {
+    if (!n) return "";
+    n = n.trim();
+    var parts;
+    if (n.indexOf(",") !== -1) {
+      parts = n.split(",");
+      var last = parts[0].trim().toLowerCase();
+      var first = parts[1] ? parts[1].trim().toLowerCase() : "";
+      return first + "," + last;
+    }
+    parts = n.split(/\s+/);
+    var lastName = parts.pop().toLowerCase();
+    var firstName = parts.join(" ").toLowerCase();
+    return firstName + "," + lastName;
+  }
+
+  function buildNameIndex() {
+    DOMAIN_ORDER.forEach(function (k) {
+      var idx = {};
+      (data[k].pool || []).forEach(function (p) {
+        var key = normName(p.name);
+        if (key && !idx[key]) idx[key] = p;
+      });
+      nameIndex[k] = idx;
+    });
+  }
+
+  function needFrac(current, target) {
+    if (target <= 0) return 0;
+    return Math.max(0, Math.min(1, (target - current) / target));
+  }
+
+  function currentCounts(domainKey) {
+    var dom = DOMAINS[domainKey];
+    var d = data[domainKey];
+    var counts = {};
+    dom.categories.forEach(function (c) { counts[c] = 0; });
+    (d.roster || []).forEach(function (p) {
+      if (settings.cuts.indexOf(p.name) !== -1) return;
+      if (counts[p.role] !== undefined) counts[p.role]++;
+    });
+    Object.keys(picks).forEach(function (pid) {
+      var pk = picks[pid];
+      if (pk.domain !== domainKey || pk.team !== "Vanderbilt") return;
+      var p = d.pool.find(function (x) { return (dom.idPrefix + x.id) === pid; });
+      if (p && counts[p.role] !== undefined) counts[p.role]++;
+    });
+    return counts;
+  }
+
+  function computeRows(domainKey) {
+    var dom = DOMAINS[domainKey];
+    var d = data[domainKey];
+    var w = state.dial / 100;
+    var counts = currentCounts(domainKey);
+    var targets = settings.targets[domainKey] || dom.defaultTargets;
+    var needByCategory = {};
+    dom.categories.forEach(function (c) { needByCategory[c] = needFrac(counts[c], targets[c]); });
+    var NEED_SCALE = 2.2;
+
+    var MARGINAL_WEIGHT = 0.3; // redundancy/novelty are on a runs-ish scale (0-12), damped so they add a real but not dominant tilt
+    var rows = d.pool
+      .filter(function (p) { return !picks[dom.idPrefix + p.id]; })
+      .map(function (p) {
+        var nb = (needByCategory[p.role] || 0) * NEED_SCALE;
+        var valueConf = w * p.zRar + (1 - w) * p.zSharpe;
+        var marginalAdj = ((p.novelty || 0) - (p.redundancy || 0)) * MARGINAL_WEIGHT;
+        var extra = {};
+        if (domainKey === "hitting") {
+          var defDomainKey = HIT_ROLE_TO_DEF_DOMAIN[p.role];
+          var defMatch = defDomainKey && nameIndex[defDomainKey] && nameIndex[defDomainKey][normName(p.name)];
+          if (defMatch) extra.crossDef = { domainKey: defDomainKey, role: defMatch.role, rar: defMatch.rar };
+        } else if (domainKey === "infield" || domainKey === "outfield" || domainKey === "catching") {
+          var hitMatch = nameIndex.hitting && nameIndex.hitting[normName(p.name)];
+          if (hitMatch) extra.crossHit = { role: hitMatch.role, rar: hitMatch.rar };
+        }
+        return Object.assign({}, p, extra, { score: valueConf + nb + marginalAdj, needBoost: nb });
+      });
+    rows.sort(function (a, b) { return b.score - a.score; });
+    return rows;
+  }
+
+  function filterRows(rows) {
+    var q = state.search.trim().toLowerCase();
+    var isOverall = state.domain === "overall";
+    return rows.filter(function (d) {
+      if (state.roleFilter !== "all") {
+        if (isOverall ? d.domainKey !== state.roleFilter : d.role !== state.roleFilter) return false;
+      }
+      if (!q) return true;
+      return d.name.toLowerCase().indexOf(q) !== -1 || d.team.toLowerCase().indexOf(q) !== -1;
+    });
+  }
+
+  function computeOverallRows() {
+    var all = [];
+    DOMAIN_ORDER.forEach(function (k) {
+      computeRows(k).forEach(function (r) { all.push(Object.assign({}, r, { domainKey: k })); });
+    });
+    all.sort(function (a, b) { return b.score - a.score; });
+    return all;
+  }
+
+  function markDrafted(domainKey, id, team) {
+    if (!db || !canWrite) return;
+    var dom = DOMAINS[domainKey];
+    var p = data[domainKey].pool.find(function (x) { return x.id === id; });
+    if (!p) return;
+    db.collection("picks").doc(dom.idPrefix + id).set({ name: p.name, team: team, ts: Date.now(), domain: domainKey }).catch(function () {});
+  }
+
+  function undoPick(pid) {
+    if (!db || !canWrite) return;
+    db.collection("picks").doc(pid).delete().catch(function () {});
+  }
+
+  function saveSettings() {
+    if (!db || !canWrite) return;
+    db.doc("settings/config").set({ targets: settings.targets, cuts: settings.cuts }).catch(function () {});
+  }
+
+  function matchCount(cuts) {
+    var allNames = {};
+    DOMAIN_ORDER.forEach(function (k) {
+      (data[k].roster || []).forEach(function (p) { allNames[p.name] = true; });
+    });
+    return cuts.filter(function (n) { return allNames[n]; }).length;
+  }
+
+  function renderCuts() {
+    var ta = document.getElementById("cutsInput");
+    if (document.activeElement !== ta) ta.value = settings.cuts.join("\n");
+    var n = matchCount(settings.cuts);
+    document.getElementById("cutsStatus").textContent =
+      n + " of " + settings.cuts.length + " names matched a current-roster entry in our data (unmatched names are likely untracked bench/walk-on players and have no effect on the counts).";
+  }
+
+  function renderTabs() {
+    var el = document.getElementById("tabs");
+    el.innerHTML = "";
+    TAB_ORDER.forEach(function (k) {
+      var btn = document.createElement("button");
+      btn.className = "tab-btn" + (state.domain === k ? " active" : "");
+      btn.textContent = k === "overall" ? "Best Available" : k === "trackman" ? "Trackman" : DOMAINS[k].label;
+      btn.dataset.domain = k;
+      el.appendChild(btn);
+    });
+  }
+
+  function renderNeeds() {
+    var tgt = document.getElementById("needsTargets");
+    var body = document.getElementById("needsBody");
+
+    if (state.domain === "overall") {
+      document.getElementById("needsTitle").textContent = "Biggest needs across the whole roster";
+      var all = [];
+      DOMAIN_ORDER.forEach(function (k) {
+        var dom = DOMAINS[k];
+        var counts = currentCounts(k);
+        var targets = settings.targets[k] || dom.defaultTargets;
+        dom.categories.forEach(function (c) {
+          var current = counts[c] || 0, target = targets[c] || 1;
+          all.push({ label: dom.label + " · " + dom.categoryShort[c], current: current, target: target, frac: needFrac(current, target) });
+        });
+      });
+      all.sort(function (a, b) { return b.frac - a.frac; });
+      body.innerHTML = "";
+      all.slice(0, 6).forEach(function (item) {
+        var pct = Math.min(100, (item.current / Math.max(1, item.target)) * 100);
+        var surplus = item.current >= item.target;
+        var row = document.createElement("div");
+        row.className = "need-row";
+        row.innerHTML =
+          '<span class="need-label" style="width:110px">' + item.label + "</span>" +
+          '<div class="need-bar"><div class="need-fill" style="width:' + pct + "%;background:" + (surplus ? "var(--text-secondary)" : "var(--need)") + ';"></div></div>' +
+          '<span class="need-count" style="color:' + (surplus ? "var(--text-secondary)" : "var(--text-primary)") + '">' +
+            item.current + " / " + item.target + (surplus ? "  surplus" : "  need " + (item.target - item.current)) +
+          "</span>";
+        body.appendChild(row);
+      });
+      tgt.innerHTML = "";
+      document.querySelector(".need-note").textContent = "Switch to a specific tab to adjust its targets.";
+      return;
+    }
+
+    document.querySelector(".need-note").textContent = "Targets are placeholder defaults — set them to what you and Dylan actually want the roster to look like.";
+    var dom = DOMAINS[state.domain];
+    var counts = currentCounts(state.domain);
+    var targets = settings.targets[state.domain] || dom.defaultTargets;
+    document.getElementById("needsTitle").textContent = "Vanderbilt " + dom.label.toLowerCase() + " so far";
+
+    body.innerHTML = "";
+    dom.categories.forEach(function (c) {
+      var current = counts[c] || 0;
+      var target = targets[c] || 1;
+      var pct = Math.min(100, (current / Math.max(1, target)) * 100);
+      var surplus = current >= target;
+      var row = document.createElement("div");
+      row.className = "need-row";
+      row.innerHTML =
+        '<span class="need-label">' + dom.categoryShort[c] + "</span>" +
+        '<div class="need-bar"><div class="need-fill" style="width:' + pct + "%;background:" + (surplus ? "var(--text-secondary)" : "var(--need)") + ';"></div></div>' +
+        '<span class="need-count" style="color:' + (surplus ? "var(--text-secondary)" : "var(--text-primary)") + '">' +
+          current + " / " + target + (surplus ? "  (+" + (current - target) + " surplus)" : "  need " + (target - current) + " more") +
+        "</span>";
+      body.appendChild(row);
+    });
+
+    tgt.innerHTML = "";
+    dom.categories.forEach(function (c) {
+      var wrap = document.createElement("div");
+      wrap.className = "tgt";
+      wrap.innerHTML = '<label>' + dom.categoryShort[c] + '</label><input type="number" min="1" max="30" data-cat="' + c + '" value="' + (targets[c] || 1) + '" />';
+      tgt.appendChild(wrap);
+    });
+  }
+
+  function renderRoleFilter() {
+    var el = document.getElementById("roleFilter");
+    if (state.domain === "trackman") { el.innerHTML = ""; return; }
+    el.innerHTML = '<button class="rf-btn active" data-role="all">All</button>';
+    if (state.domain === "overall") {
+      DOMAIN_ORDER.forEach(function (k) {
+        var btn = document.createElement("button");
+        btn.className = "rf-btn";
+        btn.textContent = DOMAINS[k].label;
+        btn.dataset.role = k;
+        el.appendChild(btn);
+      });
+      return;
+    }
+    var dom = DOMAINS[state.domain];
+    dom.categories.forEach(function (c) {
+      var btn = document.createElement("button");
+      btn.className = "rf-btn";
+      btn.textContent = dom.categoryShort[c];
+      btn.dataset.role = c;
+      el.appendChild(btn);
+    });
+  }
+
+  function sumValues(obj) {
+    var t = 0;
+    Object.keys(obj).forEach(function (k) { t += obj[k]; });
+    return t;
+  }
+
+  function keptRosterEntries(domainKeys) {
+    // All roster entries across the given domains' current rosters, post-cuts.
+    var out = [];
+    domainKeys.forEach(function (k) {
+      (data[k].roster || []).forEach(function (p) {
+        if (settings.cuts.indexOf(p.name) === -1) out.push(p);
+      });
+    });
+    return out;
+  }
+
+  function vandyPickEntries(domainKeys) {
+    // Live picks made to Vanderbilt during this draft, in the given domains, resolved back
+    // to their pool record (so nil/rar/id are available the same way as a roster entry).
+    var out = [];
+    Object.keys(picks).forEach(function (pid) {
+      var pk = picks[pid];
+      if (pk.team !== "Vanderbilt" || domainKeys.indexOf(pk.domain) === -1) return;
+      var dom = DOMAINS[pk.domain];
+      var p = data[pk.domain].pool.find(function (x) { return (dom.idPrefix + x.id) === pid; });
+      if (p) out.push(p);
+    });
+    return out;
+  }
+
+  function normalizedNameToken(name) {
+    // Format-agnostic name match: "Caglianone, Jac" and "Jac Caglianone" both reduce to
+    // "caglianone jac" (lowercased, punctuation stripped, words sorted) so the two
+    // conventions used by the Pitching vs Hitting source data compare equal.
+    return String(name || "")
+      .toLowerCase()
+      .replace(/[^a-z\s]/g, " ")
+      .split(/\s+/)
+      .filter(Boolean)
+      .sort()
+      .join(" ");
+  }
+
+  function numericIdToken(p) {
+    // Pool entries carry a numeric "id" (pitching ones with a manual "_suffix" to stay
+    // unique when the person already exists as a batter) and no pitcherId/batterId.
+    // Roster entries carry pitcherId OR batterId (numeric) but a name-string "id".
+    var raw = p.pitcherId || p.batterId || p.id;
+    if (raw == null) return null;
+    var stripped = String(raw).replace(/_.*$/, "");
+    return /^\d+$/.test(stripped) ? stripped : null;
+  }
+
+  function buildIdentityGroups(entries) {
+    // Union-Find over BOTH signals: a shared numeric Trackman id, OR a shared normalized
+    // name. Neither signal alone is reliable — a two-way player's id is sometimes only
+    // populated on one side (pitcherId set, batterId blank, or vice versa), and names are
+    // sometimes formatted differently between the Pitching and Hitting pools. Matching on
+    // either one means a gap in one signal is covered by the other.
+    var parent = entries.map(function (_, i) { return i; });
+    function find(i) { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; }
+    function union(i, j) { var ri = find(i), rj = find(j); if (ri !== rj) parent[ri] = rj; }
+
+    var idFirstSeen = {};
+    var nameFirstSeen = {};
+    entries.forEach(function (p, i) {
+      var idTok = numericIdToken(p);
+      if (idTok != null) {
+        if (idFirstSeen[idTok] !== undefined) union(i, idFirstSeen[idTok]);
+        else idFirstSeen[idTok] = i;
+      }
+      var nameTok = normalizedNameToken(p.name);
+      if (nameTok) {
+        if (nameFirstSeen[nameTok] !== undefined) union(i, nameFirstSeen[nameTok]);
+        else nameFirstSeen[nameTok] = i;
+      }
+    });
+    return entries.map(function (_, i) { return find(i); });
+  }
+
+  function uniqueIdentityCount(entries) {
+    var groups = buildIdentityGroups(entries);
+    var seen = {};
+    groups.forEach(function (g) { seen[g] = true; });
+    return Object.keys(seen).length;
+  }
+
+  function sumUniqueByIdentity(entries, field) {
+    // Sum a field (e.g. nil) once per unique real person, even if they appear in both the
+    // Pitching and Hitting lists — a two-way player's NIL cost is one real cost, not two.
+    var groups = buildIdentityGroups(entries);
+    var seen = {}, total = 0;
+    entries.forEach(function (p, i) {
+      var g = groups[i];
+      if (seen[g]) return;
+      seen[g] = true;
+      total += (p[field] || 0);
+    });
+    return total;
+  }
+
+  function renderRosterTotal() {
+    // Body-count total = pitching + hitting only. Infield D / Outfield D / Catching D are a
+    // defensive LENS on the same position players already counted under Hitting, not extra bodies —
+    // adding them in would double-count a shortstop as both a "Hitting > SS" and an "Infield D > SS" roster spot.
+    // Includes live picks made to Vanderbilt so the tracker actually grows as the draft happens.
+    var pitRoster = keptRosterEntries(["pitching"]);
+    var hitRoster = keptRosterEntries(["hitting"]);
+    var pitPicks = vandyPickEntries(["pitching"]);
+    var hitPicks = vandyPickEntries(["hitting"]);
+    var pitTarget = settings.targets.pitching || DOMAINS.pitching.defaultTargets;
+    var hitTarget = settings.targets.hitting || DOMAINS.hitting.defaultTargets;
+
+    var allEntries = pitRoster.concat(hitRoster).concat(pitPicks).concat(hitPicks);
+    var current = uniqueIdentityCount(allEntries);
+    var target = sumValues(pitTarget) + sumValues(hitTarget);
+    var pitCount = pitRoster.length + pitPicks.length;
+    var hitCount = hitRoster.length + hitPicks.length;
+    var twoWayCount = pitCount + hitCount - current;
+
+    document.getElementById("rosterTotalCount").textContent = current + " / " + target;
+    document.getElementById("rosterTotalLabel").textContent =
+      "players toward a full roster (" + pitCount + " pitchers + " + hitCount + " position players" +
+      (twoWayCount > 0 ? ", " + twoWayCount + " two-way counted once" : "") + " — post-cuts, post-picks)";
+    document.getElementById("rosterTotalFill").style.width = Math.min(100, (current / Math.max(1, target)) * 100) + "%";
+    document.getElementById("rosterTotalFill").style.background = current > target ? "var(--upside)" : "var(--vandy)";
+  }
+
+  var VAN_BUDGET = 3000000; // league-wide NIL cap, same for every team (confirmed by professor, not in the written materials)
+
+  function fmtMoney(n) {
+    if (n < 0) return "-$" + Math.round(Math.abs(n) / 1000) + "k";
+    return "$" + Math.round(n / 1000) + "k";
+  }
+
+  function renderCapTotal() {
+    // Same scope rule as the roster-size tracker: only Pitching + Hitting picks spend cap.
+    // Infield D / Outfield D / Catching D picks are a defensive lens on a player already
+    // acquired (and paid for) via Hitting, so they don't add a second NIL charge.
+    // Dedupe by real identity (not name) across roster+picks+both domains: a two-way
+    // player's NIL is one real cost, however many of our lists he shows up in.
+    var allNilEntries = keptRosterEntries(["pitching", "hitting"]).concat(vandyPickEntries(["pitching", "hitting"]));
+    var spentFromRoster = sumUniqueByIdentity(keptRosterEntries(["pitching", "hitting"]), "nil");
+    var spentFromPicks = sumUniqueByIdentity(allNilEntries, "nil") - spentFromRoster;
+    var spent = sumUniqueByIdentity(allNilEntries, "nil");
+    var remaining = VAN_BUDGET - spent;
+
+    document.getElementById("capTotalCount").textContent = fmtMoney(spent) + " / " + fmtMoney(VAN_BUDGET);
+    document.getElementById("capTotalLabel").textContent =
+      "NIL spent — " + fmtMoney(remaining) + " remaining (" + fmtMoney(spentFromRoster) + " on current roster + " + fmtMoney(spentFromPicks) + " drafted so far)";
+    var pct = Math.max(0, Math.min(100, (spent / VAN_BUDGET) * 100));
+    document.getElementById("capTotalFill").style.width = pct + "%";
+    document.getElementById("capTotalFill").style.background = remaining <= 0 ? "var(--upside)" : "var(--vandy)";
+    document.getElementById("capTotalCount").style.color = remaining <= 0 ? "var(--upside)" : "var(--text-primary)";
+
+    // Roster Value + Value per $M: intentionally SUMS both sides without dedup — a real
+    // two-way player genuinely produces value twice (once pitching, once hitting), so unlike
+    // roster size and cap, his RAR should count from both domains.
+    var valueFromRoster = 0;
+    ["pitching", "hitting"].forEach(function (k) {
+      (data[k].roster || []).forEach(function (p) {
+        if (settings.cuts.indexOf(p.name) === -1) valueFromRoster += (p.rar || 0);
+      });
+    });
+    var valueFromPicks = 0;
+    Object.keys(picks).forEach(function (pid) {
+      var pk = picks[pid];
+      if (pk.team !== "Vanderbilt" || (pk.domain !== "pitching" && pk.domain !== "hitting")) return;
+      var dom = DOMAINS[pk.domain];
+      var p = data[pk.domain].pool.find(function (x) { return (dom.idPrefix + x.id) === pid; });
+      if (p) valueFromPicks += (p.rar || 0);
+    });
+    var rosterValue = valueFromRoster + valueFromPicks;
+    document.getElementById("rosterValueCount").textContent = rosterValue.toFixed(1);
+    var capSpentM = spent / 1000000;
+    var valuePerM = capSpentM > 0.001 ? rosterValue / capSpentM : null;
+    document.getElementById("valuePerMCount").textContent = valuePerM === null ? "—" : valuePerM.toFixed(0);
+  }
+
+  function render() {
+    document.querySelectorAll(".tab-btn").forEach(function (b) {
+      b.classList.toggle("active", b.dataset.domain === state.domain);
+    });
+    if (state.domain === "trackman") {
+      document.getElementById("normalView").hidden = true;
+      document.getElementById("trackmanView").hidden = false;
+      renderTrackman();
+      return;
+    }
+    document.getElementById("normalView").hidden = false;
+    document.getElementById("trackmanView").hidden = true;
+
+    var isOverall = state.domain === "overall";
+    renderCuts();
+    renderRosterTotal();
+    renderCapTotal();
+    renderNeeds();
+
+    var allRows = isOverall ? computeOverallRows() : computeRows(state.domain);
+    var rows = filterRows(allRows);
+    var showAll = state.search || state.roleFilter !== "all";
+    var top = showAll ? rows.slice(0, 40) : rows.slice(0, 20);
+
+    var headline = document.getElementById("headline");
+    if (allRows.length > 0) {
+      headline.hidden = false;
+      var best = allRows[0];
+      var bestDom = DOMAINS[best.domainKey || state.domain];
+      document.getElementById("headlineName").textContent = best.name + " (" + best.team + ")";
+      document.getElementById("headlineMeta").textContent =
+        (isOverall ? bestDom.label + " · " : "") + best.role + " · " + best[bestDom.volumeField] + " " + bestDom.volumeLabel +
+        " · RAR " + best.rar.toFixed(1) + " ± " + best.se.toFixed(2) + " · Sharpe " + best.sharpe.toFixed(1) +
+        (best.nil !== undefined ? " · " + fmtMoney(best.nil) + " NIL" : "");
+    } else {
+      headline.hidden = true;
+    }
+
+    var listEl = document.getElementById("list");
+    listEl.innerHTML = "";
+    top.forEach(function (d) {
+      var rankIdx = allRows.indexOf(d) + 1;
+      var rowDomKey = d.domainKey || state.domain;
+      var rowDom = DOMAINS[rowDomKey];
+      var row = document.createElement("div");
+      row.className = "row";
+      var needTag = d.needBoost > 0.5 ? '<span class="needtag">fills a need</span>' : "";
+      var noveltyTag = d.novelty > 4 ? '<span class="needtag" style="background:var(--safe)">fills a gap</span>' : "";
+      var domainBadge = isOverall ? '<span class="roletag" style="background:var(--vandy)">' + rowDom.label + "</span>" : "";
+      var similarLine = d.closestHeld ? '<div class="meta" style="margin-top:1px;">Most similar to <b>' + d.closestHeld + '</b> (already on roster) — matches on ' + d.why + '</div>' : "";
+      var roleText = rowDom.categoryShort[d.role] + (d.secondPos ? "/" + d.secondPos : "");
+      var crossDomainLabel = rowDomKey === "pitching" ? "also hits" : rowDomKey === "hitting" ? "also pitches" : null;
+      var crossDomainTag = (crossDomainLabel && (d.alsoHits || d.alsoPitches)) ? '<span class="needtag" style="background:var(--upside)">' + crossDomainLabel + "</span>" : "";
+      var crossLine = "";
+      if (d.crossDef) {
+        crossLine = " · Def (" + DOMAINS[d.crossDef.domainKey].categoryShort[d.crossDef.role] + "): " +
+          (d.crossDef.rar >= 0 ? "+" : "") + d.crossDef.rar.toFixed(1) + " RAR";
+      } else if (d.crossHit) {
+        crossLine = " · Bat: " + (d.crossHit.rar >= 0 ? "+" : "") + d.crossHit.rar.toFixed(1) + " RAR";
+      }
+      row.innerHTML =
+        '<div class="rank">' + rankIdx + "</div>" +
+        '<div class="who"><div class="nm">' + d.name + domainBadge +
+          '<span class="roletag">' + roleText + "</span>" + crossDomainTag + needTag + noveltyTag + "</div>" +
+        '<div class="meta">' + d.team + " · " + d[rowDom.volumeField] + " " + rowDom.volumeLabel + " · RAR " + d.rar.toFixed(1) + " ± " + d.se.toFixed(2) + " · Sharpe " + d.sharpe.toFixed(1) +
+          (d.nil !== undefined ? " · " + fmtMoney(d.nil) + " NIL" : "") + crossLine + "</div>" + similarLine +
+        (canWrite ? '<div class="actions">' +
+          '<button class="act-btn vandy" data-id="' + d.id + '" data-domain="' + rowDomKey + '" data-act="vandy">Draft → Vanderbilt</button>' +
+          '<button class="act-btn" data-id="' + d.id + '" data-domain="' + rowDomKey + '" data-act="other">Draft → other team</button>' +
+          "</div>" +
+        '<div class="other-input" id="other-' + rowDomKey + "-" + d.id + '">' +
+          '<input type="text" placeholder="Team name" id="otherteam-' + rowDomKey + "-" + d.id + '" />' +
+          '<button data-id="' + d.id + '" data-domain="' + rowDomKey + '" data-act="confirm-other">Confirm</button>' +
+        "</div>" : "") +
+        "</div>" +
+        '<div class="score">' + d.score.toFixed(2) + "</div>";
+      listEl.appendChild(row);
+    });
+    if (top.length === 0) listEl.innerHTML = '<p class="empty">No one matches that filter.</p>';
+
+    var feed = document.getElementById("feed");
+    var pickList = Object.keys(picks).map(function (pid) {
+      return Object.assign({ pid: pid }, picks[pid]);
+    }).sort(function (a, b) { return b.ts - a.ts; }).slice(0, 12);
+    if (pickList.length === 0) {
+      feed.innerHTML = '<div class="empty">No picks yet — the board is wide open.</div>';
+    } else {
+      feed.innerHTML = "";
+      pickList.forEach(function (pk) {
+        var row = document.createElement("div");
+        row.className = "feed-row";
+        var dlabel = DOMAINS[pk.domain] ? DOMAINS[pk.domain].label : pk.domain;
+        row.innerHTML =
+          '<span class="fnm"><span class="feed-domain">' + dlabel + "</span>" + pk.name + "</span>" +
+          '<span class="fteam">' + pk.team + "</span>" +
+          (canWrite ? '<button class="undo" data-id="' + pk.pid + '">Undo</button>' : "");
+        feed.appendChild(row);
+      });
+    }
+
+    document.getElementById("dialNote").textContent =
+      state.dial <= 20 ? "Heavily confidence-weighted — minimize bust risk" :
+      state.dial >= 80 ? "Heavily upside-weighted — swinging for ceiling" :
+      "Balanced — equal weight on value and confidence";
+    document.querySelectorAll(".preset-btn").forEach(function (b) {
+      b.classList.toggle("active", parseInt(b.dataset.v, 10) === state.dial);
+    });
+    document.querySelectorAll(".tab-btn").forEach(function (b) {
+      b.classList.toggle("active", b.dataset.domain === state.domain);
+    });
+    document.getElementById("foot").textContent = isOverall
+      ? "Score = (upside weight × z-scored RAR) + (safe weight × z-scored Sharpe) + need boost, compared ACROSS all five domains using each domain's own standardized (z-score) distribution — not literal RAR runs, since sample sizes and variance differ a lot by domain (a pitcher's season and a shortstop's season aren't on an identical scale). Treat this as \"best value relative to peers in their own domain,\" a useful proxy for best-player-available early in the draft, not a precise unified valuation. Switch to a specific tab for that domain's real RAR-based ranking. \"Most similar to\" comparisons are built for Pitching and Hitting (batted-ball profile vs. velo/pitch-mix, respectively) but not yet for Infield D/Outfield D/Catching D, so you'll only see that line on rows pulled from those two pools here. Picks and roster targets are shared live across everyone viewing this board; the dial is private to your own view."
+      : "Score = (upside weight × shrunk RAR) + (safe weight × RAR÷SE, Sharpe-style) + need boost (scaled to how far Vanderbilt is from its roster targets). " +
+        DOMAINS[state.domain].footNote + " When a row has a matching entry on another domain's board (a hitter's glove, or a fielder's bat), that RAR shows as a \"Def\"/\"Bat\" tag on the row — informational only, never added into this tab's own score or ranking. Picks and roster targets are shared live across everyone viewing this board; the value/confidence dial is private to your own view.";
+  }
+
+  function applyTheme(mode) {
+    document.documentElement.setAttribute("data-theme", mode);
+    var btn = document.getElementById("themeToggle");
+    if (btn) btn.textContent = mode === "dark" ? "Light mode" : "Dark mode";
+    try { localStorage.setItem("draftBoardTheme", mode); } catch (e) {}
+  }
+
+  function initTheme() {
+    var saved = null;
+    try { saved = localStorage.getItem("draftBoardTheme"); } catch (e) {}
+    applyTheme(saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+  }
+
+  function wireEvents() {
+    document.getElementById("tabs").addEventListener("click", function (e) {
+      var btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      state.domain = btn.dataset.domain;
+      state.search = ""; state.roleFilter = "all";
+      document.getElementById("search").value = "";
+      renderRoleFilter();
+      render();
+    });
+    document.getElementById("dial").addEventListener("input", function (e) {
+      state.dial = parseInt(e.target.value, 10);
+      render();
+    });
+    document.querySelectorAll(".preset-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.dial = parseInt(btn.dataset.v, 10);
+        document.getElementById("dial").value = state.dial;
+        render();
+      });
+    });
+    document.getElementById("search").addEventListener("input", function (e) {
+      state.search = e.target.value;
+      render();
+    });
+    document.getElementById("roleFilter").addEventListener("click", function (e) {
+      var btn = e.target.closest(".rf-btn");
+      if (!btn) return;
+      document.querySelectorAll(".rf-btn").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      state.roleFilter = btn.dataset.role;
+      render();
+    });
+    document.getElementById("needsTargets").addEventListener("change", function (e) {
+      var input = e.target.closest("input[data-cat]");
+      if (!input) return;
+      var v = Math.max(1, parseInt(input.value, 10) || 1);
+      settings.targets[state.domain][input.dataset.cat] = v;
+      saveSettings();
+      render();
+    });
+    document.getElementById("cutsInput").addEventListener("change", function (e) {
+      settings.cuts = e.target.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean);
+      saveSettings();
+      render();
+    });
+
+    document.body.addEventListener("click", function (e) {
+      var btn = e.target.closest("button");
+      if (!btn) return;
+      var act = btn.dataset.act;
+      var id = btn.dataset.id;
+      var domainKey = btn.dataset.domain || state.domain;
+      if (act === "vandy") markDrafted(domainKey, id, "Vanderbilt");
+      else if (act === "other") {
+        var box = document.getElementById("other-" + domainKey + "-" + id);
+        if (box) box.classList.toggle("show");
+      } else if (act === "confirm-other") {
+        var input = document.getElementById("otherteam-" + domainKey + "-" + id);
+        var val = input && input.value.trim();
+        if (val) markDrafted(domainKey, id, val);
+      } else if (btn.classList.contains("undo")) {
+        undoPick(id);
+      }
+    });
+  }
+
+  function subscribeDb() {
+    claude.use("db").then(function (d) {
+      db = d;
+      if (!db) {
+        document.getElementById("connText").textContent = "Shared board unavailable — showing local view only.";
+        render();
+        return;
+      }
+      document.getElementById("connDot").classList.remove("off");
+      document.getElementById("connText").textContent = "Connected — live with everyone viewing this board";
+
+      db.collection("picks").onSnapshot(function (snap) {
+        var next = {};
+        snap.docs.forEach(function (doc) { if (doc.exists) next[doc.id] = doc.data(); });
+        picks = next;
+        render();
+      }, function () {});
+
+      db.doc("settings/config").onSnapshot(function (snap) {
+        if (snap.exists) {
+          var d = snap.data();
+          if (d.targets) {
+            DOMAIN_ORDER.forEach(function (k) {
+              settings.targets[k] = Object.assign({}, DOMAINS[k].defaultTargets, d.targets[k] || {});
+            });
+          }
+          if (d.cuts) settings.cuts = d.cuts;
+        }
+        render();
+      }, function () {});
+    }).catch(function () {
+      document.getElementById("connText").textContent = "Shared board unavailable — showing local view only.";
+      render();
+    });
+
+    claude.use("user").then(function (u) {
+      if (u && u.can) {
+        var cw = u.can("data.write");
+        canWrite = cw === null ? true : cw !== false;
+      }
+      render();
+    }).catch(function () {});
+  }
+
+  // ---------------- Trackman explorer tab ----------------
+  var trackmanData = { pitchers: [], hitters: [] };
+  var tmState = { group: "pitchers", x: "relSide", y: "relHeight", sortCol: "value", sortDir: "desc" };
+  var TM_METRICS = {
+    pitchers: {
+      velo: "Velo", relHeight: "Rel height", relSide: "Rel side", extension: "Extension",
+      ivb: "IVB", hb: "HB", spin: "Spin", gbPct: "GB%"
+    },
+    hitters: {
+      avgEV: "Exit Velo", avgLA: "Launch Angle", whiffPct: "Whiff%", hardHitPct: "Hard-Hit%", iso: "ISO"
+    }
+  };
+
+  function renderTrackmanControls() {
+    var xSel = document.getElementById("tmXAxis");
+    var ySel = document.getElementById("tmYAxis");
+    var metrics = TM_METRICS[tmState.group];
+    var keys = Object.keys(metrics);
+    [xSel, ySel].forEach(function (sel) {
+      var current = sel === xSel ? tmState.x : tmState.y;
+      sel.innerHTML = "";
+      keys.forEach(function (k) {
+        var opt = document.createElement("option");
+        opt.value = k; opt.textContent = metrics[k];
+        if (k === current) opt.selected = true;
+        sel.appendChild(opt);
+      });
+    });
+    if (!metrics[tmState.x]) tmState.x = keys[0];
+    if (!metrics[tmState.y]) tmState.y = keys[1] || keys[0];
+    xSel.value = tmState.x; ySel.value = tmState.y;
+  }
+
+  function niceNum(range, round) {
+    if (range === 0) return 1;
+    var exponent = Math.floor(Math.log(range) / Math.LN10);
+    var fraction = range / Math.pow(10, exponent);
+    var niceFraction;
+    if (round) {
+      if (fraction < 1.5) niceFraction = 1;
+      else if (fraction < 3) niceFraction = 2;
+      else if (fraction < 7) niceFraction = 5;
+      else niceFraction = 10;
+    } else {
+      if (fraction <= 1) niceFraction = 1;
+      else if (fraction <= 2) niceFraction = 2;
+      else if (fraction <= 5) niceFraction = 5;
+      else niceFraction = 10;
+    }
+    return niceFraction * Math.pow(10, exponent);
+  }
+
+  function niceTicks(dataMin, dataMax, targetCount) {
+    if (dataMin === dataMax) { dataMin -= 1; dataMax += 1; }
+    var range = niceNum(dataMax - dataMin, false);
+    var step = niceNum(range / (targetCount - 1), true);
+    var niceMin = Math.floor(dataMin / step) * step;
+    var niceMax = Math.ceil(dataMax / step) * step;
+    var ticks = [];
+    for (var v = niceMin; v <= niceMax + step * 0.5; v += step) ticks.push(Math.round(v * 1e6) / 1e6);
+    return { min: niceMin, max: niceMax, ticks: ticks };
+  }
+
+  function renderTrackmanScatter() {
+    var rows = trackmanData[tmState.group];
+    var svg = document.getElementById("tmScatter");
+    var W = svg.clientWidth || 900, H = 480, PAD = 46;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.innerHTML = "";
+
+    var xs = rows.map(function (r) { return r[tmState.x]; });
+    var ys = rows.map(function (r) { return r[tmState.y]; });
+    var xTicks = niceTicks(Math.min.apply(null, xs), Math.max.apply(null, xs), 6);
+    var yTicks = niceTicks(Math.min.apply(null, ys), Math.max.apply(null, ys), 6);
+    var xMin = xTicks.min, xMax = xTicks.max, yMin = yTicks.min, yMax = yTicks.max;
+
+    function sx(v) { return PAD + ((v - xMin) / (xMax - xMin)) * (W - PAD - 14); }
+    function sy(v) { return H - PAD - ((v - yMin) / (yMax - yMin)) * (H - PAD - 14); }
+
+    var ns = "http://www.w3.org/2000/svg";
+    var gridColor = getComputedStyle(document.documentElement).getPropertyValue("--grid").trim() || "#333";
+    var textColor = getComputedStyle(document.documentElement).getPropertyValue("--text-secondary").trim() || "#999";
+
+    xTicks.ticks.forEach(function (xv) {
+      var vline = document.createElementNS(ns, "line");
+      vline.setAttribute("x1", sx(xv)); vline.setAttribute("x2", sx(xv));
+      vline.setAttribute("y1", PAD - 10); vline.setAttribute("y2", H - PAD);
+      vline.setAttribute("stroke", gridColor); vline.setAttribute("stroke-width", "1"); vline.setAttribute("opacity", "0.5");
+      svg.appendChild(vline);
+      var xlabel = document.createElementNS(ns, "text");
+      xlabel.setAttribute("x", sx(xv)); xlabel.setAttribute("y", H - PAD + 18);
+      xlabel.setAttribute("fill", textColor); xlabel.setAttribute("font-size", "11"); xlabel.setAttribute("text-anchor", "middle");
+      xlabel.textContent = (Math.round(xv * 10) / 10).toString();
+      svg.appendChild(xlabel);
+    });
+    yTicks.ticks.forEach(function (yv) {
+      var hline = document.createElementNS(ns, "line");
+      hline.setAttribute("x1", PAD); hline.setAttribute("x2", W - 14);
+      hline.setAttribute("y1", sy(yv)); hline.setAttribute("y2", sy(yv));
+      hline.setAttribute("stroke", gridColor); hline.setAttribute("stroke-width", "1"); hline.setAttribute("opacity", "0.5");
+      svg.appendChild(hline);
+      var ylabel = document.createElementNS(ns, "text");
+      ylabel.setAttribute("x", PAD - 8); ylabel.setAttribute("y", sy(yv) + 4);
+      ylabel.setAttribute("fill", textColor); ylabel.setAttribute("font-size", "11"); ylabel.setAttribute("text-anchor", "end");
+      ylabel.textContent = (Math.round(yv * 10) / 10).toString();
+      svg.appendChild(ylabel);
+    });
+
+    // axis titles
+    var xTitle = document.createElementNS(ns, "text");
+    xTitle.setAttribute("x", W / 2); xTitle.setAttribute("y", H - 4);
+    xTitle.setAttribute("fill", textColor); xTitle.setAttribute("font-size", "12"); xTitle.setAttribute("text-anchor", "middle");
+    xTitle.textContent = TM_METRICS[tmState.group][tmState.x];
+    svg.appendChild(xTitle);
+    var yTitle = document.createElementNS(ns, "text");
+    yTitle.setAttribute("x", 14); yTitle.setAttribute("y", H / 2);
+    yTitle.setAttribute("fill", textColor); yTitle.setAttribute("font-size", "12"); yTitle.setAttribute("text-anchor", "middle");
+    yTitle.setAttribute("transform", "rotate(-90, 14, " + (H / 2) + ")");
+    yTitle.textContent = TM_METRICS[tmState.group][tmState.y];
+    svg.appendChild(yTitle);
+
+    var safeColor = getComputedStyle(document.documentElement).getPropertyValue("--safe").trim();
+    var upsideColor = getComputedStyle(document.documentElement).getPropertyValue("--upside").trim();
+
+    var tooltip = document.getElementById("tmTooltip");
+    var card = svg.closest(".card");
+    var xLabel = TM_METRICS[tmState.group][tmState.x];
+    var yLabel = TM_METRICS[tmState.group][tmState.y];
+
+    rows.forEach(function (r) {
+      var c = document.createElementNS(ns, "circle");
+      c.setAttribute("cx", sx(r[tmState.x])); c.setAttribute("cy", sy(r[tmState.y]));
+      c.setAttribute("r", r.group === "My roster" ? 5.5 : 4);
+      c.setAttribute("fill", r.group === "My roster" ? upsideColor : safeColor);
+      c.setAttribute("opacity", r.group === "My roster" ? "0.95" : "0.6");
+      c.style.cursor = "pointer";
+      c.addEventListener("mouseenter", function () {
+        document.getElementById("tmTooltipName").textContent = r.name;
+        document.getElementById("tmTooltipLine1").textContent = r.group + " · " + r.pos + " · " + r.team;
+        document.getElementById("tmTooltipLine2").textContent = xLabel + " " + r[tmState.x] + " · " + yLabel + " " + r[tmState.y];
+        document.getElementById("tmTooltipLine3").textContent = "Value " + r.value + " · " + fmtMoney(r.nil);
+        tooltip.style.display = "block";
+      });
+      c.addEventListener("mousemove", function (e) {
+        var rect = card.getBoundingClientRect();
+        var left = e.clientX - rect.left + 14;
+        var top = e.clientY - rect.top + 14;
+        var tw = tooltip.offsetWidth || 180, th = tooltip.offsetHeight || 70;
+        if (left + tw > rect.width) left = e.clientX - rect.left - tw - 14;
+        if (top + th > rect.height) top = e.clientY - rect.top - th - 14;
+        tooltip.style.left = left + "px";
+        tooltip.style.top = top + "px";
+      });
+      c.addEventListener("mouseleave", function () {
+        tooltip.style.display = "none";
+      });
+      svg.appendChild(c);
+    });
+  }
+
+  function renderTrackmanTable() {
+    var rows = trackmanData[tmState.group].slice();
+    rows.sort(function (a, b) {
+      var av = a[tmState.sortCol], bv = b[tmState.sortCol];
+      if (typeof av === "string") return tmState.sortDir === "asc" ? av.localeCompare(bv) : bv.localeCompare(av);
+      return tmState.sortDir === "asc" ? av - bv : bv - av;
+    });
+    var metrics = TM_METRICS[tmState.group];
+    var cols = ["name", "group", "pos", "team", "nil", "value"].concat(Object.keys(metrics));
+    var colLabels = { name: "Player", group: "Group", pos: "Pos", team: "Team", nil: "NIL", value: "Value" };
+    Object.assign(colLabels, metrics);
+
+    var table = document.getElementById("tmTable");
+    var thead = "<thead><tr>" + cols.map(function (c) {
+      var arrow = tmState.sortCol === c ? (tmState.sortDir === "asc" ? " ▲" : " ▼") : "";
+      return '<th data-col="' + c + '" style="cursor:pointer;text-align:left;padding:8px 10px;border-bottom:1px solid var(--grid);color:var(--text-secondary);font-size:11px;text-transform:uppercase;letter-spacing:0.03em;white-space:nowrap;">' + colLabels[c] + arrow + "</th>";
+    }).join("") + "</tr></thead>";
+    var tbody = "<tbody>" + rows.slice(0, 60).map(function (r) {
+      return "<tr>" + cols.map(function (c) {
+        var val = c === "nil" ? fmtMoney(r[c]) : r[c];
+        return '<td style="padding:7px 10px;border-bottom:1px solid var(--grid);white-space:nowrap;">' + val + "</td>";
+      }).join("") + "</tr>";
+    }).join("") + "</tbody>";
+    table.innerHTML = thead + tbody;
+  }
+
+  function renderTrackman() {
+    renderTrackmanControls();
+    renderTrackmanScatter();
+    renderTrackmanTable();
+  }
+
+  function wireTrackmanEvents() {
+    document.getElementById("tmPitchersBtn").addEventListener("click", function () {
+      tmState.group = "pitchers"; tmState.sortCol = "value";
+      document.getElementById("tmPitchersBtn").classList.add("active");
+      document.getElementById("tmHittersBtn").classList.remove("active");
+      renderTrackman();
+    });
+    document.getElementById("tmHittersBtn").addEventListener("click", function () {
+      tmState.group = "hitters"; tmState.sortCol = "value";
+      document.getElementById("tmHittersBtn").classList.add("active");
+      document.getElementById("tmPitchersBtn").classList.remove("active");
+      renderTrackman();
+    });
+    document.getElementById("tmXAxis").addEventListener("change", function (e) {
+      tmState.x = e.target.value; renderTrackmanScatter();
+    });
+    document.getElementById("tmYAxis").addEventListener("change", function (e) {
+      tmState.y = e.target.value; renderTrackmanScatter();
+    });
+    document.getElementById("tmTable").addEventListener("click", function (e) {
+      var th = e.target.closest("th");
+      if (!th) return;
+      var col = th.dataset.col;
+      if (tmState.sortCol === col) tmState.sortDir = tmState.sortDir === "asc" ? "desc" : "asc";
+      else { tmState.sortCol = col; tmState.sortDir = "desc"; }
+      renderTrackmanTable();
+    });
+  }
+
+  function boot() {
+    initTheme();
+    var fetches = [];
+    DOMAIN_ORDER.forEach(function (k) {
+      fetches.push(fetch(DOMAINS[k].poolFile).then(function (r) { return r.json(); }));
+      fetches.push(fetch(DOMAINS[k].rosterFile).then(function (r) { return r.json(); }));
+    });
+    fetches.push(fetch("trackman_pitchers.json").then(function (r) { return r.json(); }));
+    fetches.push(fetch("trackman_hitters.json").then(function (r) { return r.json(); }));
+    Promise.all(fetches).then(function (results) {
+      DOMAIN_ORDER.forEach(function (k, i) {
+        data[k] = { pool: results[i * 2], roster: results[i * 2 + 1] };
+      });
+      trackmanData.pitchers = results[DOMAIN_ORDER.length * 2];
+      trackmanData.hitters = results[DOMAIN_ORDER.length * 2 + 1];
+      buildNameIndex();
+      renderTabs();
+      renderRoleFilter();
+      wireEvents();
+      wireTrackmanEvents();
+      if (window.claude && window.claude.use) {
+        subscribeDb();
+      } else {
+        render();
+      }
+    });
+  }
+
+  boot();
+})();
+</script>
