@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
 
-SCRATCH = "/private/tmp/claude-501/-Users-rebekahmeyers-Documents-STC220/571edd95-2cb6-450d-802d-aafb9d9d4018/scratchpad/"
+SCRATCH = "defense_work/"  # was a temporary folder that no longer exists
 FRAMING_SLOPE = 0.020882771428488576  # exact, reverse-engineered runs-per-extra-strike (same as before)
 THROW_SLOPE = 0.08622546744410102     # exact, reverse-engineered runs-per-CS-above-expected (same as before)
 

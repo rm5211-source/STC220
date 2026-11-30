@@ -4,7 +4,7 @@ import numpy as np
 import openpyxl
 import pandas as pd
 
-SCRATCH = "/private/tmp/claude-501/-Users-rebekahmeyers-Documents-STC220/571edd95-2cb6-450d-802d-aafb9d9d4018/scratchpad/"
+SCRATCH = "defense_work/"  # was a temporary folder that no longer exists
 IF_SLOPE = 0.0617407338467  # same exact runs-per-out conversion as the original infield model
 K_FLOOR = 50.0
 CHANCE_FLOOR = 50

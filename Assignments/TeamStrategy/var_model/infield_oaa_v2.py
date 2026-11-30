@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 DB_PATH = "../../../Synergy.sqlite"
-SCRATCH = "/private/tmp/claude-501/-Users-rebekahmeyers-Documents-STC220/571edd95-2cb6-450d-802d-aafb9d9d4018/scratchpad/"
+SCRATCH = "defense_work/"  # was a temporary folder that no longer exists
 
 INF_POS = ("1B", "2B", "3B", "SS")
 OUT_RESULTS = {"Groundout", "FieldersChoiceOut", "GroundedIntoDoublePlay"}

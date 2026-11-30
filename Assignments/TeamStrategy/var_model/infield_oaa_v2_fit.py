@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
 
-SCRATCH = "/private/tmp/claude-501/-Users-rebekahmeyers-Documents-STC220/571edd95-2cb6-450d-802d-aafb9d9d4018/scratchpad/"
+SCRATCH = "defense_work/"  # was a temporary folder that no longer exists
 df = pd.read_pickle(SCRATCH + "if_raw.pkl")
 df = df[df["ground_ball_time_ms"].notna()].copy()
 print(f"{len(df):,} rows with timing data")

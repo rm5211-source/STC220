@@ -4,7 +4,7 @@ import numpy as np
 import openpyxl
 import pandas as pd
 
-SCRATCH = "/private/tmp/claude-501/-Users-rebekahmeyers-Documents-STC220/571edd95-2cb6-450d-802d-aafb9d9d4018/scratchpad/"
+SCRATCH = "defense_work/"  # was a temporary folder that no longer exists
 PITCH_FLOOR = 500
 K_FRAME = 500.0
 K_THROW = 50.0

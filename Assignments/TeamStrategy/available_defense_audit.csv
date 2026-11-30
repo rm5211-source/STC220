@@ -1,0 +1,790 @@
+name,team,listed,infield,outfield,catching
+Abe Chancellor,Auburn University,,False,False,False
+Drew Whalen,Auburn University,,False,False,False
+Eddie Madrigal,Auburn University,infield,True,True,True
+Ethan Harden,Auburn University,,False,False,False
+Garrett Brewer,Auburn University,,False,False,False
+Griffin Graves,Auburn University,,False,False,False
+Lucas Steele,Auburn University,catching,False,True,True
+Marcel Kulik,Auburn University,,False,False,False
+Taylor Belza,Auburn University,catching,False,False,True
+Todd Clay,Auburn University,infield,True,False,False
+Brayden Simpson,Louisiana State University,infield+outfield,True,True,False
+Chris Stanfield,Louisiana State University,outfield,False,True,False
+Cooper Williams,Louisiana State University,,False,True,False
+DJ Primeaux,Louisiana State University,,False,False,False
+Daniel Harden,Louisiana State University,outfield,False,True,False
+Dax Dathe,Louisiana State University,,False,False,False
+Edward Yamin IV,Louisiana State University,infield+outfield,True,True,True
+Ethan Plog,Louisiana State University,,False,False,False
+Grant Fontenot,Louisiana State University,,False,False,False
+Jack Ruckert,Louisiana State University,infield,True,False,False
+Jaden Noot,Louisiana State University,,False,False,False
+John Pearson,Louisiana State University,infield,True,False,False
+Marcos Paz,Louisiana State University,,False,False,False
+Mavrick Rizy,Louisiana State University,,False,False,False
+Reagan Ricken,Louisiana State University,,False,False,False
+Santiago Garcia,Louisiana State University,,False,False,False
+Trent Caraway,Louisiana State University,infield,True,True,False
+William Patrick,Louisiana State University,outfield,False,True,False
+Andrew Raymond,Mississippi State University,catching,False,False,True
+Ben Davis,Mississippi State University,,False,False,False
+Blake Bevis,Mississippi State University,infield+outfield,True,True,False
+Brendan Sweeney,Mississippi State University,,False,False,False
+Bryce Chance,Mississippi State University,outfield,False,True,False
+Chone James,Mississippi State University,catching,True,True,True
+Chris Billingsley Jr.,Mississippi State University,,False,False,False
+Gatlin Sanders,Mississippi State University,infield,True,False,False
+Jack Bauer,Mississippi State University,,False,False,False
+Jack Gleason,Mississippi State University,,False,False,False
+Jackson Logar,Mississippi State University,,False,False,False
+James Nunnallee,Mississippi State University,outfield,False,True,False
+Maddox Webb,Mississippi State University,,False,False,False
+Nick Frontino,Mississippi State University,,False,False,False
+Parker Rhodes,Mississippi State University,,False,False,False
+Patrick Spencer Jr.,Mississippi State University,,False,False,False
+Peter Mershon,Mississippi State University,,False,True,False
+Peyton Fowler,Mississippi State University,,False,False,False
+Bear Harrison,Texas A&M University,catching,False,False,True
+Ben Royo,Texas A&M University,infield,True,False,False
+Caden Sorrell,Texas A&M University,outfield,False,True,False
+Cole Hubert,Texas A&M University,,False,False,False
+Cooper Powell,Texas A&M University,,False,False,False
+Elijah Batista,Texas A&M University,,False,False,False
+Ethan Darden,Texas A&M University,,False,False,False
+Grant Cunningham,Texas A&M University,,False,False,False
+Hunter Bond,Texas A&M University,,False,False,False
+Hunter Vincent,Texas A&M University,,False,False,False
+Jorian Wilson,Texas A&M University,outfield,False,True,False
+Josh Stewart,Texas A&M University,,False,False,False
+Sawyer Farr,Texas A&M University,infield,True,True,False
+Shane Sdao,Texas A&M University,,False,False,False
+Terrence Kiel II,Texas A&M University,outfield,False,True,False
+Travis Chestnut,Texas A&M University,infield+outfield,True,True,False
+Wesley Jordan,Texas A&M University,,False,True,False
+Zane Becker,Texas A&M University,catching,False,False,True
+Andrew Purdy,University of Alabama,infield,True,False,False
+Austin Morris,University of Alabama,,False,False,False
+Bobby Alcock,University of Alabama,,False,False,False
+Chase Kroberger,University of Alabama,outfield,False,True,False
+Eric Hines,University of Alabama,outfield,False,True,False
+Hagan Banks,University of Alabama,,False,False,False
+JT Blackwood,University of Alabama,,False,False,False
+Justin Osterhouse,University of Alabama,outfield,True,True,False
+Luke Smyers,University of Alabama,,False,False,False
+Owen Sarna,University of Alabama,,False,False,False
+Alexander Peck,University of Arkansas,infield,True,False,False
+Carson Brumbaugh,University of Arkansas,infield,True,False,False
+Christian Turner,University of Arkansas,outfield,False,True,False
+Cole Gibler,University of Arkansas,,False,False,False
+Jackson Kircher,University of Arkansas,,False,False,False
+James DeCremer,University of Arkansas,,False,False,False
+Kuhio Aloy,University of Arkansas,outfield,True,True,False
+Luke Cornelison,University of Arkansas,,True,False,False
+Mark Brissey,University of Arkansas,,False,False,False
+TJ Pompey,University of Arkansas,infield,True,False,False
+Billy Barlow,University of Florida,,False,False,False
+Cash Strayer,University of Florida,outfield,False,True,False
+Cole Stanford,University of Florida,catching,False,False,True
+Colton Schwarz,University of Florida,infield,True,False,False
+Cooper Walls,University of Florida,,False,False,False
+Eli Blair,University of Florida,,False,False,False
+Hayden Yost,University of Florida,outfield,False,True,False
+Jackson Hoyt,University of Florida,,False,False,False
+Jacob Kendall,University of Florida,outfield,False,True,False
+Jaden Bastian,University of Florida,,False,False,False
+Joshua Whritenour,University of Florida,,False,False,False
+Karson Bowen,University of Florida,catching,True,False,True
+Kyle Jones,University of Florida,outfield,False,True,False
+Landon Stripling,University of Florida,infield,True,True,False
+Luke McNeillie,University of Florida,,False,False,False
+Ricky Reeth,University of Florida,,False,False,False
+Rivers Kurland,University of Florida,,False,False,False
+Sam Miller,University of Florida,infield,True,True,False
+Brad Pruett,University of Georgia,,False,False,False
+Bryce Calloway,University of Georgia,infield,True,True,False
+Cole Johnson,University of Georgia,outfield,False,True,False
+Cole Koniarsky,University of Georgia,outfield,False,True,False
+Grant Edwards,University of Georgia,,False,False,False
+Jack Arcamone,University of Georgia,outfield,False,True,True
+Joe Nottingham,University of Georgia,,False,False,False
+Thomas Ellisen,University of Georgia,,False,False,False
+Ty Peeples,University of Georgia,outfield,True,True,False
+Zach Brown,University of Georgia,,False,False,False
+Ira Austin,University of Kentucky,,False,False,False
+Jack Bennett,University of Kentucky,,False,False,False
+Nile Adcock,University of Kentucky,,False,False,False
+Scott Campbell,University of Kentucky,outfield,False,True,False
+Tagger Tyson,University of Kentucky,catching,False,False,True
+Tommy Skelding,University of Kentucky,,False,False,False
+Tristan Hunter,University of Kentucky,,False,False,False
+Tyler Cerny,University of Kentucky,infield,True,True,False
+Will Marcy,University of Kentucky,infield+outfield,True,True,False
+William Coleman,University of Kentucky,,False,False,False
+Brayden Randle,University of Mississippi,infield,True,True,False
+Cannon Goldin,University of Mississippi,outfield,False,True,False
+Daniel Pacella,University of Mississippi,outfield,False,True,False
+Hudson Calhoun,University of Mississippi,,False,False,False
+Leo Odom,University of Mississippi,,False,False,False
+Luke Romine,University of Mississippi,infield,True,False,False
+Noah Allen,University of Mississippi,,False,False,False
+Owen Hancock,University of Mississippi,,False,False,False
+Topher Jones,University of Mississippi,outfield,True,True,False
+Wil Libbert,University of Mississippi,,False,False,False
+Chris Patterson,University of Missouri,infield,True,False,False
+Dane Bjorn,University of Missouri,,False,False,False
+Donovan Jordan,University of Missouri,outfield,False,True,False
+Eli Skidmore,University of Missouri,,False,False,False
+Eric Maisonet,University of Missouri,infield,True,False,False
+Jackson Sobel,University of Missouri,,False,False,False
+Javyn Pimental,University of Missouri,,False,False,False
+Juliomar Campos,University of Missouri,catching,False,False,True
+Luke Sullivan,University of Missouri,,False,True,False
+Pierre Seals,University of Missouri,outfield,False,True,False
+Connor Larkin,University of Oklahoma,infield,True,False,False
+Dayton Tockey,University of Oklahoma,infield,True,False,False
+Isaac Williams,University of Oklahoma,,False,False,False
+Kadyn Leon,University of Oklahoma,,False,False,False
+Kyle Branch,University of Oklahoma,infield,True,False,False
+Mason Bixby,University of Oklahoma,,False,False,False
+Nate Smithburg,University of Oklahoma,,False,False,False
+Nolan Stevens,University of Oklahoma,outfield,True,True,False
+Reid Hensley,University of Oklahoma,,False,False,True
+Trent Collier,University of Oklahoma,,False,False,False
+Aaron Jamison,University of South Carolina,outfield,False,True,False
+Elijah Foster,University of South Carolina,,False,False,False
+Erik Parker,University of South Carolina,infield,True,True,False
+Ethan Lizama,University of South Carolina,outfield,False,True,False
+Jack Reynolds,University of South Carolina,infield,True,False,False
+Josh Gregoire,University of South Carolina,,False,False,False
+KJ Scobey,University of South Carolina,infield,True,False,False
+Luke Yuhasz,University of South Carolina,outfield,True,True,False
+Patrick Dudley,University of South Carolina,,False,False,False
+Will Craddock,University of South Carolina,infield,True,False,False
+Ariel Antigua,University of Tennessee,infield,True,False,False
+Blaine Brown,University of Tennessee,outfield,False,True,False
+Bo Rhudy,University of Tennessee,,False,False,False
+Brady Frederick,University of Tennessee,,False,False,False
+Brandon Arvidson,University of Tennessee,,False,False,False
+Brayden Krenzel,University of Tennessee,,False,False,False
+Cam Appenzeller,University of Tennessee,,False,False,False
+Chandler Day,University of Tennessee,,False,False,False
+Ethan Baiotto,University of Tennessee,,False,False,False
+Jax Bishop,University of Tennessee,,False,False,False
+Manny Marin,University of Tennessee,infield,True,False,False
+Mark Hindy,University of Tennessee,,False,False,False
+Nate Eisfelder,University of Tennessee,outfield,False,True,False
+Nic Abraham,University of Tennessee,,False,False,False
+Sawyer Deering,University of Tennessee,,False,False,False
+Taylor Tracey,University of Tennessee,,False,False,False
+Tyler Myatt,University of Tennessee,infield+outfield,True,True,False
+Will Haas,University of Tennessee,,False,False,False
+Brett Crossland,University of Texas,,False,False,False
+Cal Higgins,University of Texas,,False,False,False
+Dariyan Pendergrass,University of Texas,outfield,False,True,False
+Ethan Walker,University of Texas,,False,True,False
+Hudson Hamilton,University of Texas,,False,False,False
+Jonah Williams,University of Texas,outfield,False,True,False
+Maddox Monsour,University of Texas,outfield,False,True,False
+Michael Winter,University of Texas,,False,False,False
+Presley Courville,University of Texas,catching,False,False,True
+Thomas Burns,University of Texas,,False,False,False
+Aiden Stillman,Vanderbilt University,,False,False,False
+Alex Kranzler,Vanderbilt University,,False,False,False
+Austin Nye,Vanderbilt University,,False,False,False
+Cade Sears,Vanderbilt University,outfield,False,True,False
+Carson Quillen,Vanderbilt University,,False,False,False
+Carter Johnstone,Vanderbilt University,infield,True,False,False
+Deegan Cordova,Vanderbilt University,,False,False,False
+Korbin Reynolds,Vanderbilt University,catching,False,False,True
+Logan Johnstone,Vanderbilt University,outfield,False,True,False
+Luke Guth,Vanderbilt University,,False,False,False
+Mack Whitcomb,Vanderbilt University,catching,False,False,True
+Matthew Shorey,Vanderbilt University,,False,False,False
+Max Jensen,Vanderbilt University,infield,True,False,False
+Nate Taylor,Vanderbilt University,,False,False,False
+Tommy Goodin,Vanderbilt University,infield,True,False,False
+Tristan Bristow,Vanderbilt University,,False,False,False
+Tyler Baird,Vanderbilt University,,False,False,False
+Will Hampton,Vanderbilt University,outfield,False,True,False
+Ike Irish,Auburn University,catching+outfield,True,True,True
+Robbie Burnett,University of Georgia,infield+outfield,True,True,False
+Andrew Fischer,University of Tennessee,infield,True,False,False
+Wehiwa Aloy,University of Arkansas,infield,True,False,False
+Liam Doyle,University of Tennessee,,False,False,False
+Anthony Eyanson,Louisiana State University,,False,False,False
+Jared Jones,Louisiana State University,infield,True,False,True
+Ryland Zaborowski,University of Georgia,infield,True,False,False
+Bobby Boser,University of Florida,infield,True,False,False
+Zach Root,University of Arkansas,,False,False,False
+Kade Anderson,Louisiana State University,,False,False,False
+Mitchell Sanford,University of Mississippi,outfield,False,True,False
+Kyson Witherspoon,University of Oklahoma,,False,False,False
+Gavin Kilen,University of Tennessee,infield,True,False,False
+Wyatt Henseler,Texas A&M University,infield,True,False,False
+Jackson Lovich,University of Missouri,infield,True,True,False
+Cooper McMurray,Auburn University,infield,True,False,False
+Rylan Galvan,University of Texas,catching,False,False,True
+Cole Hage,University of Kentucky,outfield,False,True,False
+Charles Davalan,University of Arkansas,outfield,True,True,False
+Logan Maxwell,University of Arkansas,outfield,False,True,False
+Jake Clemente,University of Florida,,False,False,False
+Justin Lamkin,Texas A&M University,,False,False,False
+Brody Donay,University of Florida,catching+infield,True,False,True
+Samuel Dutton,Auburn University,,False,False,False
+Carson Myers,Auburn University,,False,False,False
+Luke Hill,University of Mississippi,infield,True,False,False
+Slate Alford,University of Georgia,infield,True,False,False
+Jace Laviolette,Texas A&M University,outfield,False,True,False
+Sawyer Hawks,Vanderbilt University,,False,False,False
+Colby Shelton,University of Florida,infield,True,False,False
+Dean Curley,University of Tennessee,infield,True,False,False
+Gage Wood,University of Arkansas,,False,False,False
+Isaac Humphrey,University of Mississippi,outfield,False,True,False
+Patrick Herrera,University of Kentucky,infield,True,True,False
+Richie Bonomolo Jr.,University of Alabama,outfield,False,True,False
+Luke Heyman,University of Florida,catching,True,False,True
+Kimble Schuessler,University of Texas,infield,True,False,True
+Justin Thomas Jr.,University of Arkansas,outfield,False,True,False
+Riley Nelson,Vanderbilt University,infield,True,False,False
+Kade Snell,University of Alabama,outfield,True,True,False
+Easton Carmichael,University of Oklahoma,catching,True,False,True
+Brent Iredale,University of Arkansas,infield,True,False,False
+Ethan Frey,Louisiana State University,,False,True,False
+Max Belyeu,University of Texas,outfield,False,True,False
+Brian Curley,University of Georgia,,False,False,False
+Jared Spencer,University of Texas,,False,False,False
+Ethan Petry,University of South Carolina,infield+outfield,True,True,False
+Marcus Phillips,University of Tennessee,,False,False,False
+Hunter Ensley,University of Tennessee,outfield,False,True,False
+Daniel Dickinson,Louisiana State University,infield,True,False,False
+Aiden Jimenez,University of Arkansas,,False,False,False
+Kaeden Kent,Texas A&M University,infield,True,False,False
+Christian Adams,University of Georgia,infield,True,True,False
+Pico Kohn,Mississippi State University,,False,False,False
+Braylon Myers,University of Alabama,,False,False,False
+James McCoy,University of Kentucky,infield,True,True,False
+Nic McCay,University of Kentucky,,False,False,False
+Nolan McCarthy,University of Georgia,outfield,False,True,False
+JD Thompson,Vanderbilt University,,False,False,False
+Riley Quick,University of Alabama,,False,False,False
+Chase Shores,Louisiana State University,,False,False,False
+Nathan Hall,University of South Carolina,outfield,False,True,False
+Myles Patton,Texas A&M University,,False,False,False
+Henry Kaczmar,University of South Carolina,infield,True,False,False
+Mason Morris,University of Mississippi,,False,False,False
+Will McEntire,University of Arkansas,,False,False,False
+Will McCausland,University of Mississippi,,False,False,False
+Brady Picarelli,University of Missouri,outfield,False,True,False
+Nate Williams,Mississippi State University,,False,False,False
+Will Hodo,University of Alabama,infield,True,False,False
+Ryan Prager,Texas A&M University,,False,False,False
+Carson Boles,University of Arkansas,outfield,False,True,False
+Scott Rouse,University of Kentucky,,False,False,False
+Evan Siary,Mississippi State University,,False,False,False
+Dylan Loy,University of Tennessee,,False,False,False
+Eric Snow,Auburn University,infield,True,False,False
+Matthew Becker,University of South Carolina,,False,False,True
+Dylan Crooks,University of Oklahoma,,False,False,False
+Hunter Hines,Mississippi State University,infield,True,False,False
+Austin Breedlove,University of Tennessee,,False,False,False
+JT Quinn,University of Georgia,,False,False,False
+Dalton Mashore,University of South Carolina,outfield,False,True,False
+Chase Hungate,Mississippi State University,,False,False,False
+Aaron Downs,Mississippi State University,outfield,True,True,False
+Pierce Coppola,University of Florida,,False,False,False
+Cannon Peebles,University of Tennessee,catching,False,True,True
+Conner Ware,Louisiana State University,,False,False,False
+Connor Spencer,University of Mississippi,,False,False,False
+Cade Crossland,University of Oklahoma,,False,False,False
+Carson Ozmer,University of Alabama,,True,False,False
+Brad Rudis,Texas A&M University,,False,False,False
+Luke Dotson,Mississippi State University,,False,False,False
+Jackson Nove,University of Kentucky,,False,False,False
+Parker Carlson,Auburn University,,False,False,False
+Blake Jackson,University of South Carolina,outfield,False,True,False
+Michael Sharman,University of Tennessee,,False,False,False
+Dylan Carter,University of Arkansas,,False,False,False
+Thomas Crabtree,University of Tennessee,,False,False,False
+Dylan Koontz,University of Kentucky,infield,True,False,False
+Xavier Lovett,University of Missouri,,False,False,False
+AJ Russell,University of Tennessee,,False,False,False
+Daniel Wissler,University of Missouri,,False,False,False
+Tanner Franklin,University of Tennessee,,False,False,False
+Cam Tilly,Auburn University,,False,False,False
+Tommy O'Rourke,Vanderbilt University,,False,False,False
+Zachary Harris,University of Georgia,,False,False,False
+Ryder Garino,University of South Carolina,,False,False,False
+Devin Obee,University of Georgia,outfield,False,True,False
+Ben Bybee,University of Arkansas,,False,False,False
+Leighton Finley,University of Georgia,,False,False,False
+Austin Hunley,University of Tennessee,,False,False,False
+Andre Duplantier II,University of Texas,,False,False,False
+Luis Hernandez,Louisiana State University,catching,True,False,True
+Kennedy Jones,University of South Carolina,outfield,False,True,False
+Coulson Buchanan,University of Alabama,,False,False,False
+Jacob Humphrey,Vanderbilt University,outfield,True,True,False
+Cole Chamberlain,University of Texas,catching,False,False,True
+Ryan Combs,University of Tennessee,,False,False,False
+DJ Radtke,University of Georgia,,False,False,False
+Joe Powell,Mississippi State University,catching,False,False,True
+Rocco Peppi,University of Arkansas,infield,True,True,False
+Bryce Clavon,University of Georgia,infield+outfield,True,True,False
+Griffin Cameron,University of Kentucky,outfield,False,True,False
+Tyler McLoughlin,University of Georgia,,False,False,False
+Will Tippett,University of South Carolina,infield,True,False,False
+Nate Snead,University of Tennessee,,False,False,False
+Frank Menendez,University of Florida,,False,False,False
+Josh Pearson,Louisiana State University,outfield,True,True,False
+Dylan Cupp,Mississippi State University,infield,True,False,False
+Cade Fisher,Auburn University,,False,False,False
+Davis Chastain,University of Georgia,,False,False,False
+Landon Beidelschies,University of Arkansas,,False,False,False
+Dylan Watts,Auburn University,,False,False,False
+Blake Simpson,University of Missouri,infield,True,True,False
+Eric Hammond,University of Georgia,,False,False,False
+Mic Paul,Louisiana State University,outfield,False,True,False
+Ben Schorr,Auburn University,,False,False,True
+Campbell Smithwick,University of Mississippi,catching,False,True,True
+Christian Foutch,University of Arkansas,,False,False,False
+Levi Huesman,Vanderbilt University,,False,False,False
+James Hitt,University of Oklahoma,,False,False,False
+Ryan Costello,Louisiana State University,infield+outfield,True,True,False
+David Mendez,Vanderbilt University,outfield,True,True,False
+Riley Maddox,University of Mississippi,,False,False,False
+Jeric Curtis,University of Missouri,outfield,False,True,False
+Brock Lucas,University of Missouri,,False,False,False
+Packy Bradley-Cooney,University of Alabama,,False,False,False
+Evan Stone,University of South Carolina,outfield,False,True,False
+Trey King,University of Georgia,infield+outfield,True,True,False
+Jarvis Evans,University of South Carolina,,False,False,False
+Evan Byers,University of Kentucky,,False,False,False
+Trey Callaway,University of Missouri,catching,False,False,True
+Josh Kirchhoff,University of Missouri,,False,False,False
+Malachi Witherspoon,University of Oklahoma,,False,False,False
+Brian Zeldin,University of Georgia,,False,False,False
+Nolan Nawrocki,University of South Carolina,infield,True,False,False
+Matthew Scott II,University of Texas,outfield,False,True,False
+Kaden Jacobi,University of Missouri,,False,False,False
+Kyuss Gargett,University of Kentucky,infield,True,True,False
+Blayne Lyne,Texas A&M University,,False,False,False
+Addison Klepsch,Auburn University,infield+outfield,True,True,False
+Cade O'Leary,Mississippi State University,,False,False,False
+Niko Janssens,University of Florida,,False,False,False
+Ty Baker,Texas A&M University,,False,False,False
+Luke Jackson,Texas A&M University,,False,False,False
+Jaquae Stewart,University of Texas,,True,True,False
+Brayden May,University of Tennessee,,False,False,False
+Colby Backus,University of Tennessee,outfield,False,True,False
+Charlie Goldstein,University of Georgia,,False,True,False
+Mac Rose,Vanderbilt University,catching,False,False,True
+Dalton Beck,Louisiana State University,,False,True,False
+Will Gasparino,University of Texas,outfield,False,True,False
+Michael Anderson,University of Arkansas,infield,True,False,False
+Zak Spurrier,University of Kentucky,,False,False,False
+Ty Evans,University of Florida,outfield,False,True,False
+Jacob Mayers,Louisiana State University,,False,False,False
+Will Mercer,University of Texas,,False,False,False
+Michael Braswell,Louisiana State University,infield,True,True,False
+Jalin Flores,University of Texas,infield,True,False,False
+Jacob Gholston,University of Oklahoma,,False,False,False
+Mason Hamlin,University of Oklahoma,infield,True,True,False
+Aydin Palmer,University of South Carolina,,False,False,False
+Tanner Wiggins,University of Tennessee,,False,False,False
+Aden Malpass,University of Missouri,infield+outfield,True,True,False
+Brandon Cain,University of Oklahoma,outfield,False,True,False
+Tommy Farmer IV,University of Texas,outfield,False,True,False
+Dylan Tate,University of Oklahoma,,False,False,False
+Felix Ong,University of Florida,,False,False,False
+Carson Montsdeoca,University of Florida,,False,False,False
+Logan Grubb,University of Kentucky,,False,False,False
+Nathan Tobin,Texas A&M University,,False,False,False
+Mikey Ryan,Louisiana State University,,False,False,False
+Hayden Crites,Texas A&M University,,False,False,False
+Andrew Dutton,Auburn University,,False,False,False
+Andre Modugno,University of Alabama,,False,False,False
+Ryne Rodriguez,University of Mississippi,,False,False,False
+Michael O'Brien,Mississippi State University,outfield,False,True,False
+Dylan Eskew,University of South Carolina,,False,False,False
+Beau Sampson,University of Oklahoma,,False,False,False
+Cody Bowker,Vanderbilt University,,False,False,False
+Cole Hentschel,University of Kentucky,,False,False,False
+Jedier Hernandez,University of Missouri,catching,False,False,True
+Christian Hoffman,University of Oklahoma,outfield,False,True,False
+Devin Burkes,University of Kentucky,catching,False,False,True
+Shaun Montoya,University of Kentucky,outfield,False,True,False
+Brennen Norton,University of Alabama,infield,True,False,False
+Cayden Nicoletto,University of Missouri,infield+outfield,True,True,False
+Jacob Pruitt,Mississippi State University,,False,False,False
+Cole Edwards,Auburn University,outfield,False,True,False
+Nate Chester,Mississippi State University,infield,True,False,False
+Gunnar Dennis,University of Mississippi,,False,False,False
+Seth McCartney,University of Missouri,,False,False,False
+Connor Chisolm,University of Mississippi,outfield,True,True,False
+Sawyer Reeves,Mississippi State University,infield,True,False,False
+Cayden Gaskin,University of South Carolina,infield+outfield,True,True,False
+Easton Winfield,University of Texas,outfield,False,True,False
+Lukas Buckner,Mississippi State University,infield,True,False,False
+Sean Griggs,University of Alabama,outfield,True,True,False
+Jackson Brasseux,Texas A&M University,,False,False,False
+Dylan Thompson,Louisiana State University,,False,False,False
+Victor Christal,University of Missouri,,False,False,False
+Gabe Fraser,University of Arkansas,infield,True,True,False
+Caleb Jones,University of South Carolina,,False,False,False
+Bryson Thacker,University of Tennessee,,False,False,False
+Hayden Schott,Texas A&M University,,False,True,False
+Jordan Carrion,University of South Carolina,infield,True,False,False
+Bradley Ferrell,University of Kentucky,,False,False,False
+Alton Davis II,University of Georgia,,False,False,False
+Kaiden Wilson,Texas A&M University,,False,False,False
+Hayden Smith,University of Kentucky,,False,False,False
+Cale Stricklin,Auburn University,catching,False,True,True
+Gavin Black,Mississippi State University,,False,False,False
+RJ Hamilton,Vanderbilt University,outfield,True,True,False
+Scott Mudler,University of Oklahoma,catching,False,False,True
+Luke Payne,University of Tennessee,,False,False,False
+Brock Daniels,University of Missouri,infield+outfield,True,True,False
+Jacob Comberg,University of Florida,,False,False,False
+Jayden Davis,Vanderbilt University,infield,True,True,True
+Ethan Pulliam,Mississippi State University,outfield,True,True,False
+Kolten Smith,University of Georgia,,False,False,False
+John Armstrong,Auburn University,,False,False,False
+Alex Canney,University of Mississippi,,False,False,False
+Kade Woods,Louisiana State University,,False,False,False
+Isaac Morton,Texas A&M University,,False,False,False
+David Hogg II,Louisiana State University,infield,True,False,False
+Dalton Bargo,University of Tennessee,infield+outfield,True,True,True
+Hayden Murphy,Auburn University,,False,False,False
+Brayden Horton,University of Oklahoma,infield+outfield,True,True,True
+Aiden Moffett,University of Texas,,False,False,False
+Kendall Diggs,University of Arkansas,outfield,True,True,False
+Ross Highfill,Mississippi State University,catching+outfield,False,True,True
+Ryan Bakes,University of South Carolina,catching+outfield,True,True,True
+Kevin Mannell,Mississippi State University,,False,False,False
+Cole Ketchum,University of Mississippi,,False,False,False
+Tony Neubeck,University of Missouri,,False,False,False
+Blaise Priester,Louisiana State University,catching,False,False,True
+Mason Nichols,University of Mississippi,,False,False,False
+Ryan Ginther,Vanderbilt University,,False,False,False
+Karson Ligon,Mississippi State University,,False,False,False
+Aidan Moza,University of Alabama,,False,False,False
+Matthew Hoskins,University of Georgia,,False,False,False
+Patrick Galle,University of Mississippi,,False,False,False
+Brayden Sharp,University of Tennessee,,False,False,False
+RJ Austin,Vanderbilt University,outfield,True,True,False
+Grayson Saunier,University of Texas,,False,False,False
+Roman Kimball,University of South Carolina,,False,False,False
+Peyton Smith,Texas A&M University,,False,False,False
+Aeden Finateri,University of Alabama,,False,False,False
+Ryan Moerman,University of Mississippi,outfield,False,True,False
+Landon Victorian,University of Oklahoma,,False,False,False
+James Vaughn,University of Missouri,,False,False,False
+Beau Bryans,University of Alabama,,False,False,False
+Stone Simmons,Mississippi State University,,False,False,False
+Raphael Pelletier,University of Kentucky,catching,False,False,True
+Jackson Miller,University of Mississippi,,False,True,False
+Luke Cheng,University of Mississippi,infield,True,False,False
+Collin Caldwell,University of Georgia,,False,False,False
+Simon Gregersen,University of Kentucky,,False,False,False
+Matt Bergevin,Texas A&M University,infield,True,False,False
+Jaylen Merchant,University of Missouri,,False,False,False
+Jacob Galloway,Texas A&M University,catching,False,False,True
+Ariston Veasey,University of Alabama,,False,False,False
+Max Kaufer,University of South Carolina,catching,False,True,True
+Dawson Willis,University of Oklahoma,infield,True,False,False
+Wyatt Land,University of Georgia,,False,False,False
+Landis Davila,Mississippi State University,outfield,False,True,False
+Cade Brown,University of Georgia,outfield,True,True,False
+Robert Hogan,University of Kentucky,,False,False,False
+Steven Spalitta,Mississippi State University,catching+outfield,False,True,True
+Brayden Jones,University of Mississippi,,False,False,False
+Chandler Dorsey,Louisiana State University,,False,False,False
+Oliver Service,University of Texas,catching,False,True,True
+JD Rogers,Vanderbilt University,outfield,False,True,False
+Charlie Jones,University of Georgia,infield,True,True,False
+Aiden O'Connell,Vanderbilt University,,False,False,False
+Connor Ball,University of Alabama,,False,False,False
+Garrett Staton,University of Alabama,infield,True,False,False
+Sam Horn,University of Missouri,,False,False,False
+Mikhai Grant,Mississippi State University,,False,False,False
+Robert Fortenberry,Mississippi State University,,False,False,False
+Sam Tookoian,University of Mississippi,,False,False,False
+Deric Fabian,Auburn University,infield,True,False,False
+Jonathan Vastine,Vanderbilt University,infield,True,False,False
+Gavin Kash,Texas A&M University,infield+outfield,True,True,False
+Henry Hunter,University of Georgia,catching,False,True,True
+Jac Caglianone,University of Florida,infield,True,False,False
+Charlie Condon,University of Georgia,infield+outfield,True,True,False
+Christian Moore,University of Tennessee,infield,True,False,False
+Hagen Smith,University of Arkansas,,False,False,False
+Braden Montgomery,Texas A&M University,outfield,False,True,False
+Evan Aschenbeck,Texas A&M University,,False,False,False
+Corey Collins,University of Georgia,infield+outfield,True,True,True
+Blake Burke,University of Tennessee,infield,True,False,False
+Luke Holman,Louisiana State University,,False,False,False
+Khal Stephen,Mississippi State University,,False,False,False
+Kavares Tears,University of Tennessee,outfield,False,True,False
+Dylan Dreiling,University of Tennessee,outfield,False,True,False
+Zander Sechrist,University of Tennessee,,False,False,False
+Griffin Herring,Louisiana State University,,False,False,False
+Gage Jump,Louisiana State University,,False,False,False
+Cole Messina,University of South Carolina,catching,True,False,True
+David Mershon,Mississippi State University,infield,True,False,False
+Ryan Nicholson,University of Kentucky,infield,True,False,False
+Ryan Waldschmidt,University of Kentucky,outfield,True,True,False
+Billy Amick,University of Tennessee,infield,True,False,False
+Émilien Pitre,University of Kentucky,infield,True,False,False
+Gage Miller,University of Alabama,infield,True,False,False
+AJ Causey,University of Tennessee,,True,False,False
+Drew Beam,University of Tennessee,,False,False,False
+Tommy White,Louisiana State University,infield,True,False,False
+Dakota Jordan,Mississippi State University,outfield,False,True,False
+Trey Pooser,University of Kentucky,,False,False,False
+Jackson Appel,Texas A&M University,catching,False,False,True
+Ben McLaughlin,University of Arkansas,infield,True,False,False
+Ethan Lege,University of Mississippi,outfield,True,True,False
+Amani Larry,Mississippi State University,infield,True,False,False
+Ian Petrutz,University of Alabama,outfield,False,True,False
+Dylan Goldstein,University of Georgia,outfield,False,True,False
+Bryce Cunningham,Vanderbilt University,,False,False,False
+Jurrangelo Cijntje,Mississippi State University,,False,False,False
+Fisher Jameson,University of Florida,,False,False,False
+TJ McCants,University of Alabama,outfield,False,True,False
+Paul Toetz,University of Georgia,outfield,True,True,False
+Brooks Auger,Mississippi State University,,False,False,False
+Chris Cortez,Texas A&M University,,False,False,False
+Kirby Connell,University of Tennessee,,False,False,False
+Jackson Ross,University of Mississippi,infield+outfield,True,True,False
+Mason Maners,Auburn University,outfield,False,True,False
+Aaron Combs,University of Tennessee,,False,False,False
+Mason Moore,University of Kentucky,,False,False,False
+Ted Burton,Texas A&M University,infield,True,False,False
+Ben Hess,University of Alabama,,False,False,False
+Ali Camarillo,Texas A&M University,infield,True,False,False
+Alan Espinal,Vanderbilt University,catching,False,False,True
+Nate Dohm,Mississippi State University,,False,False,False
+Trevor Austin,University of Missouri,infield+outfield,True,True,False
+Clayton Chadwick,University of Georgia,outfield,True,True,False
+Dillon Carter,University of Georgia,outfield,False,True,False
+Nick Lopez,University of Kentucky,infield,True,False,False
+Tyler Davis,Mississippi State University,,False,False,False
+Connor Hujsak,Mississippi State University,outfield,True,True,False
+Mason Molina,University of Arkansas,,False,False,False
+Garrett Gainey,University of South Carolina,,False,False,False
+Calvin Hewett,Vanderbilt University,outfield,False,True,False
+Eli Jones,University of South Carolina,,False,False,False
+Nate Ackenhausen,Louisiana State University,,False,False,False
+Zane Badmaev,Texas A&M University,,False,False,False
+Ryan Magdic,University of Missouri,,False,False,False
+Carter Holton,Vanderbilt University,,False,False,False
+Dylan Brewer,University of South Carolina,outfield,True,True,False
+Hayden Travinski,Louisiana State University,catching,True,False,True
+Jared Sprague-Lott,University of Arkansas,infield,True,False,False
+Carter Rustad,University of Missouri,,False,False,False
+Ethan Groff,University of Mississippi,outfield,False,True,False
+Will Hellmers,Louisiana State University,,False,False,False
+Peyton Holt,University of Arkansas,infield+outfield,True,True,False
+Tyler Shelnut,University of Florida,infield+outfield,True,True,False
+Chris Veach,University of South Carolina,,False,False,False
+Jackson Beaman,University of Missouri,outfield,False,True,False
+Koty Frank,University of Arkansas,,False,False,False
+Tanner Jones,Texas A&M University,,False,False,False
+Tyson Hardin,Mississippi State University,,False,False,False
+Robin Villeneuve,University of Tennessee,infield+outfield,True,True,False
+JJ Garcia,University of Tennessee,,False,False,False
+Brady Tygart,University of Arkansas,,False,False,False
+Mac Bingham,Louisiana State University,outfield,False,True,False
+Greg Farone,University of Alabama,,False,False,False
+Johnny Hummel,University of Kentucky,,False,False,False
+Dalton Reeves,University of South Carolina,catching,True,False,True
+Ross Lovich,University of Arkansas,outfield,False,True,False
+Cal Stark,University of Tennessee,catching,False,False,True
+Chris Stamos,University of Tennessee,,False,False,False
+Tanner Bauman,Auburn University,,False,False,False
+Matthew Dallas,University of Tennessee,,False,False,False
+Christian Herberholz,Auburn University,,False,False,False
+Devin Futrell,Vanderbilt University,,False,False,False
+Evan Sleight,University of Alabama,outfield,False,True,False
+Mitchell Daly,University of Kentucky,infield,True,False,False
+Juju Stevens,University of Missouri,outfield,False,True,False
+Brock Peery,Texas A&M University,,False,False,False
+Matthew Polk,Vanderbilt University,outfield,False,True,False
+Ty Good,University of South Carolina,,False,False,False
+Cam Schuelke,Mississippi State University,,False,False,False
+Brandon Neely,University of Florida,,False,False,False
+Cameron O'Brien,University of Kentucky,,False,False,False
+Cooper Weiss,Auburn University,infield,True,False,False
+Jake Faherty,University of Arkansas,,False,False,False
+Stone Hewlett,University of Arkansas,,False,False,False
+John Marant,University of Georgia,outfield,False,True,False
+Logan Jordan,University of Georgia,catching+infield,True,True,True
+Carter Wright,Auburn University,catching,False,False,True
+Fidel Ulloa,Louisiana State University,,False,False,False
+Tyler Causey,University of South Carolina,infield,True,False,False
+Hank Bard,Texas A&M University,catching,False,False,True
+Jack Bell,Texas A&M University,infield,True,True,False
+Bradke Lohry,University of Tennessee,infield,True,False,False
+Brady Robertson,University of Tennessee,,False,False,False
+Alex Perry,University of Tennessee,infield,True,False,False
+Thomas Curry,University of Missouri,,False,False,True
+Eddie Copper,University of South Carolina,,False,False,False
+Jayson Jones,University of Arkansas,outfield,True,True,False
+William Hamiter,University of Alabama,outfield,False,True,False
+Will Portera,University of Alabama,infield,True,False,True
+Matthew Garcia,University of Missouri,infield,True,False,False
+Logan Forsythe,Mississippi State University,,False,False,False
+Robert Satin,University of Florida,,False,False,False
+Ryan Slater,University of Florida,,False,False,False
+Joey Wittig,University of South Carolina,,False,False,False
+Cooper Robinson,University of Kentucky,,False,False,False
+Tanner Garrison,University of Florida,catching,False,False,True
+Johnny Long,Mississippi State University,catching,False,False,True
+Michael Polk,University of South Carolina,,False,False,False
+Ty Crittenberger,University of Kentucky,outfield,False,True,False
+Conner McBride,Auburn University,,False,False,False
+Drake Quinn,University of South Carolina,,False,False,False
+Drew Markle,University of Mississippi,outfield,True,True,False
+Logan Kohler,Mississippi State University,infield,True,False,False
+Will Edmunson,University of Arkansas,outfield,False,True,False
+Brett Antolick,Texas A&M University,,False,False,False
+Dominic Niman,University of Kentucky,,False,False,False
+Drew Culbertson,University of Missouri,infield,True,False,False
+Josh Stinson,University of Georgia,outfield,False,True,False
+Tyler Dean,University of South Carolina,,False,False,False
+Dale Thomas,University of Florida,infield,True,False,False
+Charlie Taylor,University of Tennessee,catching,False,False,True
+Jack Wagner,University of Arkansas,infield,True,False,False
+Jaylen Guy,University of Florida,outfield,False,True,False
+Brandt Pancer,University of Georgia,,False,False,False
+Austin Brinling,University of South Carolina,outfield,False,True,False
+RJ Jimerson,University of Missouri,outfield,False,True,False
+Lee Ellis,University of South Carolina,infield,True,False,False
+Hunter Jones,University of Florida,,False,False,False
+Kameron Guangorena,University of Alabama,catching,False,False,True
+Sam Robertson,Auburn University,,False,False,False
+Ray Velazquez,Vanderbilt University,,False,False,False
+Parker Picot,University of Alabama,,False,False,False
+David Cromer,University of South Carolina,,False,False,False
+Alex Milazzo,Louisiana State University,catching,False,False,True
+Evan Hart,University of Kentucky,,False,False,False
+Jake Titus,University of Kentucky,,False,False,False
+Jack Bulger,Vanderbilt University,catching+outfield,False,True,True
+Jackson Baker,University of Alabama,,False,False,False
+Austin Simmons,University of Mississippi,,False,False,False
+Kyler Carmack,University of Mississippi,,False,False,False
+Mac Guscette,University of Alabama,catching,False,False,True
+Christian Little,Louisiana State University,,False,False,False
+Joseph Gonzalez,Auburn University,,False,False,False
+Cole Tolbert,University of Mississippi,,False,False,False
+Fernando Gonzalez,University of Georgia,catching,True,False,True
+Ryan Hagenow,University of Kentucky,,False,False,False
+Ty Mauldin,Auburn University,infield,True,False,False
+Eldridge Armstrong III,Texas A&M University,,False,False,False
+Colby Holcombe,Mississippi State University,,False,False,False
+Bryce Eblin,University of Alabama,infield,True,False,False
+Reuben Church,University of Kentucky,infield,True,True,False
+Grayson Smith,University of Florida,,False,False,False
+Max DeJong,University of Georgia,,False,False,False
+Bobby Peirce,Auburn University,outfield,False,True,False
+Konner Keplinger,Auburn University,,False,False,False
+Charlie Miller,University of Missouri,,False,False,False
+Josh Roberge,University of Georgia,,False,False,False
+Javon Hernandez,Auburn University,infield,True,False,False
+Blake Gillespie,University of Georgia,,False,False,False
+Parker Noland,University of South Carolina,infield,True,False,False
+Gage Haley,Mississippi State University,,False,False,False
+Eli Berch,University of Mississippi,catching,False,False,True
+Pierce George,University of Alabama,,False,False,False
+Trenton Lyons,University of Mississippi,catching,True,True,True
+Logan Lunceford,University of Missouri,,False,False,False
+Ryan Kucherak,Louisiana State University,infield,True,False,False
+Will Cannon,Auburn University,,False,False,False
+James Hays,University of Georgia,,False,False,False
+Zeb Ruddell,Louisiana State University,outfield,False,True,False
+Jack Holubowski,University of Missouri,infield,True,True,False
+Jackson McKenzie,Mississippi State University,infield,True,False,False
+Bradley Loftin,Mississippi State University,,False,False,False
+Justin Vossos,Texas A&M University,infield,True,False,False
+Derek Schaefer,University of Tennessee,,False,False,False
+Zach DeVito,University of Georgia,,False,False,False
+Chase Allsup,Auburn University,,False,False,False
+Carson Hornung,University of South Carolina,,False,True,False
+Tucker Moore,University of Missouri,outfield,False,True,True
+Jansen Kenty,University of Alabama,,False,False,False
+Ryan Gold,University of Georgia,,False,False,False
+Landon Russell,University of Florida,outfield,True,True,False
+Ethan Payne,University of Tennessee,infield,True,False,False
+David Horn Jr.,Vanderbilt University,,False,False,False
+Carson Applegate,University of Kentucky,,True,False,False
+Paxton Kling,Louisiana State University,outfield,False,True,False
+Michael Robertson,University of Florida,outfield,False,True,False
+Greysen Carter,Vanderbilt University,,False,False,False
+Peyton Stovall,University of Arkansas,infield,True,False,False
+Travis Smith,University of Kentucky,,False,False,False
+Camden Hayslip,University of Alabama,outfield,False,True,False
+Danny Corona,University of Missouri,infield+outfield,True,True,False
+Justin Loer,Louisiana State University,,False,False,False
+Justin Colon,University of Missouri,infield,True,False,False
+Andrew Dutkanych IV,Vanderbilt University,,False,False,False
+Austin Williamson,University of South Carolina,,False,True,False
+Logan Poteet,Vanderbilt University,catching,False,False,True
+Lukas Schramm,University of Kentucky,outfield,False,True,False
+Drew Lafferty,University of Kentucky,,False,False,False
+Cameron Keshock,Auburn University,,False,False,False
+Gavin Miller,Auburn University,infield,True,True,False
+Drew Nelson,Auburn University,,True,False,False
+Micah Bucknam,Louisiana State University,,False,False,False
+Colby Frieda,University of Kentucky,,False,False,False
+Gavin Casas,University of South Carolina,infield,True,False,False
+Jacob Peaden,University of Missouri,,False,False,False
+Zach Hise,University of Kentucky,,False,False,False
+Armando Albert,University of Florida,infield,True,False,False
+Ben Nippolt,Louisiana State University,infield,True,False,False
+Hudson Polk,University of Arkansas,catching,False,True,True
+Reagan Burford,University of Mississippi,infield,True,False,False
+Bryce Mayer,University of Missouri,,False,False,False
+Javen Coleman,Louisiana State University,,False,False,False
+Zane Probst,University of Alabama,,False,False,False
+Grant Smith,University of Kentucky,infield,True,False,False
+Caden Green,Auburn University,infield,True,False,False
+Ryan Targac,Texas A&M University,infield,True,False,False
+Daniel Padysak,University of Georgia,,False,False,False
+Josh Mallitz,University of Mississippi,,False,False,False
+KK Clark,Mississippi State University,,False,False,False
+Ty Wilmsmeyer,University of Arkansas,outfield,False,True,False
+Sam Hliboki,Vanderbilt University,,False,False,False
+Mitch Murrell,University of Mississippi,,False,False,False
+Bo Gatlin,University of Mississippi,,False,True,False
+Reilly Witmer,University of Florida,,False,False,False
+Ben Pedersen,University of Missouri,,False,False,False
+Troy LaNeve,Vanderbilt University,outfield,False,True,False
+Max Grant,University of Alabama,infield,True,False,False
+Sebastian Murillo,University of Georgia,infield,True,False,False
+Parker Rowland,University of Arkansas,catching,False,False,True
+Sam Simpson,University of South Carolina,,False,False,False
+Konner Copeland,Auburn University,,False,False,False
+Kaleb Freeman,Auburn University,outfield,True,True,False
+Victor Quinn,University of Missouri,,False,False,False
+Mason Swinney,University of Alabama,infield,True,False,False
+Matthew Ossenfort,Vanderbilt University,infield,True,True,False
+Eli Small,University of Kentucky,outfield,True,True,False
+Seth Farni,University of Mississippi,outfield,False,True,False
+Thatcher Hurd,Louisiana State University,,False,False,False
+Davis Diaz,Vanderbilt University,infield,True,False,False
+Wes Mendes,University of Mississippi,,False,False,False
+Christian Hall,Auburn University,,True,False,False
+Lukas Farris,University of Georgia,infield,True,False,False
+Camden Bates,University of Tennessee,infield,True,True,False
+John Kramer,University of Mississippi,outfield,False,True,False
+Christian Mracna,University of Georgia,,False,False,False
+Ethan Sutton,University of Georgia,,False,False,False
+Treyson Hughes,University of Mississippi,outfield,False,True,False
+Coleman Willis,University of Georgia,,False,False,False
+Blake Purnell,University of Florida,,False,False,False
+Troy Wansing,Texas A&M University,,False,False,False
+Zach Crotchfelt,Auburn University,,False,False,False
+Nic Bronzini,Louisiana State University,,False,False,False
+Chandler Marsh,University of Georgia,,False,False,False
+Cole Cheatham,Mississippi State University,,False,False,False
+Hudson White,University of Arkansas,catching,True,False,True
+Tyler Zedalis,University of South Carolina,,True,False,False

@@ -17,3 +17,7 @@ var_model/outfield_balls_with_outcome.csv
 var_model/pitcher_trackman_raw.csv
 var_model/pool_catcher_pitches_raw.csv
 var_model/synergy_events_raw.pkl
+
+# Re-derivable in ~1 min by var_model/infield_oaa_v2.py + infield_oaa_v2_fit.py (Synergy.sqlite)
+var_model/defense_work/if_raw.pkl
+var_model/defense_work/if_processed.pkl
